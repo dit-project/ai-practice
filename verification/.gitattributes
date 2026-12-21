@@ -1,0 +1,2 @@
+# TSV 는 마지막 칸이 비어 있으면 줄 끝에 탭이 남는다 — 데이터이므로 줄 끝 공백 검사에서 뺀다
+*.tsv whitespace=-blank-at-eol

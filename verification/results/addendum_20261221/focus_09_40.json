@@ -1,0 +1,2947 @@
+{
+ "nb09": {
+  "runs": [
+   {
+    "side": "before",
+    "file": "nb09_ai-fix-0521.json",
+    "kernel": "ai-fix-0521",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 1,
+    "kernel_exit_KeyError": 1,
+    "kernel_exit_Traceback": 1,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "before",
+    "file": "nb09_ai-fix-latest.json",
+    "kernel": "ai-fix-latest",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 1,
+    "kernel_exit_KeyError": 1,
+    "kernel_exit_Traceback": 1,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "before",
+    "file": "nb09_ai-release-py314.json",
+    "kernel": "ai-release-py314",
+    "python": "3.14.0",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 1,
+    "kernel_exit_KeyError": 1,
+    "kernel_exit_Traceback": 1,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "before",
+    "file": "nb09_ai-release-reader-cpu.json",
+    "kernel": "ai-release-reader-cpu",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 1,
+    "kernel_exit_KeyError": 1,
+    "kernel_exit_Traceback": 1,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "before",
+    "file": "nb09_ai-release-reader.json",
+    "kernel": "ai-release-reader",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 1,
+    "kernel_exit_KeyError": 1,
+    "kernel_exit_Traceback": 1,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "before",
+    "file": "nb09_run1.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 1,
+    "kernel_exit_KeyError": 1,
+    "kernel_exit_Traceback": 1,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "before",
+    "file": "nb09_run2.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 1,
+    "kernel_exit_KeyError": 1,
+    "kernel_exit_Traceback": 1,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "before",
+    "file": "nb09_run3.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 1,
+    "kernel_exit_KeyError": 1,
+    "kernel_exit_Traceback": 1,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "after",
+    "file": "nb09_ai-fix-0521.json",
+    "kernel": "ai-fix-0521",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 0,
+    "kernel_exit_KeyError": 0,
+    "kernel_exit_Traceback": 0,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "after",
+    "file": "nb09_ai-fix-latest.json",
+    "kernel": "ai-fix-latest",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 0,
+    "kernel_exit_KeyError": 0,
+    "kernel_exit_Traceback": 0,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "after",
+    "file": "nb09_ai-release-py314.json",
+    "kernel": "ai-release-py314",
+    "python": "3.14.0",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 0,
+    "kernel_exit_KeyError": 0,
+    "kernel_exit_Traceback": 0,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "after",
+    "file": "nb09_ai-release-reader-cpu.json",
+    "kernel": "ai-release-reader-cpu",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 0,
+    "kernel_exit_KeyError": 0,
+    "kernel_exit_Traceback": 0,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "after",
+    "file": "nb09_ai-release-reader.json",
+    "kernel": "ai-release-reader",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 0,
+    "kernel_exit_KeyError": 0,
+    "kernel_exit_Traceback": 0,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "after",
+    "file": "nb09_run1.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 0,
+    "kernel_exit_KeyError": 0,
+    "kernel_exit_Traceback": 0,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "after",
+    "file": "nb09_run2.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 0,
+    "kernel_exit_KeyError": 0,
+    "kernel_exit_Traceback": 0,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   },
+   {
+    "side": "after",
+    "file": "nb09_run3.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 20,
+    "code_cells": 20,
+    "asserts": {
+     "asserts_executed": 7,
+     "asserts_passed": 7
+    },
+    "figures": 9,
+    "kernel_exit_resource_tracker": 0,
+    "kernel_exit_KeyError": 0,
+    "kernel_exit_Traceback": 0,
+    "raw_values": 120,
+    "summary_values": 36,
+    "rf_n_jobs": -1
+   }
+  ],
+  "comparisons": [
+   {
+    "kernel": "ai-release-py313",
+    "environment": "Python 3.13 · 고정 버전 환경",
+    "before_runs": 3,
+    "after_runs": 3,
+    "raw_120_identical": true,
+    "summary_36_identical": true,
+    "order_identical": true,
+    "max_abs_diff": 0.0,
+    "raw_values": 120,
+    "summary_values": 36
+   },
+   {
+    "kernel": "ai-release-py314",
+    "environment": "Python 3.14 · 고정 버전 환경",
+    "before_runs": 1,
+    "after_runs": 1,
+    "raw_120_identical": true,
+    "summary_36_identical": true,
+    "order_identical": true,
+    "max_abs_diff": 0.0,
+    "raw_values": 120,
+    "summary_values": 36
+   },
+   {
+    "kernel": "ai-release-reader",
+    "environment": "setup.sh GPU 경로 환경(설치 당시 최신 패키지)",
+    "before_runs": 1,
+    "after_runs": 1,
+    "raw_120_identical": true,
+    "summary_36_identical": true,
+    "order_identical": true,
+    "max_abs_diff": 0.0,
+    "raw_values": 120,
+    "summary_values": 36
+   },
+   {
+    "kernel": "ai-release-reader-cpu",
+    "environment": "setup.sh CPU 경로 환경(설치 당시 최신 패키지)",
+    "before_runs": 1,
+    "after_runs": 1,
+    "raw_120_identical": true,
+    "summary_36_identical": true,
+    "order_identical": true,
+    "max_abs_diff": 0.0,
+    "raw_values": 120,
+    "summary_values": 36
+   },
+   {
+    "kernel": "ai-fix-latest",
+    "environment": "Python 3.13 · 2026-12-21 최신 패키지(09·40번에 필요한 것만 새로 설치)",
+    "before_runs": 1,
+    "after_runs": 1,
+    "raw_120_identical": true,
+    "summary_36_identical": true,
+    "order_identical": true,
+    "max_abs_diff": 0.0,
+    "raw_values": 120,
+    "summary_values": 36
+   },
+   {
+    "kernel": "ai-fix-0521",
+    "environment": "Python 3.13 · uvicorn 0.52.1 + httpx 0.28.1 (그 밖은 2026-12-21 최신)",
+    "before_runs": 1,
+    "after_runs": 1,
+    "raw_120_identical": true,
+    "summary_36_identical": true,
+    "order_identical": true,
+    "max_abs_diff": 0.0,
+    "raw_values": 120,
+    "summary_values": 36
+   }
+  ]
+ },
+ "nb40": {
+  "full_runs": [
+   {
+    "file": "nb40_ai-fix-0521.json",
+    "kernel": "ai-fix-0521",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.38,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.35,
+      "async_s": 0.35
+     },
+     {
+      "n": 100,
+      "sync_s": 0.97,
+      "async_s": 0.41
+     },
+     {
+      "n": 200,
+      "sync_s": 1.66,
+      "async_s": 1.1
+     }
+    ],
+    "summary_line": "HTTP 요청 702건 중 실패 0건 (상태 코드와 응답 내용 확인) · 서버 종료 확인"
+   },
+   {
+    "file": "nb40_ai-fix-latest.json",
+    "kernel": "ai-fix-latest",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.41,
+      "async_s": 0.32
+     },
+     {
+      "n": 40,
+      "sync_s": 0.36,
+      "async_s": 0.37
+     },
+     {
+      "n": 100,
+      "sync_s": 0.95,
+      "async_s": 0.4
+     },
+     {
+      "n": 200,
+      "sync_s": 1.6,
+      "async_s": 0.55
+     }
+    ],
+    "summary_line": "HTTP 요청 702건 중 실패 0건 (상태 코드와 응답 내용 확인) · 서버 종료 확인"
+   },
+   {
+    "file": "nb40_ai-release-py314.json",
+    "kernel": "ai-release-py314",
+    "python": "3.14.0",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.32
+     },
+     {
+      "n": 10,
+      "sync_s": 0.33,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.35,
+      "async_s": 0.35
+     },
+     {
+      "n": 100,
+      "sync_s": 0.96,
+      "async_s": 0.41
+     },
+     {
+      "n": 200,
+      "sync_s": 1.6,
+      "async_s": 0.51
+     }
+    ],
+    "summary_line": "HTTP 요청 702건 중 실패 0건 (상태 코드와 응답 내용 확인) · 서버 종료 확인"
+   },
+   {
+    "file": "nb40_ai-release-reader-cpu.json",
+    "kernel": "ai-release-reader-cpu",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.33
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.35,
+      "async_s": 0.35
+     },
+     {
+      "n": 100,
+      "sync_s": 0.95,
+      "async_s": 0.4
+     },
+     {
+      "n": 200,
+      "sync_s": 1.62,
+      "async_s": 0.58
+     }
+    ],
+    "summary_line": "HTTP 요청 702건 중 실패 0건 (상태 코드와 응답 내용 확인) · 서버 종료 확인"
+   },
+   {
+    "file": "nb40_ai-release-reader.json",
+    "kernel": "ai-release-reader",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.32
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.32
+     },
+     {
+      "n": 40,
+      "sync_s": 0.35,
+      "async_s": 0.33
+     },
+     {
+      "n": 100,
+      "sync_s": 0.96,
+      "async_s": 0.39
+     },
+     {
+      "n": 200,
+      "sync_s": 1.6,
+      "async_s": 0.47
+     }
+    ],
+    "summary_line": "HTTP 요청 702건 중 실패 0건 (상태 코드와 응답 내용 확인) · 서버 종료 확인"
+   },
+   {
+    "file": "nb40_run1.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.32
+     },
+     {
+      "n": 40,
+      "sync_s": 0.35,
+      "async_s": 0.35
+     },
+     {
+      "n": 100,
+      "sync_s": 0.96,
+      "async_s": 0.4
+     },
+     {
+      "n": 200,
+      "sync_s": 1.6,
+      "async_s": 0.5
+     }
+    ],
+    "summary_line": "HTTP 요청 702건 중 실패 0건 (상태 코드와 응답 내용 확인) · 서버 종료 확인"
+   },
+   {
+    "file": "nb40_run2.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.32
+     },
+     {
+      "n": 40,
+      "sync_s": 0.35,
+      "async_s": 0.35
+     },
+     {
+      "n": 100,
+      "sync_s": 0.96,
+      "async_s": 0.41
+     },
+     {
+      "n": 200,
+      "sync_s": 1.66,
+      "async_s": 0.5
+     }
+    ],
+    "summary_line": "HTTP 요청 702건 중 실패 0건 (상태 코드와 응답 내용 확인) · 서버 종료 확인"
+   },
+   {
+    "file": "nb40_run3.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.32,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.31
+     },
+     {
+      "n": 40,
+      "sync_s": 0.35,
+      "async_s": 0.35
+     },
+     {
+      "n": 100,
+      "sync_s": 0.96,
+      "async_s": 0.4
+     },
+     {
+      "n": 200,
+      "sync_s": 1.58,
+      "async_s": 0.49
+     }
+    ],
+    "summary_line": "HTTP 요청 702건 중 실패 0건 (상태 코드와 응답 내용 확인) · 서버 종료 확인"
+   }
+  ],
+  "scenarios": [
+   {
+    "file": "nb40_scenario_ai-fix-0521.json",
+    "kernel": "ai-fix-0521",
+    "environment": "Python 3.13 · uvicorn 0.52.1 + httpx 0.28.1 (그 밖은 2026-12-21 최신)",
+    "python": "3.13.17",
+    "server_cell_runs": [
+     {
+      "note": "1차 (전체 실행 순서)",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 2차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 3차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "고의 오류: 응답 내용 불일치",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 200, 응답 '{\"mode\":\"WRONG\"}')"
+     },
+     {
+      "note": "고의 오류: HTTP 500",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 500, 응답 '{\"detail\":\"고의 오류\"}')"
+     },
+     {
+      "note": "고의 오류: 측정 도중 서버 종료",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 40개 시험에서 80건이 실패했습니다 (첫 번째: ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다)"
+     },
+     {
+      "note": "고의 오류: 서버 시작 실패",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "서버를 시작하지 못했습니다: SystemExit(3)"
+     },
+     {
+      "note": "오류 시험 뒤 정상 실행",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     }
+    ],
+    "all_as_expected": true,
+    "normal_runs_in_same_kernel": 4,
+    "fault_runs_detected": 4,
+    "after_each_run": [
+     {
+      "label": "1-after-first-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53251
+     },
+     {
+      "label": "2-after-second-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53967
+     },
+     {
+      "label": "3-after-third-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 59871
+     },
+     {
+      "label": "4-after-bad-json",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 55471
+     },
+     {
+      "label": "5-after-bad-status",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 55494
+     },
+     {
+      "label": "6-after-server-drop",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 64735
+     },
+     {
+      "label": "7-after-bad-startup",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 64735
+     },
+     {
+      "label": "8-after-recovery",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 64854
+     }
+    ],
+    "all_released": true,
+    "ports_used": [
+     53251,
+     53967,
+     59871,
+     55471,
+     55494,
+     64735,
+     64735,
+     64854
+    ],
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "winerror_10022_in_cell_output": 0
+   },
+   {
+    "file": "nb40_scenario_ai-fix-latest.json",
+    "kernel": "ai-fix-latest",
+    "environment": "Python 3.13 · 2026-12-21 최신 패키지(09·40번에 필요한 것만 새로 설치)",
+    "python": "3.13.17",
+    "server_cell_runs": [
+     {
+      "note": "1차 (전체 실행 순서)",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 2차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 3차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "고의 오류: 응답 내용 불일치",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 200, 응답 '{\"mode\":\"WRONG\"}')"
+     },
+     {
+      "note": "고의 오류: HTTP 500",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 500, 응답 '{\"detail\":\"고의 오류\"}')"
+     },
+     {
+      "note": "고의 오류: 측정 도중 서버 종료",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 40개 시험에서 80건이 실패했습니다 (첫 번째: ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다)"
+     },
+     {
+      "note": "고의 오류: 서버 시작 실패",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "서버를 시작하지 못했습니다: SystemExit(3)"
+     },
+     {
+      "note": "오류 시험 뒤 정상 실행",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     }
+    ],
+    "all_as_expected": true,
+    "normal_runs_in_same_kernel": 4,
+    "fault_runs_detected": 4,
+    "after_each_run": [
+     {
+      "label": "1-after-first-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 54848
+     },
+     {
+      "label": "2-after-second-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 55557
+     },
+     {
+      "label": "3-after-third-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 55861
+     },
+     {
+      "label": "4-after-bad-json",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 57636
+     },
+     {
+      "label": "5-after-bad-status",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 58487
+     },
+     {
+      "label": "6-after-server-drop",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 63644
+     },
+     {
+      "label": "7-after-bad-startup",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 63644
+     },
+     {
+      "label": "8-after-recovery",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 52602
+     }
+    ],
+    "all_released": true,
+    "ports_used": [
+     54848,
+     55557,
+     55861,
+     57636,
+     58487,
+     63644,
+     63644,
+     52602
+    ],
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "winerror_10022_in_cell_output": 0
+   },
+   {
+    "file": "nb40_scenario_ai-release-py313.json",
+    "kernel": "ai-release-py313",
+    "environment": "Python 3.13 · 고정 버전 환경",
+    "python": "3.13.17",
+    "server_cell_runs": [
+     {
+      "note": "1차 (전체 실행 순서)",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 2차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 3차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "고의 오류: 응답 내용 불일치",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 200, 응답 '{\"mode\":\"WRONG\"}')"
+     },
+     {
+      "note": "고의 오류: HTTP 500",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 500, 응답 '{\"detail\":\"고의 오류\"}')"
+     },
+     {
+      "note": "고의 오류: 측정 도중 서버 종료",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 40개 시험에서 80건이 실패했습니다 (첫 번째: ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다)"
+     },
+     {
+      "note": "고의 오류: 서버 시작 실패",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "서버를 시작하지 못했습니다: SystemExit(3)"
+     },
+     {
+      "note": "오류 시험 뒤 정상 실행",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     }
+    ],
+    "all_as_expected": true,
+    "normal_runs_in_same_kernel": 4,
+    "fault_runs_detected": 4,
+    "after_each_run": [
+     {
+      "label": "1-after-first-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 62938
+     },
+     {
+      "label": "2-after-second-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53989
+     },
+     {
+      "label": "3-after-third-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 59342
+     },
+     {
+      "label": "4-after-bad-json",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 60056
+     },
+     {
+      "label": "5-after-bad-status",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 60063
+     },
+     {
+      "label": "6-after-server-drop",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 60070
+     },
+     {
+      "label": "7-after-bad-startup",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 60070
+     },
+     {
+      "label": "8-after-recovery",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 60186
+     }
+    ],
+    "all_released": true,
+    "ports_used": [
+     62938,
+     53989,
+     59342,
+     60056,
+     60063,
+     60070,
+     60070,
+     60186
+    ],
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "winerror_10022_in_cell_output": 0
+   },
+   {
+    "file": "nb40_scenario_ai-release-py314.json",
+    "kernel": "ai-release-py314",
+    "environment": "Python 3.14 · 고정 버전 환경",
+    "python": "3.14.0",
+    "server_cell_runs": [
+     {
+      "note": "1차 (전체 실행 순서)",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 2차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 3차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "고의 오류: 응답 내용 불일치",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 200, 응답 '{\"mode\":\"WRONG\"}')"
+     },
+     {
+      "note": "고의 오류: HTTP 500",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 500, 응답 '{\"detail\":\"고의 오류\"}')"
+     },
+     {
+      "note": "고의 오류: 측정 도중 서버 종료",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 40개 시험에서 80건이 실패했습니다 (첫 번째: ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다)"
+     },
+     {
+      "note": "고의 오류: 서버 시작 실패",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "서버를 시작하지 못했습니다: SystemExit(3)"
+     },
+     {
+      "note": "오류 시험 뒤 정상 실행",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     }
+    ],
+    "all_as_expected": true,
+    "normal_runs_in_same_kernel": 4,
+    "fault_runs_detected": 4,
+    "after_each_run": [
+     {
+      "label": "1-after-first-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 56322
+     },
+     {
+      "label": "2-after-second-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 57036
+     },
+     {
+      "label": "3-after-third-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 54910
+     },
+     {
+      "label": "4-after-bad-json",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 52220
+     },
+     {
+      "label": "5-after-bad-status",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 64118
+     },
+     {
+      "label": "6-after-server-drop",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 64126
+     },
+     {
+      "label": "7-after-bad-startup",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 64126
+     },
+     {
+      "label": "8-after-recovery",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53648
+     }
+    ],
+    "all_released": true,
+    "ports_used": [
+     56322,
+     57036,
+     54910,
+     52220,
+     64118,
+     64126,
+     64126,
+     53648
+    ],
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "winerror_10022_in_cell_output": 0
+   },
+   {
+    "file": "nb40_scenario_ai-release-reader-cpu.json",
+    "kernel": "ai-release-reader-cpu",
+    "environment": "setup.sh CPU 경로 환경(설치 당시 최신 패키지)",
+    "python": "3.13.17",
+    "server_cell_runs": [
+     {
+      "note": "1차 (전체 실행 순서)",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 2차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 3차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "고의 오류: 응답 내용 불일치",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 200, 응답 '{\"mode\":\"WRONG\"}')"
+     },
+     {
+      "note": "고의 오류: HTTP 500",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 500, 응답 '{\"detail\":\"고의 오류\"}')"
+     },
+     {
+      "note": "고의 오류: 측정 도중 서버 종료",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 40개 시험에서 80건이 실패했습니다 (첫 번째: ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다)"
+     },
+     {
+      "note": "고의 오류: 서버 시작 실패",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "서버를 시작하지 못했습니다: SystemExit(3)"
+     },
+     {
+      "note": "오류 시험 뒤 정상 실행",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     }
+    ],
+    "all_as_expected": true,
+    "normal_runs_in_same_kernel": 4,
+    "fault_runs_detected": 4,
+    "after_each_run": [
+     {
+      "label": "1-after-first-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 51719
+     },
+     {
+      "label": "2-after-second-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 52433
+     },
+     {
+      "label": "3-after-third-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53152
+     },
+     {
+      "label": "4-after-bad-json",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53864
+     },
+     {
+      "label": "5-after-bad-status",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53871
+     },
+     {
+      "label": "6-after-server-drop",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53878
+     },
+     {
+      "label": "7-after-bad-startup",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53878
+     },
+     {
+      "label": "8-after-recovery",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 53996
+     }
+    ],
+    "all_released": true,
+    "ports_used": [
+     51719,
+     52433,
+     53152,
+     53864,
+     53871,
+     53878,
+     53878,
+     53996
+    ],
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "winerror_10022_in_cell_output": 0
+   },
+   {
+    "file": "nb40_scenario_ai-release-reader.json",
+    "kernel": "ai-release-reader",
+    "environment": "setup.sh GPU 경로 환경(설치 당시 최신 패키지)",
+    "python": "3.13.17",
+    "server_cell_runs": [
+     {
+      "note": "1차 (전체 실행 순서)",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 2차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "같은 커널에서 3차",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     },
+     {
+      "note": "고의 오류: 응답 내용 불일치",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 200, 응답 '{\"mode\":\"WRONG\"}')"
+     },
+     {
+      "note": "고의 오류: HTTP 500",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 1개 시험에서 1건이 실패했습니다 (첫 번째: 상태 코드 500, 응답 '{\"detail\":\"고의 오류\"}')"
+     },
+     {
+      "note": "고의 오류: 측정 도중 서버 종료",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "동시 요청 40개 시험에서 80건이 실패했습니다 (첫 번째: ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다)"
+     },
+     {
+      "note": "고의 오류: 서버 시작 실패",
+      "status": "ERROR",
+      "expected_error": true,
+      "as_expected": true,
+      "error": "서버를 시작하지 못했습니다: SystemExit(3)"
+     },
+     {
+      "note": "오류 시험 뒤 정상 실행",
+      "status": "OK",
+      "expected_error": false,
+      "as_expected": true,
+      "error": null
+     }
+    ],
+    "all_as_expected": true,
+    "normal_runs_in_same_kernel": 4,
+    "fault_runs_detected": 4,
+    "after_each_run": [
+     {
+      "label": "1-after-first-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 59887
+     },
+     {
+      "label": "2-after-second-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 60930
+     },
+     {
+      "label": "3-after-third-run",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 61640
+     },
+     {
+      "label": "4-after-bad-json",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 62356
+     },
+     {
+      "label": "5-after-bad-status",
+      "n_sent": 2,
+      "n_failed": 1,
+      "comparison_n": [],
+      "comparison_keys": [],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 62364
+     },
+     {
+      "label": "6-after-server-drop",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 62372
+     },
+     {
+      "label": "7-after-bad-startup",
+      "n_sent": 102,
+      "n_failed": 80,
+      "comparison_n": [
+       1,
+       10
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 62372
+     },
+     {
+      "label": "8-after-recovery",
+      "n_sent": 702,
+      "n_failed": 0,
+      "comparison_n": [
+       1,
+       10,
+       40,
+       100,
+       200
+      ],
+      "comparison_keys": [
+       "async",
+       "async_p95",
+       "n",
+       "sync",
+       "sync_p95"
+      ],
+      "server_thread_alive": false,
+      "port_open": false,
+      "listening_socket_closed": true,
+      "threads_same_as_before": true,
+      "anyio_worker_threads": 0,
+      "listening_ports_same_as_before": true,
+      "port": 59829
+     }
+    ],
+    "all_released": true,
+    "ports_used": [
+     59887,
+     60930,
+     61640,
+     62356,
+     62364,
+     62372,
+     62372,
+     59829
+    ],
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "winerror_10022_in_cell_output": 0
+   }
+  ],
+  "before_runs": [
+   {
+    "file": "nb40_ai-fix-0521.json",
+    "kernel": "ai-fix-0521",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.32
+     },
+     {
+      "n": 10,
+      "sync_s": 0.4,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.38,
+      "async_s": 0.37
+     },
+     {
+      "n": 100,
+      "sync_s": 1.01,
+      "async_s": 0.48
+     },
+     {
+      "n": 200,
+      "sync_s": 1.68,
+      "async_s": 0.72
+     }
+    ]
+   },
+   {
+    "file": "nb40_ai-fix-latest.json",
+    "kernel": "ai-fix-latest",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.32,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.39,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.39,
+      "async_s": 0.37
+     },
+     {
+      "n": 100,
+      "sync_s": 1.03,
+      "async_s": 0.51
+     },
+     {
+      "n": 200,
+      "sync_s": 1.7,
+      "async_s": 0.74
+     }
+    ]
+   },
+   {
+    "file": "nb40_ai-release-py314.json",
+    "kernel": "ai-release-py314",
+    "python": "3.14.0",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.32
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.36,
+      "async_s": 0.37
+     },
+     {
+      "n": 100,
+      "sync_s": 1.01,
+      "async_s": 0.44
+     },
+     {
+      "n": 200,
+      "sync_s": 1.69,
+      "async_s": 0.58
+     }
+    ]
+   },
+   {
+    "file": "nb40_ai-release-reader-cpu.json",
+    "kernel": "ai-release-reader-cpu",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.32,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.32
+     },
+     {
+      "n": 40,
+      "sync_s": 0.43,
+      "async_s": 0.38
+     },
+     {
+      "n": 100,
+      "sync_s": 1.01,
+      "async_s": 0.5
+     },
+     {
+      "n": 200,
+      "sync_s": 1.71,
+      "async_s": 0.63
+     }
+    ]
+   },
+   {
+    "file": "nb40_ai-release-reader.json",
+    "kernel": "ai-release-reader",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.43,
+      "async_s": 0.36
+     },
+     {
+      "n": 100,
+      "sync_s": 0.98,
+      "async_s": 0.45
+     },
+     {
+      "n": 200,
+      "sync_s": 1.68,
+      "async_s": 0.57
+     }
+    ]
+   },
+   {
+    "file": "nb40_rerun_same_kernel.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 12,
+    "code_cells": 12,
+    "figures": 0,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.33,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.44,
+      "async_s": 0.36
+     },
+     {
+      "n": 100,
+      "sync_s": 1.02,
+      "async_s": 0.47
+     },
+     {
+      "n": 200,
+      "sync_s": 1.68,
+      "async_s": 0.66
+     }
+    ]
+   },
+   {
+    "file": "nb40_run1.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.31
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.32
+     },
+     {
+      "n": 40,
+      "sync_s": 0.43,
+      "async_s": 0.37
+     },
+     {
+      "n": 100,
+      "sync_s": 1.02,
+      "async_s": 0.45
+     },
+     {
+      "n": 200,
+      "sync_s": 1.72,
+      "async_s": 0.65
+     }
+    ]
+   },
+   {
+    "file": "nb40_run2.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.32,
+      "async_s": 0.33
+     },
+     {
+      "n": 10,
+      "sync_s": 0.33,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.44,
+      "async_s": 0.37
+     },
+     {
+      "n": 100,
+      "sync_s": 1.0,
+      "async_s": 0.52
+     },
+     {
+      "n": 200,
+      "sync_s": 1.75,
+      "async_s": 0.6
+     }
+    ]
+   },
+   {
+    "file": "nb40_run3.json",
+    "kernel": "ai-release-py313",
+    "python": "3.13.17",
+    "code_cells_ok": 19,
+    "code_cells": 19,
+    "figures": 2,
+    "kernel_log": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "cell_output": {
+     "resource_tracker": 0,
+     "KeyError": 0,
+     "WinError 10022": 0,
+     "Traceback": 0,
+     "Task exception": 0,
+     "ResourceWarning": 0
+    },
+    "timing_rows": [
+     {
+      "n": 1,
+      "sync_s": 0.31,
+      "async_s": 0.3
+     },
+     {
+      "n": 10,
+      "sync_s": 0.32,
+      "async_s": 0.33
+     },
+     {
+      "n": 40,
+      "sync_s": 0.41,
+      "async_s": 0.38
+     },
+     {
+      "n": 100,
+      "sync_s": 1.0,
+      "async_s": 0.47
+     },
+     {
+      "n": 200,
+      "sync_s": 1.65,
+      "async_s": 0.67
+     }
+    ]
+   }
+  ],
+  "other_os_branch_on_windows": [
+   {
+    "kernel": "ai-fix-0521",
+    "environment": "Python 3.13 · uvicorn 0.52.1 + httpx 0.28.1 (그 밖은 2026-12-21 최신)",
+    "python": "3.13.17",
+    "status": "OK",
+    "n_sent": 702,
+    "n_failed": 0,
+    "comparison_n": [
+     1,
+     10,
+     40,
+     100,
+     200
+    ],
+    "server_thread_alive": false,
+    "port_open": false,
+    "listening_socket_closed": true,
+    "note": "셀의 `if sys.platform == \"win32\":` 를 `if False:` 로 바꿔 실행 — uvicorn 이 고르는 루프(Windows 에서는 Proactor)"
+   },
+   {
+    "kernel": "ai-fix-latest",
+    "environment": "Python 3.13 · 2026-12-21 최신 패키지(09·40번에 필요한 것만 새로 설치)",
+    "python": "3.13.17",
+    "status": "OK",
+    "n_sent": 702,
+    "n_failed": 0,
+    "comparison_n": [
+     1,
+     10,
+     40,
+     100,
+     200
+    ],
+    "server_thread_alive": false,
+    "port_open": false,
+    "listening_socket_closed": true,
+    "note": "셀의 `if sys.platform == \"win32\":` 를 `if False:` 로 바꿔 실행 — uvicorn 이 고르는 루프(Windows 에서는 Proactor)"
+   },
+   {
+    "kernel": "ai-release-py313",
+    "environment": "Python 3.13 · 고정 버전 환경",
+    "python": "3.13.17",
+    "status": "OK",
+    "n_sent": 702,
+    "n_failed": 0,
+    "comparison_n": [
+     1,
+     10,
+     40,
+     100,
+     200
+    ],
+    "server_thread_alive": false,
+    "port_open": false,
+    "listening_socket_closed": true,
+    "note": "셀의 `if sys.platform == \"win32\":` 를 `if False:` 로 바꿔 실행 — uvicorn 이 고르는 루프(Windows 에서는 Proactor)"
+   },
+   {
+    "kernel": "ai-release-py314",
+    "environment": "Python 3.14 · 고정 버전 환경",
+    "python": "3.14.0",
+    "status": "OK",
+    "n_sent": 702,
+    "n_failed": 0,
+    "comparison_n": [
+     1,
+     10,
+     40,
+     100,
+     200
+    ],
+    "server_thread_alive": false,
+    "port_open": false,
+    "listening_socket_closed": true,
+    "note": "셀의 `if sys.platform == \"win32\":` 를 `if False:` 로 바꿔 실행 — uvicorn 이 고르는 루프(Windows 에서는 Proactor)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "repo_head": "53b8a74be49ef443eab40843e82b3d3c57b04ce0",
+ "checks": 17,
+ "pass": 17,
+ "fail": 0,
+ "relative_links_checked": 143,
+ "anchors_checked": 17,
+ "external_urls_listed": [
+  "https://github.com/dit-project/ai-practice",
+  "https://github.com/dit-project/ai-practice/archive/refs/heads/main.zip",
+  "https://github.com/dit-project/ai-practice/commits/main",
+  "https://github.com/dit-project/ai-practice/issues"
+ ],
+ "online_branch": null,
+ "online": [],
+ "results": [
+  {
+   "id": "exists:practice-1.md",
+   "check": "파일이 있다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "exists:practice-2.md",
+   "check": "파일이 있다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "exists:errata.md",
+   "check": "파일이 있다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "links:docs/practice-1.md",
+   "check": "상대 링크·앵커가 모두 실재한다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "links:docs/practice-2.md",
+   "check": "상대 링크·앵커가 모두 실재한다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "links:docs/errata.md",
+   "check": "상대 링크·앵커가 모두 실재한다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "links:README.md",
+   "check": "상대 링크·앵커가 모두 실재한다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "notebooks:44",
+   "check": "실습 노트북이 01~44 로 44개 있다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "chapters:1",
+   "check": "실습 1권 1~25장이 한 번씩 있다",
+   "result": "PASS",
+   "detail": "25장"
+  },
+  {
+   "id": "mapping:1",
+   "check": "장 번호·파일 번호(01~25)·제목·링크가 노트북과 맞다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "scope:1",
+   "check": "다른 권의 노트북 링크가 섞이지 않았다",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "sections:1",
+   "check": "환경 설정·설치·전체 내려받기·정오표·최신 수정사항 안내가 있다",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "chapters:2",
+   "check": "실습 2권 1~19장이 한 번씩 있다",
+   "result": "PASS",
+   "detail": "19장"
+  },
+  {
+   "id": "mapping:2",
+   "check": "장 번호·파일 번호(26~44)·제목·링크가 노트북과 맞다",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "scope:2",
+   "check": "다른 권의 노트북 링크가 섞이지 않았다",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "sections:2",
+   "check": "환경 설정·설치·전체 내려받기·정오표·최신 수정사항 안내가 있다",
+   "result": "PASS",
+   "detail": "[]"
+  },
+  {
+   "id": "readme:top",
+   "check": "README 머리(40줄 안)에 두 페이지 링크가 따로 있다",
+   "result": "PASS",
+   "detail": ""
+  }
+ ]
+}

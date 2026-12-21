@@ -1,0 +1,4 @@
+{"steps": [
+ {"run": "all"},
+ {"name": "importances", "code": "import json as _j, numpy as _np\n_raw = perm.importances\nprint('__PROBE__' + _j.dumps({'raw_shape': list(_raw.shape), 'raw_hex': [float(v).hex() for v in _raw.ravel()], 'mean_hex': [float(v).hex() for v in perm.importances_mean], 'std_hex': [float(v).hex() for v in perm.importances_std], 'gini_hex': [float(v).hex() for v in rf.feature_importances_], 'order': [int(v) for v in order], 'order_perm': [int(v) for v in order_perm], 'overlap': int(overlap), 'rf_n_jobs': rf.n_jobs, 'rf_n_estimators': rf.n_estimators, 'rf_random_state': rf.random_state, 'X_te_shape': list(X_te.shape)}))"}
+]}

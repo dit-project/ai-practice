@@ -1,0 +1,5 @@
+{"steps": [
+ {"run": "through", "cell_id": "a946db4e"},
+ {"run": "cell", "cell_id": "a946db4e", "note": "수정 전 코드: 같은 커널에서 다시 실행"},
+ {"name": "threads", "code": "import threading, json, socket\ns=socket.socket(); s.settimeout(1); r=s.connect_ex(('127.0.0.1', 8765)); s.close()\nprint('__PROBE__'+json.dumps({'threads':[t.name for t in threading.enumerate() if t.daemon and 'Thread-' in t.name][:10], 'port_8765_open': r==0, 'server_threads_alive': sum(t.is_alive() for t in threading.enumerate() if getattr(t,'_target',None) and getattr(t._target,'__name__','')=='run_server')}))"}
+]}

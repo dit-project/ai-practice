@@ -1,0 +1,86 @@
+{
+ "note": "로컬 '모의' 서버(응답은 고정 문구)로 잰 노트북별 API 호출 수 — 실제 API 비용 추정용. 실제 외부 API 는 호출하지 않았다.",
+ "per_notebook": {
+  "25": {
+   "calls": 16,
+   "tool_calls": 0,
+   "stream_calls": 1,
+   "prompt_chars": 656,
+   "max_out_tokens_requested": 1490,
+   "calls_without_max_tokens": 1,
+   "choices_requested": 16
+  },
+  "28": {
+   "calls": 12,
+   "tool_calls": 0,
+   "stream_calls": 0,
+   "prompt_chars": 2677,
+   "max_out_tokens_requested": 2850,
+   "calls_without_max_tokens": 0,
+   "choices_requested": 12
+  },
+  "29": {
+   "calls": 39,
+   "tool_calls": 0,
+   "stream_calls": 0,
+   "prompt_chars": 3671,
+   "max_out_tokens_requested": 4200,
+   "calls_without_max_tokens": 0,
+   "choices_requested": 39
+  },
+  "35": {
+   "calls": 10,
+   "tool_calls": 0,
+   "stream_calls": 0,
+   "prompt_chars": 872,
+   "max_out_tokens_requested": 3210,
+   "calls_without_max_tokens": 0,
+   "choices_requested": 14
+  },
+  "37": {
+   "calls": 8,
+   "tool_calls": 6,
+   "stream_calls": 0,
+   "prompt_chars": 459,
+   "max_out_tokens_requested": 4000,
+   "calls_without_max_tokens": 0,
+   "choices_requested": 8
+  },
+  "39": {
+   "calls": 24,
+   "tool_calls": 0,
+   "stream_calls": 0,
+   "prompt_chars": 6400,
+   "max_out_tokens_requested": 4700,
+   "calls_without_max_tokens": 0,
+   "choices_requested": 24
+  },
+  "43": {
+   "calls": 7,
+   "tool_calls": 0,
+   "stream_calls": 0,
+   "prompt_chars": 3173,
+   "max_out_tokens_requested": 2800,
+   "calls_without_max_tokens": 0,
+   "choices_requested": 7
+  },
+  "44": {
+   "calls": 28,
+   "tool_calls": 14,
+   "stream_calls": 0,
+   "prompt_chars": 21134,
+   "max_out_tokens_requested": 22400,
+   "calls_without_max_tokens": 0,
+   "choices_requested": 28
+  }
+ },
+ "total": {
+  "calls": 144,
+  "tool_calls": 20,
+  "stream_calls": 1,
+  "prompt_chars": 39042,
+  "max_out_tokens_requested": 45650,
+  "calls_without_max_tokens": 1,
+  "choices_requested": 148
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "results": [
+  {
+   "id": "S40-files",
+   "target": "셀 23 생성 파일",
+   "expected": [
+    ".dockerignore",
+    "Dockerfile",
+    "docker-compose.yml",
+    "main.py",
+    "requirements.txt"
+   ],
+   "actual": [
+    ".dockerignore",
+    "Dockerfile",
+    "docker-compose.yml",
+    "main.py",
+    "requirements.txt"
+   ],
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-boot",
+   "target": "uvicorn 실제 기동 → /health 200",
+   "expected": "30초 안",
+   "actual": "1.23s",
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-health",
+   "target": "GET /health",
+   "expected": {
+    "status": "ok",
+    "version": "1.0.0"
+   },
+   "actual": {
+    "status": "ok",
+    "version": "1.0.0"
+   },
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-answer",
+   "target": "POST /answer 정상 질문",
+   "expected": "200 + answer/sources/confidence/latency_ms",
+   "actual": [
+    200,
+    [
+     "answer",
+     "confidence",
+     "latency_ms",
+     "sources"
+    ]
+   ],
+   "result": "PASS",
+   "note": "답변은 교육용 하드코딩 (LLM 미연동)"
+  },
+  {
+   "id": "S40-empty",
+   "target": "POST /answer {'question': ''}",
+   "expected": 422,
+   "actual": 422,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-max-ok",
+   "target": "POST /answer {'question': '가가가가가가가가가가가가가가가가가가가가가가가가가가",
+   "expected": 200,
+   "actual": 200,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-too-long",
+   "target": "POST /answer {'question': '가가가가가가가가가가가가가가가가가가가가가가가가가가",
+   "expected": 422,
+   "actual": 422,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-topk0",
+   "target": "POST /answer {'question': 'x', 'top_k': 0}",
+   "expected": 422,
+   "actual": 422,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-topk11",
+   "target": "POST /answer {'question': 'x', 'top_k': 11}",
+   "expected": 422,
+   "actual": 422,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-missing",
+   "target": "POST /answer {}",
+   "expected": 422,
+   "actual": 422,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-type",
+   "target": "POST /answer {'question': 123}",
+   "expected": 422,
+   "actual": 422,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-badjson",
+   "target": "POST /answer 깨진 JSON",
+   "expected": 422,
+   "actual": 422,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-openapi",
+   "target": "GET /openapi.json 경로",
+   "expected": [
+    "/answer",
+    "/health"
+   ],
+   "actual": [
+    "/answer",
+    "/health"
+   ],
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-docs",
+   "target": "GET /docs (Swagger UI)",
+   "expected": 200,
+   "actual": 200,
+   "result": "PASS",
+   "note": ""
+  },
+  {
+   "id": "S40-concurrent",
+   "target": "동시 요청 200건 (50 스레드)",
+   "expected": "모두 200",
+   "actual": {
+    "200": 200
+   },
+   "result": "PASS",
+   "note": "0.38s"
+  },
+  {
+   "id": "S40-stop",
+   "target": "서버 종료 후 포트 해제",
+   "expected": true,
+   "actual": true,
+   "result": "PASS",
+   "note": "returncode=1"
+  },
+  {
+   "id": "S40-restart",
+   "target": "재기동 → /health 200 → 종료",
+   "expected": true,
+   "actual": [
+    true,
+    true
+   ],
+   "result": "PASS",
+   "note": ""
+  }
+ ],
+ "uvicorn_logs_tail": {
+  "uvicorn_62988.log": "/answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63176 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63187 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63186 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63189 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63193 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63195 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63191 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63192 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63194 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63196 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63185 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63197 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63188 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63190 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63178 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63198 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63199 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63200 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63201 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63202 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63203 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63204 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63205 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63207 - \"POST /answer HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63206 - \"POST /answer HTTP/1.1\" 200 OK\n",
+  "uvicorn_63211.log": "INFO:     Started server process [99960]\nINFO:     Waiting for application startup.\nINFO:main:서비스 시작\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:63211 (Press CTRL+C to quit)\nINFO:     127.0.0.1:63215 - \"GET /health HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:63216 - \"GET /health HTTP/1.1\" 200 OK\n"
+ },
+ "summary": {
+  "PASS": 17,
+  "FAIL": 0
+ }
+}

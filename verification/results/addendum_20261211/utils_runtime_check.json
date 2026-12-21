@@ -1,0 +1,13 @@
+{
+ "sha": "8f988b7ff8e55f298f772d3c9cf75dca22c354ae",
+ "files": {
+  "__init__.py": "IDENTICAL",
+  "common.py": "IDENTICAL",
+  "gpu.py": "IDENTICAL",
+  "seed.py": "IDENTICAL",
+  "verify.py": "IDENTICAL",
+  "viz.py": "IDENTICAL"
+ },
+ "extra_files_in_run": [],
+ "ok": true
+}

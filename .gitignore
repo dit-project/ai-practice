@@ -1,0 +1,38 @@
+# 가상환경
+venv/
+env/
+.venv/
+
+# 비밀 정보
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 노트북
+.ipynb_checkpoints/
+
+# 데이터·모델 (용량이 큼)
+# 주의: 내려받은 데이터셋은 저장소에 올리지 않는다.
+#       노트북을 실행하면 자동으로 다시 받아진다.
+data/FashionMNIST/
+data/MNIST/
+data/CIFAR10/
+data/cache/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# 편집기
+.vscode/
+.idea/
+
+# 실행 산출물
+outputs/
+
+# 5장에서 독자가 직접 만드는 파일
+CLAUDE.md

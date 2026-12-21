@@ -1,0 +1,39 @@
+{
+ "python": "3.13.17",
+ "platform": "win32",
+ "httpx": "0.28.1",
+ "uvicorn": "0.53.0",
+ "loop": "asyncio.SelectorEventLoop",
+ "steps": [
+  {
+   "held_connections": 200,
+   "server_thread_alive": true,
+   "server_error": []
+  },
+  {
+   "held_connections": 400,
+   "server_thread_alive": true,
+   "server_error": []
+  },
+  {
+   "held_connections": 500,
+   "server_thread_alive": true,
+   "server_error": []
+  },
+  {
+   "held_connections": 520,
+   "server_thread_alive": false,
+   "server_error": [
+    "ValueError('too many file descriptors in select()')"
+   ]
+  },
+  {
+   "held_connections": 600,
+   "server_thread_alive": false,
+   "server_error": [
+    "ValueError('too many file descriptors in select()')"
+   ]
+  }
+ ],
+ "note": "Windows 의 select() 는 소켓 512개까지다 — 그 근처에서 서버 스레드가 ValueError 로 끝난다. 노트북의 최대 동시 요청은 200."
+}

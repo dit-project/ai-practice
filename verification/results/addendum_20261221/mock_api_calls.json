@@ -1,0 +1,50 @@
+{
+ "note": "로컬 '모의' 서버(응답은 고정 문구)로 잰 노트북별 호출 수. 실제 외부 API 는 호출하지 않았다.",
+ "per_notebook": {
+  "25": {
+   "calls": 16,
+   "tool_calls": 0,
+   "stream_calls": 1
+  },
+  "28": {
+   "calls": 12,
+   "tool_calls": 0,
+   "stream_calls": 0
+  },
+  "29": {
+   "calls": 39,
+   "tool_calls": 0,
+   "stream_calls": 0
+  },
+  "35": {
+   "calls": 10,
+   "tool_calls": 0,
+   "stream_calls": 0
+  },
+  "37": {
+   "calls": 8,
+   "tool_calls": 6,
+   "stream_calls": 0
+  },
+  "39": {
+   "calls": 24,
+   "tool_calls": 0,
+   "stream_calls": 0
+  },
+  "43": {
+   "calls": 7,
+   "tool_calls": 0,
+   "stream_calls": 0
+  },
+  "44": {
+   "calls": 28,
+   "tool_calls": 14,
+   "stream_calls": 0
+  }
+ },
+ "total": {
+  "calls": 144,
+  "tool_calls": 20,
+  "stream_calls": 1
+ }
+}

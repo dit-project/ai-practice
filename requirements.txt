@@ -1,0 +1,77 @@
+# ============================================
+# 『실습으로 배우는 인공지능』 공통 패키지
+# ============================================
+# 주의: PyTorch(torch/torchvision/torchaudio)는 여기에 없습니다.
+#       CUDA 버전을 지정해 따로 설치해야 합니다.
+#       https://pytorch.org/get-started/locally/ 참조
+#
+#       예) pip install torch torchvision torchaudio \
+#             --index-url https://download.pytorch.org/whl/cu128
+#       (2026-12 현재 cu128 인덱스의 최신은 torch 2.11.0 이다. 출판 검증은
+#        torch 2.14.1 — cu130 인덱스 또는 CPU 빌드 — 로 했다.)
+#
+#       torchvision 은 14번 노트북부터 필요합니다.
+#       데이터셋 다운로드 기능이 여기에 들어 있습니다.
+# ============================================
+
+# 수치 계산·시각화
+numpy
+# 한글 폰트 폴백(영문 DejaVu + 한글)에 3.6 이상이 필요합니다 (실습 1권 3장 1절)
+matplotlib>=3.6
+pandas
+scipy
+
+# 머신러닝
+scikit-learn
+
+# 노트북 실행
+jupyter
+ipykernel
+ipywidgets
+
+# 강화학습 (17번 노트북)
+gymnasium
+
+# LLM (23번 노트북부터)
+transformers
+
+# API 연동 (25번 노트북)
+openai
+
+# 임베딩·검색 (27번 노트북)
+sentence-transformers
+
+# 벡터 DB (28번 노트북)
+chromadb
+
+# 파인튜닝 (31~32번 노트북)
+peft
+accelerate
+
+# 배포 (40번 노트북) — 없으면 40번의 서버 셀이 ModuleNotFoundError 로 멈춘다
+fastapi
+uvicorn
+# 40번이 TestClient 와 실행 중인 서버 호출에 쓴다 (openai 와 함께 깔리지만 직접 import 하므로 적어 둔다)
+httpx
+# 책에 실린 40번 코드는 requests 로 서버를 호출한다 — 책의 코드를 그대로 입력해 실행할 때를 위해 남겨 둔다
+# (저장소의 40번은 2026-12-21 부터 httpx 를 쓴다 — docs/errata.md)
+requests
+
+# 유틸
+tqdm
+python-dotenv
+
+# 선택: 32번 8절의 실제 4비트 QLoRA 학습을 직접 해 보려면 (CUDA GPU 전용)
+#   pip install bitsandbytes
+
+# ============================================
+# 확인된 버전 (2026-12-08 출판 검증 — Windows 11, Python 3.13.17·3.14.0, GPU(cu130)·CPU, API 키 없음)
+#   numpy 2.5.3, matplotlib 3.11.2, pandas 3.0.5, scipy 1.18.1, scikit-learn 1.9.1,
+#   torch 2.14.1, torchvision 0.29.1, gymnasium 1.4.0, transformers 5.19.0, tokenizers 0.23.3,
+#   openai 3.31.0, sentence-transformers 6.1.0, chromadb 1.5.9, peft 0.21.2, accelerate 1.15.0,
+#   python-dotenv 1.2.3, fastapi 0.143.1, uvicorn 0.53.0, pydantic 2.13.5, httpx 0.28.1, pillow 12.3.0,
+#   requests 2.34.2, jupyter 1.1.1, ipykernel 7.4.0  (선택: bitsandbytes 0.50.2)
+#   전체 목록은 requirements-lock.txt — PyTorch 는 위 주의대로 따로 설치한다.
+# [변동 가능] 이 파일은 버전을 고정하지 않았다. 새 버전에서 API 이름이 바뀌어 오류가 나면
+#            requirements-lock.txt 의 버전으로 맞춰 설치해 본다 (예: pip install "transformers==5.19.0").
+# ============================================

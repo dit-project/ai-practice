@@ -1,0 +1,93 @@
+{
+ "dir": "outputs/deploy",
+ "checks": {
+  "exists:Dockerfile": {
+   "ok": true,
+   "detail": "717 bytes"
+  },
+  "exists:docker-compose.yml": {
+   "ok": true,
+   "detail": "369 bytes"
+  },
+  "exists:.dockerignore": {
+   "ok": true,
+   "detail": "53 bytes"
+  },
+  "exists:main.py": {
+   "ok": true,
+   "detail": "1406 bytes"
+  },
+  "exists:requirements.txt": {
+   "ok": true,
+   "detail": "88 bytes"
+  },
+  "dockerfile:FROM": {
+   "ok": true,
+   "detail": ""
+  },
+  "dockerfile:WORKDIR": {
+   "ok": true,
+   "detail": ""
+  },
+  "dockerfile:COPY": {
+   "ok": true,
+   "detail": ""
+  },
+  "dockerfile:RUN": {
+   "ok": true,
+   "detail": ""
+  },
+  "dockerfile:EXPOSE": {
+   "ok": true,
+   "detail": ""
+  },
+  "dockerfile:CMD": {
+   "ok": true,
+   "detail": ""
+  },
+  "dockerfile:COPY requirements.txt 가 실제로 있음": {
+   "ok": true,
+   "detail": ""
+  },
+  "dockerfile:CMD 가 uvicorn main:app": {
+   "ok": true,
+   "detail": "['uvicorn', 'main:app', '--host', '0.0.0.0', '--port', '8000']"
+  },
+  "dockerfile:EXPOSE 와 CMD 포트 일치": {
+   "ok": true,
+   "detail": "EXPOSE 8000"
+  },
+  "main.py 구문": {
+   "ok": true,
+   "detail": ""
+  },
+  "main.py 에 FastAPI app": {
+   "ok": true,
+   "detail": ""
+  },
+  "main.py 에 /health (HEALTHCHECK 대상)": {
+   "ok": true,
+   "detail": ""
+  },
+  "compose: YAML 해석": {
+   "ok": true,
+   "detail": ""
+  },
+  "compose: build 와 포트 8000": {
+   "ok": true,
+   "detail": "['8000:8000']"
+  },
+  ".dockerignore 가 .env 를 뺀다 (비밀정보)": {
+   "ok": true,
+   "detail": ""
+  },
+  "deploy requirements 에 fastapi·uvicorn": {
+   "ok": true,
+   "detail": "fastapi>=0.100.0 uvicorn[standard]>=0.23.0 pydantic>=2.0.0 sentence-transformers>=2.2.0"
+  }
+ },
+ "note": "파일 생성·내용 정적 검사만 했다. docker build·docker run 은 하지 않았다 (이 PC 에 Docker 없음).",
+ "ok": true,
+ "passed": 21,
+ "total": 21
+}

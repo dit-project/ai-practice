@@ -1,0 +1,49 @@
+{
+ "python": "3.13.17",
+ "platform": "win32",
+ "uvicorn": "0.53.0",
+ "httpx": "0.28.1",
+ "rounds": 2,
+ "aborts_per_round": 300,
+ "runs": [
+  {
+   "loop": "proactor",
+   "port": 62581,
+   "requests_ok": 702,
+   "requests_failed": 702,
+   "request_fail_samples": [
+    "ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다",
+    "ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다",
+    "ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다"
+   ],
+   "aborted_connect_errors": 396,
+   "request_after_aborts_ok": "ConnectError: [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다",
+   "log_records": 2,
+   "log_records_during_shutdown": 0,
+   "log_records_with_10022": 0,
+   "log_samples": [
+    "Accept failed on a socket\nsocket: <asyncio.TransportSocket fd=628, family=2, type=1, proto=0, laddr=('127.0.0.1', 62581)> | OSError: [WinError 64] 지정된 네트워크 이름을 더 이상 사용할 수 없습니다",
+    "Task exception was never retrieved\nfuture: <Task finished name='Task-1408' coro=<IocpProactor.accept.<locals>.accept_coro() done, defined at <work>\\py313\\Lib\\asyncio\\windows_events.py:564> exception=OSError(22, '지정된 네트워크 이름을 더 이상 사용할 수 없습니다', N"
+   ],
+   "thread_alive_after_stop": false,
+   "thread_errors": [],
+   "listening_socket_closed": true
+  },
+  {
+   "loop": "selector",
+   "port": 59058,
+   "requests_ok": 1404,
+   "requests_failed": 0,
+   "request_fail_samples": [],
+   "aborted_connect_errors": 0,
+   "request_after_aborts_ok": true,
+   "log_records": 0,
+   "log_records_during_shutdown": 0,
+   "log_records_with_10022": 0,
+   "log_samples": [],
+   "thread_alive_after_stop": false,
+   "thread_errors": [],
+   "listening_socket_closed": true
+  }
+ ]
+}

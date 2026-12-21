@@ -1,0 +1,2891 @@
+{
+ "method": "IPython AST 변환기로 assert 문 앞뒤에 계수를 넣어, 실제로 실행된 assert 와 통과한 assert 를 센다 (실패하면 AssertionError 로 셀이 멈추므로 '실행-통과' 차이가 곧 실패 수). 정적 개수는 코드에 적힌 assert 문 수.",
+ "issues": [],
+ "notebooks": {
+  "setup_check.ipynb": {
+   "number": "00",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part1/01_setup_environment.ipynb": {
+   "number": "01",
+   "asserts_static": 1,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-gpu-rerun01": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part1/02_numpy_basics.ipynb": {
+   "number": "02",
+   "asserts_static": 9,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part1/03_matplotlib_visualization.ipynb": {
+   "number": "03",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part1/04_linear_regression_numpy.ipynb": {
+   "number": "04",
+   "asserts_static": 5,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 5,
+     "passed": 5,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part1/05_claude_code_vibe_coding.ipynb": {
+   "number": "05",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part1/06_data_preprocessing.ipynb": {
+   "number": "06",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part2/07_sklearn_supervised.ipynb": {
+   "number": "07",
+   "asserts_static": 4,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part2/08_sklearn_unsupervised_eval.ipynb": {
+   "number": "08",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part2/09_tree_ensemble.ipynb": {
+   "number": "09",
+   "asserts_static": 7,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part2/10_perceptron_mlp_numpy.ipynb": {
+   "number": "10",
+   "asserts_static": 5,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part2/11_backprop_numpy.ipynb": {
+   "number": "11",
+   "asserts_static": 9,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 9,
+     "passed": 9,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part3/12_pytorch_basics.ipynb": {
+   "number": "12",
+   "asserts_static": 7,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part3/13_optimizers.ipynb": {
+   "number": "13",
+   "asserts_static": 1,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part3/14_regularization.ipynb": {
+   "number": "14",
+   "asserts_static": 1,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part3/15_cnn_practice.ipynb": {
+   "number": "15",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part4/16_rnn_lstm_practice.ipynb": {
+   "number": "16",
+   "asserts_static": 6,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part4/17_reinforcement_learning.ipynb": {
+   "number": "17",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part4/18_autoencoder_vae.ipynb": {
+   "number": "18",
+   "asserts_static": 3,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part4/19_gan_diffusion.ipynb": {
+   "number": "19",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 10,
+     "passed": 10,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part5/20_attention_from_scratch.ipynb": {
+   "number": "20",
+   "asserts_static": 14,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part5/21_transformer_encoder.ipynb": {
+   "number": "21",
+   "asserts_static": 6,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 75,
+     "passed": 75,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part5/22_transformer_decoder.ipynb": {
+   "number": "22",
+   "asserts_static": 3,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 8,
+     "passed": 8,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part5/23_huggingface_basics.ipynb": {
+   "number": "23",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part5/24_generation_and_chatml.ipynb": {
+   "number": "24",
+   "asserts_static": 3,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 3,
+     "passed": 3,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part5/25_llm_api.ipynb": {
+   "number": "25",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "mock-api": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai-4omini": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part6/26_tokenizer_training.ipynb": {
+   "number": "26",
+   "asserts_static": 4,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part6/27_embedding_search.ipynb": {
+   "number": "27",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part6/28_rag_pipeline.ipynb": {
+   "number": "28",
+   "asserts_static": 1,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "mock-api": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "mock-api-404": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "mock-api-401": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "mock-api-429": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "real-api-openai": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "real-api-openai-4omini": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 1,
+     "passed": 1,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part6/29_advanced_rag.ipynb": {
+   "number": "29",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "mock-api": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai-4omini": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part6/30_transfer_learning.ipynb": {
+   "number": "30",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part6/31_sft_practice.ipynb": {
+   "number": "31",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part6/32_lora_qlora.ipynb": {
+   "number": "32",
+   "asserts_static": 5,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 14,
+     "passed": 14,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part6/33_quantization.ipynb": {
+   "number": "33",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 2,
+     "passed": 2,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part7/34_dpo_alignment.ipynb": {
+   "number": "34",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 6,
+     "passed": 6,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part7/35_reasoning_cot.ipynb": {
+   "number": "35",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "mock-api": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai-4omini": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part7/36_multimodal_clip.ipynb": {
+   "number": "36",
+   "asserts_static": 2,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 4,
+     "passed": 4,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part7/37_ai_agent.ipynb": {
+   "number": "37",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "mock-api": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai-4omini": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part7/38_mcp_multiagent.ipynb": {
+   "number": "38",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part7/39_evaluation.ipynb": {
+   "number": "39",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "mock-api": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai-4omini": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part7/40_deployment.ipynb": {
+   "number": "40",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part7/41_llm_serving.ipynb": {
+   "number": "41",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part8/42_review.ipynb": {
+   "number": "42",
+   "asserts_static": 7,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 7,
+     "passed": 7,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part8/43_project_doc_qa.ipynb": {
+   "number": "43",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "mock-api": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai-4omini": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  },
+  "part8/44_project_analysis_agent.ipynb": {
+   "number": "44",
+   "asserts_static": 0,
+   "runs": {
+    "baseline-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "baseline-cpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "final-314-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-setup": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "reader-cpu": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "mock-api": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "real-api-openai-4omini": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "prev-b7d4fa1-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-gpu-seq": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    },
+    "interim-839b8cd-cpu-ind": {
+     "executed": 0,
+     "passed": 0,
+     "status": "COMPLETED"
+    }
+   }
+  }
+ }
+}

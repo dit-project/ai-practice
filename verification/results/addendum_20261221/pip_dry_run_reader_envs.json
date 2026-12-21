@@ -1,0 +1,15 @@
+{
+ "note": "12-08 에 setup.sh 로 만든 독자 설치 가상환경에 이 커밋의 requirements.txt 를 설치하면 무엇이 더 깔리는지 (pip --dry-run, 설치하지 않음)",
+ "environments": {
+  "reader-setup": {
+   "would_install": [],
+   "exit": "0",
+   "requirement_lines_already_satisfied": 192
+  },
+  "reader-cpu": {
+   "would_install": [],
+   "exit": "0",
+   "requirement_lines_already_satisfied": 192
+  }
+ }
+}

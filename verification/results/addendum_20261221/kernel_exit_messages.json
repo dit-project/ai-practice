@@ -1,0 +1,95 @@
+{
+ "note": "실행기 콘솔에 남은 커널 프로세스의 stderr — 알려진 ipykernel 안내 한 줄(암호화 없는 TCP)은 뺐다. 노트북 셀의 출력은 여기 없다.",
+ "this_run": {
+  "gpu-seq": {
+   "notebooks": 45,
+   "notebooks_with_messages": 1,
+   "signatures": {
+    "resource_tracker": 0,
+    "KeyError": 0,
+    "WinError": 0,
+    "Traceback": 0
+   },
+   "messages": {
+    "setup_check.ipynb": [
+     "<work>\\venv313\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional sel",
+     "  self._get_loop()"
+    ]
+   }
+  },
+  "cpu-ind": {
+   "notebooks": 45,
+   "notebooks_with_messages": 1,
+   "signatures": {
+    "resource_tracker": 0,
+    "KeyError": 0,
+    "WinError": 0,
+    "Traceback": 0
+   },
+   "messages": {
+    "part8/44_project_analysis_agent.ipynb": [
+     "<work>\\venv313\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional sel",
+     "  self._get_loop()"
+    ]
+   }
+  },
+  "py314": {
+   "notebooks": 45,
+   "notebooks_with_messages": 1,
+   "signatures": {
+    "resource_tracker": 0,
+    "KeyError": 0,
+    "WinError": 0,
+    "Traceback": 0
+   },
+   "messages": {
+    "setup_check.ipynb": [
+     "<work>\\venv313\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional sel",
+     "  self._get_loop()"
+    ]
+   }
+  },
+  "reader-setup": {
+   "notebooks": 45,
+   "notebooks_with_messages": 2,
+   "signatures": {
+    "resource_tracker": 0,
+    "KeyError": 0,
+    "WinError": 0,
+    "Traceback": 0
+   },
+   "messages": {
+    "setup_check.ipynb": [
+     "<work>\\venv313\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional sel",
+     "  self._get_loop()"
+    ],
+    "part6/31_sft_practice.ipynb": [
+     "<work>\\venv313\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional sel",
+     "  self._get_loop()"
+    ]
+   }
+  },
+  "reader-cpu": {
+   "notebooks": 45,
+   "notebooks_with_messages": 1,
+   "signatures": {
+    "resource_tracker": 0,
+    "KeyError": 0,
+    "WinError": 0,
+    "Traceback": 0
+   },
+   "messages": {
+    "setup_check.ipynb": [
+     "<work>\\venv313\\Lib\\site-packages\\zmq\\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional sel",
+     "  self._get_loop()"
+    ]
+   }
+  }
+ },
+ "previous_gpu_seq_ddd9913": {
+  "resource_tracker": 1,
+  "KeyError": 1,
+  "WinError": 0,
+  "Traceback": 1
+ }
+}

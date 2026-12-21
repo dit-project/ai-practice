@@ -1,0 +1,839 @@
+파일	셀	셀 ID	셀 종류	위치	이론편 참조	차례의 제목	판정	문맥(저장소 문장)
+setup_check.ipynb	7	05ecd1f4	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	이론편 22.5절의 계산 기준을 따릅니다.
+setup_check.ipynb	12	7e9811a0	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	"print(f""  A @ x = {y}  (이론편 4.2절 값: [4, 9])"")"
+setup_check.ipynb	12	7e9811a0	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	# 이론편 10.4절 값 검증 (12장에서 다루는 것)
+setup_check.ipynb	12	7e9811a0	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(f""  이론편 10.4절 값: [-0.1614, -0.1516]"")"
+part1/01_setup_environment.ipynb	8	976af675	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	이론편 22.5절에서 계산했듯, 파라미터 하나가 차지하는 공간은 정밀도에 따라 정해진다.
+part1/01_setup_environment.ipynb	9	e522af0a	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""이 GPU로 가능한 작업 (이론편 22.5절 계산 기준)"")"
+part1/01_setup_environment.ipynb	12	5be2d229	markdown	본문	4.2절	행렬 연산의 기하학적 의미	OK	이론편 4.2절에서 손으로 계산했던 행렬 곱을 그대로 써서 값이 맞는지도 함께 확인한다.
+part1/01_setup_environment.ipynb	13	dafc5a56	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	# --- 6-1. 정확성: 이론편 4.2절 값과 대조 ---
+part1/01_setup_environment.ipynb	13	dafc5a56	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	"print(""[정확성] 이론편 4.2절 예제  A @ x"")"
+part1/01_setup_environment.ipynb	16	ec56ed21	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"seed_code = '''""""""재현성을 위한 시드 고정 (이론편 11.6절 참조)"""""""
+part1/01_setup_environment.ipynb	16	ec56ed21	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	이론편 11.6절에서 다룬 세 곳을 모두 다룬다.
+part1/01_setup_environment.ipynb	18	97a9f504	markdown	본문	4장	AI를 위한 수학 I — 선형대수	OK	**2. NumPy 기초 — 벡터와 행렬을 코드로** — 이론편 4장에서 다룬 벡터·행렬을 코드로 다룬다.
+part1/01_setup_environment.ipynb	18	97a9f504	markdown	본문	4.2절	행렬 연산의 기하학적 의미	OK	이론편 4.2절에서 손으로 계산했던 선형결합을 직접 확인해 본다.
+part1/01_setup_environment.ipynb	19	17a43cb0	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	이론편 22.5절의 메모리 계산 기준을 따른다.
+part1/01_setup_environment.ipynb	20	e4175d97	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	# --- 오른쪽: 모델 크기별 메모리 (이론편 22.5절) ---
+part1/01_setup_environment.ipynb	20	e4175d97	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""오른쪽 그래프의 요지 (이론편 22.5절)"")"
+part1/02_numpy_basics.ipynb	0	eb80bf46	markdown	머리말	4장	AI를 위한 수학 I — 선형대수	OK	> **제2장** · **이론편 대응: 4장 (AI를 위한 수학 I — 선형대수)**
+part1/02_numpy_basics.ipynb	0	eb80bf46	markdown	본문	4장	AI를 위한 수학 I — 선형대수	OK	이론편 4장에서 손으로 계산했던 것들을 코드로 확인한다. 다루는 값은 다음과 같다.
+part1/02_numpy_basics.ipynb	4	9f19e68f	markdown	본문	4.1절	벡터·행렬: AI가 데이터를 표현하는 언어	OK	## 2. 데이터를 벡터로 — 이론편 4.1절
+part1/02_numpy_basics.ipynb	4	9f19e68f	markdown	본문	4.1절	벡터·행렬: AI가 데이터를 표현하는 언어	OK	"이론편 4.1절에서 ""서로 다른 데이터가 벡터라는 하나의 형식으로 바뀐다""고 했다."
+part1/02_numpy_basics.ipynb	5	5740c906	code	본문	4.1절	벡터·행렬: AI가 데이터를 표현하는 언어	OK	"print(f""펼친 모양   : {vector.shape}   ← 이론편 4.1절의 784차원"")"
+part1/02_numpy_basics.ipynb	5	5740c906	code	본문	4.1절	벡터·행렬: AI가 데이터를 표현하는 언어	OK	"print(""[OK] 이론편 4.1절과 일치 — 이미지 한 장이 784개 숫자의 나열이 되었다"")"
+part1/02_numpy_basics.ipynb	6	d3df8314	markdown	본문	12.1절	완전연결 신경망의 이미지 처리 한계	OK	"**여기서 잃는 것도 생각해 보자.** 이론편 12.1절에서 다뤘듯, 이렇게 펼치면 ""이 픽셀 옆에 저 픽셀이 있다""는"
+part1/02_numpy_basics.ipynb	7	4070aeb5	markdown	본문	4.2절	행렬 연산의 기하학적 의미	OK	## 3. 행렬 곱 — 이론편 4.2절 값 검증 ★
+part1/02_numpy_basics.ipynb	7	4070aeb5	markdown	본문	4.2절	행렬 연산의 기하학적 의미	OK	이론편 4.2절에서 손으로 계산했던 예제를 그대로 확인한다.
+part1/02_numpy_basics.ipynb	8	6de99daf	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	"print(""이론편 4.2절 값 검증"")"
+part1/02_numpy_basics.ipynb	8	6de99daf	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	# 방법 2: 열의 선형결합 (이론편 4.2절의 관점)
+part1/02_numpy_basics.ipynb	8	6de99daf	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	"print(""[OK] 두 방법 모두 이론편 4.2절 손계산과 일치"")"
+part1/02_numpy_basics.ipynb	10	8b39dda6	code	본문	4.5절	선형대수가 신경망 연산에 쓰이는 방식	OK	"print(""→ 신경망의 층 계산은 대부분 @ 를 쓴다 (이론편 4.5절)"")"
+part1/02_numpy_basics.ipynb	15	f2ed3443	markdown	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	## 5. 고유값과 고유벡터 — 이론편 4.3절 값 검증 ★
+part1/02_numpy_basics.ipynb	15	f2ed3443	markdown	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	이론편 4.3절에서 특성방정식을 풀어 손으로 구했던 값을 확인한다.
+part1/02_numpy_basics.ipynb	16	cd04284e	code	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	"print(""이론편 4.3절 값 검증"")"
+part1/02_numpy_basics.ipynb	16	cd04284e	code	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	"print(""[OK] 이론편 4.3절 손계산과 완전히 일치"")"
+part1/02_numpy_basics.ipynb	19	c1c35423	markdown	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	### 고유값의 거듭제곱 — 이론편 4.3절
+part1/02_numpy_basics.ipynb	19	c1c35423	markdown	본문	11.2절	Vanishing/Exploding Gradient 문제	OK	이 성질이 왜 중요한지는 이론편 11.2절(그래디언트 소실)과 13.3절(장기 의존성)에서 다뤘다.
+part1/02_numpy_basics.ipynb	20	5da559cc	code	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	"print(""고유값의 거듭제곱 (이론편 4.3절)"")"
+part1/02_numpy_basics.ipynb	20	5da559cc	code	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	"print(""고유값에 따른 변화 (이론편 4.3절 표)"")"
+part1/02_numpy_basics.ipynb	20	5da559cc	code	본문	11.2절	Vanishing/Exploding Gradient 문제	OK	"print(""→ 1에서 조금만 벗어나도 반복될수록 차이가 커진다 (이론편 11.2절)"")"
+part1/02_numpy_basics.ipynb	21	e5a6f1e6	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	## 6. SVD와 차원 축소 — 이론편 4.4절 값 검증 ★
+part1/02_numpy_basics.ipynb	21	e5a6f1e6	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	이론편 4.4절의 학생 성적표 예제를 그대로 확인한다. 학생 4명 × 과목 3개 점수를
+part1/02_numpy_basics.ipynb	22	0b7a8870	code	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"print(""이론편 4.4절 값 검증 — 학생 성적표 SVD"")"
+part1/02_numpy_basics.ipynb	22	0b7a8870	code	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"print(""[OK] 이론편 4.4절 손계산과 일치"")"
+part1/02_numpy_basics.ipynb	23	62f0c6d9	markdown	본문	15장	생성 모델 I — Autoencoder와 VAE	OK	이 둘을 곱하는 것만으로 원본이 거의 복원된다. 이 발상이 이론편 15장 잠재 공간,
+part1/02_numpy_basics.ipynb	25	cddae6f9	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	이론편 4.4절의 PCA 그림을 직접 그려 본다.
+part1/02_numpy_basics.ipynb	27	eb1eab17	code	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"print(""  이론편 4.4절의 저차원 근사가 작동하는 이유다."")"
+part1/03_matplotlib_visualization.ipynb	0	be2f5d52	markdown	머리말	4.4절	SVD와 차원 축소의 수학적 배경	OK	> **제3장** · **이론편 대응: 4.4절 (SVD와 차원 축소), 5.4절 (경사하강법)**
+part1/03_matplotlib_visualization.ipynb	0	be2f5d52	markdown	머리말	5.4절	경사하강법의 원리와 변형	OK	> **제3장** · **이론편 대응: 4.4절 (SVD와 차원 축소), 5.4절 (경사하강법)**
+part1/03_matplotlib_visualization.ipynb	0	be2f5d52	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	이론편 11.6절에서 손실 곡선 세 가지 패턴을 봤는데, 그것을 직접 그려 본다.
+part1/03_matplotlib_visualization.ipynb	8	e54356c3	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	## 3. 손실 곡선 읽기 — 이론편 11.6절
+part1/03_matplotlib_visualization.ipynb	8	e54356c3	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	이론편 11.6절에서 손실 곡선의 세 가지 패턴을 봤다. 실제로 그려 보면서
+part1/03_matplotlib_visualization.ipynb	11	166364c1	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	## 4. PCA 주성분 시각화 — 이론편 4.4절 ★
+part1/03_matplotlib_visualization.ipynb	11	166364c1	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"이론편 4.4절 그림 4-4에서 ""데이터가 퍼진 방향""을 찾아 차원을 줄이는 과정을 봤다."
+part1/03_matplotlib_visualization.ipynb	11	166364c1	markdown	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	3. **공분산 행렬의 고유벡터**가 주성분 방향이다 (이론편 4.3~4.4절)
+part1/03_matplotlib_visualization.ipynb	11	166364c1	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	3. **공분산 행렬의 고유벡터**가 주성분 방향이다 (이론편 4.3~4.4절)
+part1/03_matplotlib_visualization.ipynb	12	c2983b57	code	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"print(""  (이론편 4.4절에서 '약 97%'라고 한 값)"")"
+part1/03_matplotlib_visualization.ipynb	14	772c712f	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"이론편 4.4절에서 ""PCA의 주성분은 SVD로 분해했을 때 나오는 성분과 같다""고 했다."
+part1/03_matplotlib_visualization.ipynb	15	57a4105e	code	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"print(""[OK] 이론편 4.4절 서술과 일치 — 두 방법은 같은 것을 계산한다"")"
+part1/03_matplotlib_visualization.ipynb	16	929f8d5a	markdown	본문	5.4절	경사하강법의 원리와 변형	OK	## 5. 경사하강 궤적 — 이론편 5.4절
+part1/03_matplotlib_visualization.ipynb	16	929f8d5a	markdown	본문	5.4절	경사하강법의 원리와 변형	OK	이론편 5.4절에서 $L(w) = (w-3)^2$을 여섯 걸음 걸어 최솟값에 다가가는 과정을 표로 봤다.
+part1/03_matplotlib_visualization.ipynb	17	73d5a87a	code	본문	5.4절	경사하강법의 원리와 변형	OK	# 이론편 5.4절과 같은 설정
+part1/03_matplotlib_visualization.ipynb	17	73d5a87a	code	본문	5.4절	경사하강법의 원리와 변형	OK	"print(""경사하강 궤적 (이론편 5.4절 검증)"")"
+part1/03_matplotlib_visualization.ipynb	17	73d5a87a	code	본문	5.4절	경사하강법의 원리와 변형	OK	"print(""[OK] 이론편 5.4절 손계산과 일치"")"
+part1/03_matplotlib_visualization.ipynb	23	05264e2c	markdown	본문	5장	AI를 위한 수학 II — 미적분과 최적화	OK	**4. 선형회귀 직접 구현 — NumPy만으로** — 이론편 5장의 경사하강법으로 실제 데이터에 직선을 맞춘다.
+part1/04_linear_regression_numpy.ipynb	0	220672be	markdown	머리말	5장	AI를 위한 수학 II — 미적분과 최적화	OK	> **제4장** · **이론편 대응: 5장 (미적분과 최적화), 8.2절 (회귀), 11.6절 (에폭·배치)**
+part1/04_linear_regression_numpy.ipynb	0	220672be	markdown	머리말	8.2절	지도학습: 회귀와 분류	OK	> **제4장** · **이론편 대응: 5장 (미적분과 최적화), 8.2절 (회귀), 11.6절 (에폭·배치)**
+part1/04_linear_regression_numpy.ipynb	0	220672be	markdown	머리말	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	> **제4장** · **이론편 대응: 5장 (미적분과 최적화), 8.2절 (회귀), 11.6절 (에폭·배치)**
+part1/04_linear_regression_numpy.ipynb	0	220672be	markdown	본문	5장	AI를 위한 수학 II — 미적분과 최적화	OK	이론편 5장에서 배운 경사하강법으로 **실제 데이터에 직선을 맞춘다.** 라이브러리 없이 NumPy만 쓴다.
+part1/04_linear_regression_numpy.ipynb	1	67545e99	markdown	본문	8.2절	지도학습: 회귀와 분류	OK	이론편 8.2절에서 회귀의 예로 들었던 문제를 실제 데이터로 만든다.
+part1/04_linear_regression_numpy.ipynb	3	ec9024dd	markdown	본문	8.2절	지도학습: 회귀와 분류	OK	## 2. 손실함수 — 이론편 8.2절
+part1/04_linear_regression_numpy.ipynb	3	ec9024dd	markdown	본문	8.2절	지도학습: 회귀와 분류	OK	이론편 8.2절에서 다룬 평균제곱오차(MSE)를 쓴다.
+part1/04_linear_regression_numpy.ipynb	4	5ff003c4	code	본문	8.2절	지도학습: 회귀와 분류	OK	"""""""평균제곱오차 (이론편 8.2절)"""""""
+part1/04_linear_regression_numpy.ipynb	4	5ff003c4	code	본문	8.2절	지도학습: 회귀와 분류	OK	# 이론편 8.2절의 아파트 3채 예제로 함수 검증
+part1/04_linear_regression_numpy.ipynb	4	5ff003c4	code	본문	8.2절	지도학습: 회귀와 분류	OK	"print(""손실함수 검증 (이론편 8.2절)"")"
+part1/04_linear_regression_numpy.ipynb	4	5ff003c4	code	본문	8.2절	지도학습: 회귀와 분류	OK	"print(""[OK] 이론편 8.2절 손계산과 일치"")"
+part1/04_linear_regression_numpy.ipynb	5	c6c46ba4	markdown	본문	5.2절	편미분과 그래디언트(Gradient)	OK	## 3. 그래디언트 — 이론편 5.2절
+part1/04_linear_regression_numpy.ipynb	5	c6c46ba4	markdown	본문	5.2절	편미분과 그래디언트(Gradient)	OK	손실을 줄이려면 어느 방향으로 $w$와 $b$를 움직여야 할까. 이론편 5.2절에서 다룬 편미분으로 구한다.
+part1/04_linear_regression_numpy.ipynb	6	9e023e3a	code	본문	5.2절	편미분과 그래디언트(Gradient)	OK	"""""""손실함수의 편미분 (이론편 5.2절)"""""""
+part1/04_linear_regression_numpy.ipynb	6	9e023e3a	code	본문	5.1절	미분이 AI에서 갖는 의미: 변화율과 학습	OK	# 이론편 5.1절의 정의: (L(w+h) - L(w)) / h
+part1/04_linear_regression_numpy.ipynb	7	42009d36	markdown	본문	5.1절	미분이 AI에서 갖는 의미: 변화율과 학습	OK	방금 한 것이 **그래디언트 체크**다. 손으로 유도한 미분식이 맞는지 이론편 5.1절의 정의로 확인하는 것이다.
+part1/04_linear_regression_numpy.ipynb	8	41e40f58	markdown	본문	5.4절	경사하강법의 원리와 변형	OK	이제 이론편 5.4절의 갱신 규칙을 그대로 적용한다.
+part1/04_linear_regression_numpy.ipynb	9	6c5c796e	code	본문	5.4절	경사하강법의 원리와 변형	OK	"""""""경사하강법으로 w, b를 학습한다 (이론편 5.4절)"""""""
+part1/04_linear_regression_numpy.ipynb	10	aef27511	markdown	본문	5.4절	경사하강법의 원리와 변형	OK	"값이 터무니없이 커졌다. **발산**한 것이다. 이론편 5.4절에서 ""학습률이 너무 크면 최솟값을 지나쳐"
+part1/04_linear_regression_numpy.ipynb	10	aef27511	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	즉 $w$ 방향과 $b$ 방향의 그래디언트 크기가 크게 다르다. 이는 이론편 11.1절에서 본
+part1/04_linear_regression_numpy.ipynb	16	04a0cfa6	code	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	"print(""잡음까지 완벽히 맞히는 것은 오히려 과대적합이다 (이론편 8.5절)."")"
+part1/04_linear_regression_numpy.ipynb	18	a66023a3	code	본문	5.4절	경사하강법의 원리와 변형	OK	"print(""  - 경사하강법은 어떤 모델에도 적용된다 (이론편 5.4절)"")"
+part1/04_linear_regression_numpy.ipynb	19	a0f5f29a	code	본문	5.5절	볼록/비볼록 최적화와 국소해 문제	OK	"print(""오른쪽 그림이 이론편 5.5절에서 본 등고선 그림이다."")"
+part1/04_linear_regression_numpy.ipynb	20	510dbe54	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	## 7. 배치 방식 비교 — 이론편 11.6절
+part1/04_linear_regression_numpy.ipynb	20	510dbe54	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	이론편 11.6절에서 다룬 세 가지 방식을 비교해 보자.
+part1/04_linear_regression_numpy.ipynb	21	b134134c	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"""""""미니배치 경사하강법 (이론편 11.6절)"""""""
+part1/04_linear_regression_numpy.ipynb	21	b134134c	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	# 매 에폭마다 데이터를 섞는다 (이론편 11.6절의 무작위성 중 하나)
+part1/04_linear_regression_numpy.ipynb	22	bf9ca83e	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"ax.set_title(""배치 크기에 따른 학습 곡선 (이론편 11.6절)"")"
+part1/04_linear_regression_numpy.ipynb	23	744839fd	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	이 문제는 이론편 11.3절의 Batch Normalization, 11.5절의 학습률 스케줄링이 다루는 문제와
+part1/05_claude_code_vibe_coding.ipynb	4	e7a6f739	markdown	본문	20.4절	Context Window와 긴 시퀀스 처리의 어려움	OK	이론편 20.4절에서 다룬 문맥 창을 떠올리면 이해가 쉽다 — 길어질수록 정작 중요한 지시가 묻힌다.
+part1/05_claude_code_vibe_coding.ipynb	7	14935ec4	markdown	본문	5.4절	경사하강법의 원리와 변형	OK	- 이론편 5.4절 값과 대조하는 테스트 코드도 함께
+part1/06_data_preprocessing.ipynb	0	81b872ff	markdown	머리말	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	> **제6장** · **이론편 대응: 8.5절(과대적합·데이터 누수)**
+part1/06_data_preprocessing.ipynb	27	9ba0f572	markdown	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	## 7. 데이터 누수 ★ — 이론편 8.5절
+part1/06_data_preprocessing.ipynb	29	a18ddca6	code	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	"print(""데이터 누수의 여러 형태 (이론편 8.5절)"")"
+part1/06_data_preprocessing.ipynb	35	4d2970c6	markdown	본문	4장	AI를 위한 수학 I — 선형대수	OK	| 2 | NumPy로 이론편 4장 값 검증 |
+part2/07_sklearn_supervised.ipynb	0	18d9f101	markdown	머리말	8장	Machine Learning 기초 — 지도학습과 비지도학습	OK	> **제7장** · **이론편 대응: 8장 (Machine Learning 기초), 9.3절 (모델 평가)**
+part2/07_sklearn_supervised.ipynb	0	18d9f101	markdown	머리말	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	> **제7장** · **이론편 대응: 8장 (Machine Learning 기초), 9.3절 (모델 평가)**
+part2/07_sklearn_supervised.ipynb	0	18d9f101	markdown	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	"**5절이 중요하다.** 이론편 9.3절에서 ""아무것도 안 하는 분류기가 정확도 91%""라고 했던 것을"
+part2/07_sklearn_supervised.ipynb	5	e78cf711	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	## 2. 데이터 분할 — 이론편 11.6절
+part2/07_sklearn_supervised.ipynb	5	e78cf711	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	지금까지는 데이터 전체로 학습하고 같은 데이터로 평가했다. 이론편 11.6절에서 다뤘듯
+part2/07_sklearn_supervised.ipynb	6	7853baad	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"print(""데이터 분할 (이론편 11.6절)"")"
+part2/07_sklearn_supervised.ipynb	7	4613cf60	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	이론편 11.6절에서 다룬 재현성 문제가 여기서도 나타난다. 실험을 비교하려면 분할이 같아야 하므로
+part2/07_sklearn_supervised.ipynb	8	eb097580	markdown	본문	8.2절	지도학습: 회귀와 분류	OK	## 3. 분류 문제 — 이론편 8.2절
+part2/07_sklearn_supervised.ipynb	8	eb097580	markdown	본문	8.2절	지도학습: 회귀와 분류	OK	"이론편 8.2절에서 다룬 분류 문제에 로지스틱 회귀를 쓴다. 이름에 ""회귀""가 들어가지만 분류 모델이다."
+part2/07_sklearn_supervised.ipynb	8	eb097580	markdown	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	선형 결합의 결과를 시그모이드(이론편 10.3절)에 통과시켜 0~1 사이 확률로 만들기 때문이다.
+part2/07_sklearn_supervised.ipynb	12	590d5614	markdown	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	## 4. 혼동행렬과 지표 — 이론편 9.3절 값 검증 ★
+part2/07_sklearn_supervised.ipynb	12	590d5614	markdown	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	이론편 9.3절에서 스팸 분류 예제로 지표를 손계산했다. 그 값을 그대로 재현한다.
+part2/07_sklearn_supervised.ipynb	13	bb346160	code	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	# 이론편 9.3절과 같은 상황을 데이터로 만든다
+part2/07_sklearn_supervised.ipynb	13	bb346160	code	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	"print(""이론편 9.3절 값 검증"")"
+part2/07_sklearn_supervised.ipynb	13	bb346160	code	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	"print(""[OK] 이론편 9.3절 손계산과 완전히 일치"")"
+part2/07_sklearn_supervised.ipynb	15	242621de	markdown	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	## 5. 정확도의 함정 — 이론편 9.3절 ★
+part2/07_sklearn_supervised.ipynb	15	242621de	markdown	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	"이론편 9.3절에서 **""아무것도 하지 않는 분류기가 정확도 91%""**라고 했다. 직접 만들어 확인한다."
+part2/07_sklearn_supervised.ipynb	16	2b5448fa	code	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	"print(""[OK] 이론편 9.3절의 0.910과 일치"")"
+part2/07_sklearn_supervised.ipynb	16	2b5448fa	code	본문	6.2절	확률분포와 베이즈 정리	OK	"print(""이는 이론편 6.2절 베이즈 예제와 같은 구조다."")"
+part2/07_sklearn_supervised.ipynb	17	2ed26d19	markdown	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	정확도 하나만 보고 모델을 판단하면 안 된다는 것이 이론편 9.3절의 요지였고,
+part2/07_sklearn_supervised.ipynb	18	8a569e9c	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	## 6. 결정 트리 — 이론편 9.1절
+part2/07_sklearn_supervised.ipynb	18	8a569e9c	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	로지스틱 회귀는 **직선(또는 평면)으로만** 경계를 그을 수 있다. 이론편 9.1절에서 다룬 결정 트리는
+part2/07_sklearn_supervised.ipynb	20	ed1659bf	code	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	"print(""오른쪽: 제한 없음 — 훈련 데이터에 너무 맞춰졌다 (이론편 8.5절 과대적합)"")"
+part2/07_sklearn_supervised.ipynb	23	8a210475	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	| `random_state` | 재현성을 위해 고정 (이론편 11.6절) |
+part2/07_sklearn_supervised.ipynb	23	8a210475	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	이론편 4.4절에서 확인한 PCA를 sklearn으로 다시 하고, K-Means를 직접 구현한다.
+part2/08_sklearn_unsupervised_eval.ipynb	0	7cb269d8	markdown	머리말	4.4절	SVD와 차원 축소의 수학적 배경	OK	> **제8장** · **이론편 대응: 4.4절(SVD·PCA), 8.1절(학습 방식), 9.1절(앙상블), 9.4절(교차검증)**
+part2/08_sklearn_unsupervised_eval.ipynb	0	7cb269d8	markdown	머리말	8.1절	Machine Learning의 정의와 Symbolic AI와의 차이	OK	> **제8장** · **이론편 대응: 4.4절(SVD·PCA), 8.1절(학습 방식), 9.1절(앙상블), 9.4절(교차검증)**
+part2/08_sklearn_unsupervised_eval.ipynb	0	7cb269d8	markdown	머리말	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	> **제8장** · **이론편 대응: 4.4절(SVD·PCA), 8.1절(학습 방식), 9.1절(앙상블), 9.4절(교차검증)**
+part2/08_sklearn_unsupervised_eval.ipynb	0	7cb269d8	markdown	머리말	9.4절	교차검증과 하이퍼파라미터 튜닝	OK	> **제8장** · **이론편 대응: 4.4절(SVD·PCA), 8.1절(학습 방식), 9.1절(앙상블), 9.4절(교차검증)**
+part2/08_sklearn_unsupervised_eval.ipynb	2	5a286c01	markdown	본문	8.1절	Machine Learning의 정의와 Symbolic AI와의 차이	OK	## 1. 지도학습과 비지도학습 — 이론편 8.1절
+part2/08_sklearn_unsupervised_eval.ipynb	2	5a286c01	markdown	본문	8.1절	Machine Learning의 정의와 Symbolic AI와의 차이	OK	이론편 8.1절에서 다룬 구분을 코드 관점에서 정리하면 이렇다.
+part2/08_sklearn_unsupervised_eval.ipynb	3	5ca78218	markdown	본문	8.3절	비지도학습: 군집화와 차원 축소	OK	## 2. K-Means 직접 구현 — 이론편 8.3절 ★
+part2/08_sklearn_unsupervised_eval.ipynb	4	0d08cbbd	code	본문	8.3절	비지도학습: 군집화와 차원 축소	OK	"""""""K-Means 직접 구현 (이론편 8.3절)"""""""
+part2/08_sklearn_unsupervised_eval.ipynb	7	9590ebcd	markdown	본문	5.5절	볼록/비볼록 최적화와 국소해 문제	OK	이론편 5.5절에서 다룬 국소 최솟값 문제와 같은 구조다.
+part2/08_sklearn_unsupervised_eval.ipynb	11	6734ea62	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	## 4. PCA — 이론편 4.4절 값 검증 ★
+part2/08_sklearn_unsupervised_eval.ipynb	12	28793aec	code	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"print(""이론편 4.4절에서 '고유분해와 SVD는 같은 것을 계산한다'고 한 그대로다."")"
+part2/08_sklearn_unsupervised_eval.ipynb	13	a25b3c2a	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	### 이론편 4.4절 성적표로도 확인
+part2/08_sklearn_unsupervised_eval.ipynb	13	a25b3c2a	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	이론편 4.4절의 학생 성적표 예제를 sklearn PCA로 압축해 본다.
+part2/08_sklearn_unsupervised_eval.ipynb	14	195a3061	code	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	# 이론편 4.4절 성적표
+part2/08_sklearn_unsupervised_eval.ipynb	14	195a3061	code	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	"print(""이론편 4.4절 성적표 — PCA로 압축"")"
+part2/08_sklearn_unsupervised_eval.ipynb	15	f4f49d09	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	## 5. 앙상블 — Random Forest (이론편 9.1절)
+part2/08_sklearn_unsupervised_eval.ipynb	15	f4f49d09	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	7장 6절에서 결정 트리 하나를 썼을 때 과대적합이 심했다. 이론편 9.1절에서 다룬 앙상블은
+part2/08_sklearn_unsupervised_eval.ipynb	16	86039bcd	code	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	"print(""단일 트리 vs 앙상블 (이론편 9.1절)"")"
+part2/08_sklearn_unsupervised_eval.ipynb	19	b59050d0	markdown	본문	9.4절	교차검증과 하이퍼파라미터 튜닝	OK	## 6. 교차검증 — 이론편 9.4절
+part2/08_sklearn_unsupervised_eval.ipynb	20	7151ed64	code	본문	9.4절	교차검증과 하이퍼파라미터 튜닝	OK	"print(""교차검증 (이론편 9.4절)"")"
+part2/08_sklearn_unsupervised_eval.ipynb	23	7437fcde	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	| 이론편 4.4절 | 성적표 압축 | 결론 일치 ✓ |
+part2/08_sklearn_unsupervised_eval.ipynb	23	7437fcde	markdown	본문	10장	Deep Learning 기초 — 퍼셉트론에서 역전파까지	OK	이론편 10장에서 다룬 신경망은 **특성 자체를 학습**한다. 10장부터 그것을 직접 만든다.
+part2/08_sklearn_unsupervised_eval.ipynb	23	7437fcde	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	**9. 결정트리와 앙상블** — 이론편 9.1절.
+part2/09_tree_ensemble.ipynb	0	45c29162	markdown	머리말	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	> **제9장** · **이론편 대응: 9.1절(결정트리·앙상블)**
+part2/09_tree_ensemble.ipynb	2	dada52f0	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	## 1. 결정트리의 발상 — 이론편 9.1절
+part2/09_tree_ensemble.ipynb	4	93a738ad	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	## 2. 지니 불순도 ★ — 이론편 9.1절
+part2/09_tree_ensemble.ipynb	4	93a738ad	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	이론편 9.1절에서 손으로 계산한 값들을 확인한다.
+part2/09_tree_ensemble.ipynb	5	efcfc39d	code	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	"""""""지니 불순도 (이론편 9.1절)"
+part2/09_tree_ensemble.ipynb	5	efcfc39d	code	본문	6.4절	엔트로피와 정보이론 기초	OK	"""""""엔트로피 (이론편 6.4절)"""""""
+part2/09_tree_ensemble.ipynb	5	efcfc39d	code	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	"print(""불순도 계산 — 이론편 9.1절 값 검증"")"
+part2/09_tree_ensemble.ipynb	5	efcfc39d	code	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	"print(""[OK] 이론편 9.1절 값과 일치"")"
+part2/09_tree_ensemble.ipynb	8	d22cc696	code	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	"""""""정보 이득 계산 (이론편 9.1절)"""""""
+part2/09_tree_ensemble.ipynb	8	d22cc696	code	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	"print(""[OK] 이론편 9.1절 값과 일치 (0.5 / 0.18 / 0.0)"")"
+part2/09_tree_ensemble.ipynb	9	a543b825	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	## 3. 분할 기준을 직접 찾기 — 이론편 9.1절
+part2/09_tree_ensemble.ipynb	10	a4a6770b	code	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	"""""""최선의 분할을 찾는다 (이론편 9.1절)"
+part2/09_tree_ensemble.ipynb	12	f4d83938	markdown	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	## 4. 트리는 왜 과대적합하는가 ★ — 이론편 8.5절
+part2/09_tree_ensemble.ipynb	13	b0ac9c10	code	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	"print(""이것이 이론편 8.5절의 과대적합이다."")"
+part2/09_tree_ensemble.ipynb	14	58f708dd	code	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	"print(""왼쪽 그래프는 이론편 8.5절의 전형적인 과대적합 곡선이다."")"
+part2/09_tree_ensemble.ipynb	17	586e6a9e	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	## 5. 앙상블 — 여럿을 모으면 — 이론편 9.1절
+part2/09_tree_ensemble.ipynb	18	eeb01d1a	code	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	"print(""다수결의 효과 (이론편 9.1절)"")"
+part2/09_tree_ensemble.ipynb	20	cbea1020	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	## 6. 배깅과 랜덤 포레스트 — 이론편 9.1절
+part2/09_tree_ensemble.ipynb	24	e25ee994	markdown	본문	9.1절	결정 트리와 앙상블 기법(Bagging/Boosting/Random Forest)	OK	## 7. 부스팅 — 이론편 9.1절
+part2/10_perceptron_mlp_numpy.ipynb	0	06215f43	markdown	머리말	2.4절	Perceptron의 한계 — Minsky·Papert의 비판과 XOR 문제	OK	> **제10장** · **이론편 대응: 2.3\~2.4절(퍼셉트론·XOR), 10.1\~10.3절(신경망·활성화 함수)**
+part2/10_perceptron_mlp_numpy.ipynb	0	06215f43	markdown	머리말	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	> **제10장** · **이론편 대응: 2.3\~2.4절(퍼셉트론·XOR), 10.1\~10.3절(신경망·활성화 함수)**
+part2/10_perceptron_mlp_numpy.ipynb	0	06215f43	markdown	본문	2.4절	Perceptron의 한계 — Minsky·Papert의 비판과 XOR 문제	OK	이론편 2.4절에서 **단층 퍼셉트론이 XOR을 풀 수 없다**는 것이 AI 겨울의 계기가 되었다고 했다.
+part2/10_perceptron_mlp_numpy.ipynb	2	a632e349	markdown	본문	2.3절	초기 신경망 연구와 Perceptron	OK	## 1. 퍼셉트론 직접 구현 — 이론편 2.3절
+part2/10_perceptron_mlp_numpy.ipynb	2	a632e349	markdown	본문	2.3절	초기 신경망 연구와 Perceptron	OK	이론편 2.3절에서 다룬 퍼셉트론은 구조가 아주 단순하다.
+part2/10_perceptron_mlp_numpy.ipynb	3	f59af1fd	code	본문	2.3절	초기 신경망 연구와 Perceptron	OK	"""""""단층 퍼셉트론 (이론편 2.3절)"""""""
+part2/10_perceptron_mlp_numpy.ipynb	3	f59af1fd	code	본문	2.3절	초기 신경망 연구와 Perceptron	OK	# 틀렸을 때만 갱신 (이론편 2.3절)
+part2/10_perceptron_mlp_numpy.ipynb	4	e955b56e	markdown	본문	2.4절	Perceptron의 한계 — Minsky·Papert의 비판과 XOR 문제	OK	## 2. AND·OR은 되고 XOR은 안 된다 — 이론편 2.4절 ★
+part2/10_perceptron_mlp_numpy.ipynb	5	7115a057	code	본문	2.4절	Perceptron의 한계 — Minsky·Papert의 비판과 XOR 문제	OK	"print(""[확인] 이론편 2.4절의 서술과 일치 — XOR만 학습되지 않는다"")"
+part2/10_perceptron_mlp_numpy.ipynb	6	ecd38051	markdown	본문	2.5절	1차 AI Winter: 원인과 결과	OK	이론편 2.5절에서 다룬 첫 번째 AI 겨울이다.
+part2/10_perceptron_mlp_numpy.ipynb	9	7acef5b2	markdown	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	## 4. 활성화 함수 — 이론편 10.3절
+part2/10_perceptron_mlp_numpy.ipynb	9	7acef5b2	markdown	본문	5.4절	경사하강법의 원리와 변형	OK	계단 함수는 미분값이 거의 모든 곳에서 0이다. 이론편 5.4절에서 봤듯 경사하강법은
+part2/10_perceptron_mlp_numpy.ipynb	9	7acef5b2	markdown	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	그래서 매끄러운 함수가 필요하다. 이론편 10.3절에서 다룬 시그모이드를 쓴다.
+part2/10_perceptron_mlp_numpy.ipynb	10	82f324c6	code	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	이론편 10.3절에서 유도했듯 σ'(x) = σ(x)(1-σ(x)) 이므로,
+part2/10_perceptron_mlp_numpy.ipynb	10	82f324c6	code	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	"print(""이론편 10.3절 값 검증 — 시그모이드 도함수"")"
+part2/10_perceptron_mlp_numpy.ipynb	10	82f324c6	code	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	"print(""[OK] 이론편 10.3절 표와 일치"")"
+part2/10_perceptron_mlp_numpy.ipynb	10	82f324c6	code	본문	11.2절	Vanishing/Exploding Gradient 문제	OK	"print(""  이것이 이론편 11.2절 그래디언트 소실의 원인이 된다."")"
+part2/10_perceptron_mlp_numpy.ipynb	12	0dc8bfde	markdown	본문	10.2절	다층 퍼셉트론(MLP)과 비선형성의 필요성	OK	## 5. MLP로 XOR 풀기 — 이론편 10.2절 ★
+part2/10_perceptron_mlp_numpy.ipynb	12	0dc8bfde	markdown	본문	4.2절	행렬 연산의 기하학적 의미	OK	이론편 4.2절에서 본 대로 하나의 행렬 곱으로 압축되어 버려 아무 의미가 없다.
+part2/10_perceptron_mlp_numpy.ipynb	13	2fb52181	code	본문	10.2절	다층 퍼셉트론(MLP)과 비선형성의 필요성	OK	"""""""2층 신경망 학습 (이론편 10.2절, 10.4절)"
+part2/10_perceptron_mlp_numpy.ipynb	13	2fb52181	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	# --- 역전파 (이론편 10.4절) ---
+part2/10_perceptron_mlp_numpy.ipynb	13	2fb52181	code	본문	3.3절	연결주의의 재부상 — Backpropagation의 재발견	OK	"print(""이론편 3.3절에서 다룬 역전파의 재발견이 이 문제를 푼 열쇠였다."")"
+part2/10_perceptron_mlp_numpy.ipynb	14	b3ef2367	markdown	본문	10.5절	신경망의 표현력과 깊이의 역할	OK	방금 은닉 뉴런을 4개 썼다. 이론편 10.5절에서 다룬 대로 이론적으로는 **2개면 충분**하다.
+part2/10_perceptron_mlp_numpy.ipynb	15	398d068e	code	본문	5.5절	볼록/비볼록 최적화와 국소해 문제	OK	"print(""이론편 5.5절에서 다룬 국소 최솟값 문제이며,"")"
+part2/10_perceptron_mlp_numpy.ipynb	17	868e396f	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"이론편 10.4절에서 ""은닉층이 스스로 유의미한 내부 표현을 형성한다""고 했다."
+part2/10_perceptron_mlp_numpy.ipynb	18	653f0d55	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(""이것이 이론편 10.4절에서 말한 '표현의 학습'이다."")"
+part2/10_perceptron_mlp_numpy.ipynb	20	d7e8644c	markdown	본문	4.2절	행렬 연산의 기하학적 의미	OK	| 비선형 활성화 | **없으면 층을 쌓아도 한 층과 같음** (이론편 4.2절) |
+part2/10_perceptron_mlp_numpy.ipynb	20	d7e8644c	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	다음 장에서 그 부분을 한 줄씩 유도하며 만들고, **이론편 10.4절에서 손으로 계산한 값과 대조**한다.
+part2/11_backprop_numpy.ipynb	0	107e8e81	markdown	머리말	5.3절	연쇄법칙(Chain Rule)과 역전파의 수학적 기초	OK	> **제11장** · **이론편 대응: 5.3절(연쇄법칙), 10.4절(역전파)**
+part2/11_backprop_numpy.ipynb	0	107e8e81	markdown	머리말	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	> **제11장** · **이론편 대응: 5.3절(연쇄법칙), 10.4절(역전파)**
+part2/11_backprop_numpy.ipynb	0	107e8e81	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	이론편 10.4절에서 **2-2-1 신경망의 역전파를 손으로 끝까지 계산**했다.
+part2/11_backprop_numpy.ipynb	0	107e8e81	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	### 이론편 10.4절에서 손으로 구한 값
+part2/11_backprop_numpy.ipynb	1	917ecd0c	code	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	"""""""a는 sigmoid의 출력값 (이론편 10.3절에서 유도)"""""""
+part2/11_backprop_numpy.ipynb	2	b1b21700	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	## 1. 순전파 — 이론편 10.4절 값 검증
+part2/11_backprop_numpy.ipynb	2	b1b21700	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	이론편 10.4절의 설정을 그대로 옮긴다.
+part2/11_backprop_numpy.ipynb	3	d72d632b	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	# 이론편 10.4절과 완전히 같은 값
+part2/11_backprop_numpy.ipynb	3	d72d632b	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(""순전파 — 이론편 10.4절 값 검증"")"
+part2/11_backprop_numpy.ipynb	3	d72d632b	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(""[OK] 순전파 4개 값 모두 이론편 10.4절과 일치"")"
+part2/11_backprop_numpy.ipynb	4	9cf5c1aa	markdown	본문	5.3절	연쇄법칙(Chain Rule)과 역전파의 수학적 기초	OK	이론편 5.3절의 연쇄법칙을 적용한다. **출력 쪽에서 시작해 거꾸로** 간다.
+part2/11_backprop_numpy.ipynb	7	2ca9e6f5	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	이제 이론편 10.4절의 표와 나란히 놓고 확인한다.
+part2/11_backprop_numpy.ipynb	8	8f033208	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(""이론편 10.4절 손계산 값과 대조"")"
+part2/11_backprop_numpy.ipynb	11	ac4b725a	markdown	본문	5.1절	미분이 AI에서 갖는 의미: 변화율과 학습	OK	앞에서 $\dfrac{L(w+h) - L(w-h)}{2h}$를 썼다. 이론편 5.1절의 정의는 $\dfrac{L(w+h)-L(w)}{h}$였는데
+part2/11_backprop_numpy.ipynb	13	3d180b77	markdown	본문	11.2절	Vanishing/Exploding Gradient 문제	OK	## 5. 그래디언트 소실 — 이론편 11.2절
+part2/11_backprop_numpy.ipynb	13	3d180b77	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	이론편 10.4절 마지막에 층별 그래디언트 크기를 비교한 표가 있었다.
+part2/11_backprop_numpy.ipynb	14	f7109ca6	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(""층별 그래디언트 크기 (이론편 10.4절 표)"")"
+part2/11_backprop_numpy.ipynb	14	f7109ca6	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(""[OK] 이론편 10.4절과 일치"")"
+part2/11_backprop_numpy.ipynb	15	265079b7	code	본문	11.2절	Vanishing/Exploding Gradient 문제	OK	"print(""층이 더 깊어지면 — 이론편 11.2절"")"
+part2/11_backprop_numpy.ipynb	15	265079b7	code	본문	3.3절	연결주의의 재부상 — Backpropagation의 재발견	OK	"print(""이것이 이론편 3.3절에서 다룬 '깊은 신경망을 학습시킬 수 없었던' 이유다."")"
+part2/11_backprop_numpy.ipynb	15	265079b7	code	본문	11.2절	Vanishing/Exploding Gradient 문제	OK	"print(""이론편 11.2~11.4절의 ReLU·초기화·정규화가 이 문제를 완화한다."")"
+part2/11_backprop_numpy.ipynb	15	265079b7	code	본문	11.4절	가중치 초기화 전략과 학습 안정성	OK	"print(""이론편 11.2~11.4절의 ReLU·초기화·정규화가 이 문제를 완화한다."")"
+part2/11_backprop_numpy.ipynb	16	d22ce716	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	이 때문에 학습 시 메모리가 추론보다 많이 든다(이론편 22.5절).
+part2/11_backprop_numpy.ipynb	17	f8538a13	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"""""""층 개수에 무관한 신경망 (이론편 10.4절 일반화)"""""""
+part2/11_backprop_numpy.ipynb	22	879dfa70	code	본문	11.2절	Vanishing/Exploding Gradient 문제	OK	"print(""  층이 10개면 이 비율이 10번 곱해진다 — 이론편 11.2절의 소실 문제"")"
+part3/12_pytorch_basics.ipynb	0	87a31ce0	markdown	머리말	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	> **제12장** · **이론편 대응: 10.4절(역전파), 11.1절(최적화), 11.6절(에폭·배치)**
+part3/12_pytorch_basics.ipynb	0	87a31ce0	markdown	머리말	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	> **제12장** · **이론편 대응: 10.4절(역전파), 11.1절(최적화), 11.6절(에폭·배치)**
+part3/12_pytorch_basics.ipynb	0	87a31ce0	markdown	머리말	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	> **제12장** · **이론편 대응: 10.4절(역전파), 11.1절(최적화), 11.6절(에폭·배치)**
+part3/12_pytorch_basics.ipynb	0	87a31ce0	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	| 2 | **autograd로 이론편 10.4절 값 재현** ★ | 10.4절 |
+part3/12_pytorch_basics.ipynb	3	283bc633	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	# 이론편 4.2절 값으로 확인
+part3/12_pytorch_basics.ipynb	3	283bc633	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	"print(f""이론편 4.2절: A @ x = {(A @ x).numpy()}  (기대 [4., 9.])"")"
+part3/12_pytorch_basics.ipynb	5	c17850cd	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""정밀도는 대부분의 경우 충분하기 때문이다 (이론편 22.5절)."")"
+part3/12_pytorch_basics.ipynb	6	a530eceb	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	## 2. autograd로 이론편 10.4절 값 재현 ★
+part3/12_pytorch_basics.ipynb	7	80524351	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(""PyTorch autograd — 이론편 10.4절 값 재현"")"
+part3/12_pytorch_basics.ipynb	7	80524351	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	# 이론편 10.4절과 완전히 같은 설정
+part3/12_pytorch_basics.ipynb	9	bcd3a106	markdown	본문	5.3절	연쇄법칙(Chain Rule)과 역전파의 수학적 기초	OK	이론편 5.3절의 연쇄법칙을 떠올려 보자. 각 단계의 국소적 미분을 곱해 나가는 것이었다.
+part3/12_pytorch_basics.ipynb	11	3459d860	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	이 성질은 여러 배치의 그래디언트를 모을 때 유용하지만(이론편 11.6절),
+part3/12_pytorch_basics.ipynb	13	8d32aad5	markdown	본문	10.2절	다층 퍼셉트론(MLP)과 비선형성의 필요성	OK	## 4. `nn.Module`로 신경망 만들기 — 이론편 10.2절
+part3/12_pytorch_basics.ipynb	13	8d32aad5	markdown	본문	11.4절	가중치 초기화 전략과 학습 안정성	OK	- 가중치 초기화 (이론편 11.4절)
+part3/12_pytorch_basics.ipynb	15	5b3a64a8	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	torch.manual_seed(42)     # 재현성 (이론편 11.6절)
+part3/12_pytorch_basics.ipynb	17	fc3ccd51	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 5. 옵티마이저 비교 — 이론편 11.1절
+part3/12_pytorch_basics.ipynb	17	fc3ccd51	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	이론편 11.1절에서 SGD·모멘텀·Adam을 다뤘다. PyTorch에서는 한 줄만 바꾸면 된다.
+part3/12_pytorch_basics.ipynb	18	06bacb1d	code	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	"print(""옵티마이저 비교 (이론편 11.1절)"")"
+part3/12_pytorch_basics.ipynb	18	06bacb1d	code	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	"print(""이론편 11.1절에서 다룬 대로, 모멘텀과 Adam이 SGD보다 빠르게 수렴한다."")"
+part3/12_pytorch_basics.ipynb	19	e5606fa1	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	## 6. 실제 데이터로 학습 — 이론편 11.6절
+part3/12_pytorch_basics.ipynb	19	e5606fa1	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	이론편 11.6절에서 다룬 에폭·배치·셔플을 PyTorch가 어떻게 처리하는지 본다.
+part3/12_pytorch_basics.ipynb	20	7896b017	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	# DataLoader — 배치 나누기와 셔플을 자동으로 (이론편 11.6절)
+part3/12_pytorch_basics.ipynb	20	7896b017	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"print(""DataLoader (이론편 11.6절)"")"
+part3/12_pytorch_basics.ipynb	20	7896b017	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"print(""shuffle=True 이므로 에폭마다 순서가 바뀐다 (이론편 11.6절의 무작위성)"")"
+part3/12_pytorch_basics.ipynb	21	e42c18c3	code	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	nn.Linear(2, 16), nn.ReLU(),      # 이론편 10.3절 — ReLU 사용
+part3/12_pytorch_basics.ipynb	21	e42c18c3	code	본문	6.5절	KL Divergence · Cross Entropy — 생성 모델과 LLM 학습의 수학적 배경	OK	criterion = nn.BCEWithLogitsLoss()     # 이진 분류용 (이론편 6.5절 교차 엔트로피)
+part3/12_pytorch_basics.ipynb	21	e42c18c3	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	for xb, yb in train_dl:            # 배치 단위 반복 (이론편 11.6절)
+part3/12_pytorch_basics.ipynb	21	e42c18c3	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"ax.set_title(""학습 곡선 (이론편 11.6절)"")"
+part3/12_pytorch_basics.ipynb	22	78a97438	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	| Dropout (이론편 11.3절) | 일부 뉴런을 끈다 | 전부 사용 |
+part3/12_pytorch_basics.ipynb	22	78a97438	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	| BatchNorm (이론편 11.3절) | 배치 통계 사용 | 누적 통계 사용 |
+part3/12_pytorch_basics.ipynb	25	8a3c7f5d	markdown	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	| 이론편 10.4절 | 순전파 4개 + 역전파 그래디언트 6개 | autograd 결과와 일치 ✓ |
+part3/12_pytorch_basics.ipynb	25	8a3c7f5d	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	| 이론편 11.1절 | Adam이 SGD보다 빠름 | 곡선으로 확인 ✓ |
+part3/12_pytorch_basics.ipynb	25	8a3c7f5d	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	모멘텀·RMSProp·Adam을 직접 구현해 **이론편 11.1절**의 편향 보정 값을 손으로 계산한 값과 대조한다.
+part3/13_optimizers.ipynb	0	34aa940b	markdown	머리말	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	> **제13장** · **이론편 대응: 11.1절 (최적화 알고리즘)**
+part3/13_optimizers.ipynb	2	c4be66f0	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 1. 기본 경사하강법의 세 가지 문제 — 이론편 11.1절
+part3/13_optimizers.ipynb	3	0414438e	code	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	"print(""이론편 11.1절의 좁은 골짜기 상황이다."")"
+part3/13_optimizers.ipynb	4	ab29ae2c	code	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	"""""""네 가지 최적화 알고리즘 (이론편 11.1절)"
+part3/13_optimizers.ipynb	6	3bcee6ed	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 2. Momentum — 관성을 준다 — 이론편 11.1절
+part3/13_optimizers.ipynb	9	62b9d4f9	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 3. RMSProp — 방향마다 다른 보폭 — 이론편 11.1절
+part3/13_optimizers.ipynb	12	93d8c88f	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 4. Adam — 둘을 합치다 ★ — 이론편 11.1절
+part3/13_optimizers.ipynb	14	f6eda474	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 5. 편향 보정 손계산 ★ — 이론편 11.1절
+part3/13_optimizers.ipynb	14	f6eda474	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	**정확히 $g$가 된다.** 이론편 11.1절에서 계산한 것을 확인해 보자.
+part3/13_optimizers.ipynb	15	c9902cfe	code	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	"print(""편향 보정 — 이론편 11.1절 값 검증"")"
+part3/13_optimizers.ipynb	17	daa46cbc	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 6. 실제 학습으로 비교 — 이론편 11.1절
+part3/13_optimizers.ipynb	21	50cf7f43	markdown	본문	11.5절	학습률 스케줄링 — 시간에 따라 달라지는 보폭	OK	## 7. 학습률 스케줄링 — 이론편 11.5절
+part3/13_optimizers.ipynb	22	255110c4	code	본문	11.5절	학습률 스케줄링 — 시간에 따라 달라지는 보폭	OK	"print(""학습률 스케줄 종류 (이론편 11.5절)"")"
+part3/13_optimizers.ipynb	24	8ed3367a	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 8. 무엇을 쓸 것인가 — 이론편 11.1절
+part3/14_regularization.ipynb	0	3b23975b	markdown	머리말	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	> **제14장** · **이론편 대응: 11.3절(정규화), 11.6절(조기 종료)**
+part3/14_regularization.ipynb	0	3b23975b	markdown	머리말	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	> **제14장** · **이론편 대응: 11.3절(정규화), 11.6절(조기 종료)**
+part3/14_regularization.ipynb	2	dc93d52d	markdown	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	## 1. 과대적합을 만들어 보기 — 이론편 8.5절
+part3/14_regularization.ipynb	6	d6d7e5d9	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	## 2. 가중치 감쇠 (L2) — 이론편 11.3절
+part3/14_regularization.ipynb	8	3b5e4ed1	code	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	"print(""왼쪽 그래프가 이론편 11.3절의 전형적인 모양이다."")"
+part3/14_regularization.ipynb	9	ea116d09	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	## 3. Dropout ★ — 이론편 11.3절
+part3/14_regularization.ipynb	12	02fdef49	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	## 4. Batch Normalization ★ — 이론편 11.3절
+part3/14_regularization.ipynb	12	02fdef49	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	이론편 11.3절에서 손으로 계산한 값을 확인하자.
+part3/14_regularization.ipynb	13	b409b7cc	code	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	"print(""BatchNorm 손계산 — 이론편 11.3절 값 검증"")"
+part3/14_regularization.ipynb	13	b409b7cc	code	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	"print(""[OK] 손계산과 일치 (이론편 11.3절 값: -1.3416, -0.4472, 0.4472, 1.3416)"")"
+part3/14_regularization.ipynb	16	66e70084	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	## 5. 실제 학습에서 비교 — 이론편 11.3절
+part3/14_regularization.ipynb	20	b11e94dc	markdown	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	## 6. 조기 종료 — 이론편 11.6절
+part3/14_regularization.ipynb	21	a44001cd	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"""""""조기 종료 (이론편 11.6절)"
+part3/14_regularization.ipynb	26	ed839ea7	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	## 8. 무엇을 언제 쓸 것인가 — 이론편 11.3절
+part3/15_cnn_practice.ipynb	0	2f70d355	markdown	머리말	12장	CNN — 합성곱 신경망과 컴퓨터 비전	OK	> **제15장** · **이론편 대응: 12장 (CNN)**
+part3/15_cnn_practice.ipynb	6	0fbde77f	code	본문	4.1절	벡터·행렬: AI가 데이터를 표현하는 언어	OK	"print(""  컬러 이미지라면 (3, H, W) — R·G·B 세 채널 (이론편 4.1절)"")"
+part3/15_cnn_practice.ipynb	6	0fbde77f	code	본문	4.1절	벡터·행렬: AI가 데이터를 표현하는 언어	OK	"print(""  원본 픽셀값은 0~255 정수 (이론편 4.1절)"")"
+part3/15_cnn_practice.ipynb	8	aa3359fd	markdown	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	## 2. 합성곱 직접 구현 — 이론편 12.2절 값 검증 ★
+part3/15_cnn_practice.ipynb	8	aa3359fd	markdown	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	이론편 12.2절에서 세로 경계 검출 필터를 손으로 계산했다. 그 값을 코드로 확인한다.
+part3/15_cnn_practice.ipynb	9	1d4a1cb5	code	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	"""""""합성곱을 반복문으로 직접 구현 (이론편 12.2절)"
+part3/15_cnn_practice.ipynb	9	1d4a1cb5	code	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	# 이론편 12.2절과 완전히 같은 입력
+part3/15_cnn_practice.ipynb	9	1d4a1cb5	code	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	"print(""이론편 12.2절 값 검증"")"
+part3/15_cnn_practice.ipynb	9	1d4a1cb5	code	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	"print(""[OK] 이론편 12.2절 손계산과 일치"")"
+part3/15_cnn_practice.ipynb	11	3c37f5f3	markdown	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	### 파라미터 수 비교 — 이론편 12.2절
+part3/15_cnn_practice.ipynb	12	c6dc2c34	code	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	"print(""파라미터 수 (이론편 12.2절)"")"
+part3/15_cnn_practice.ipynb	12	c6dc2c34	code	본문	12.1절	완전연결 신경망의 이미지 처리 한계	OK	"print(""이것이 이론편 12.1절에서 다룬 '완전연결의 한계'다."")"
+part3/15_cnn_practice.ipynb	15	12a3870e	markdown	본문	12.3절	Pooling과 계층적 특징 추출	OK	## 4. 패딩과 스트라이드, 풀링 — 이론편 12.3절(풀링)
+part3/15_cnn_practice.ipynb	16	4a4755f5	code	본문	12.3절	Pooling과 계층적 특징 추출	OK	"print(""→ 이론편 12.3절에서 다룬 위치 변화에 대한 둔감함"")"
+part3/15_cnn_practice.ipynb	17	7887389e	markdown	본문	12.4절	대표 아키텍처의 발전: LeNet → AlexNet → VGG → ResNet	OK	## 5. CNN 모델 만들기 — 이론편 12.4절
+part3/15_cnn_practice.ipynb	17	7887389e	markdown	본문	12.4절	대표 아키텍처의 발전: LeNet → AlexNet → VGG → ResNet	OK	이제 실제 모델을 만든다. 이론편 12.4절에서 다룬 전형적인 구조를 따른다.
+part3/15_cnn_practice.ipynb	17	7887389e	markdown	본문	12.3절	Pooling과 계층적 특징 추출	OK	**채널이 늘고 크기가 주는 패턴**에 주목하자. 이것이 이론편 12.3절에서 다룬
+part3/15_cnn_practice.ipynb	18	df80091d	code	본문	12.4절	대표 아키텍처의 발전: LeNet → AlexNet → VGG → ResNet	OK	"""""""FashionMNIST 분류용 CNN (이론편 12.4절 구조)"""""""
+part3/15_cnn_practice.ipynb	22	2ee3cebe	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	torch.manual_seed(42)      # 재현성 (이론편 11.6절)
+part3/15_cnn_practice.ipynb	22	2ee3cebe	code	본문	6.5절	KL Divergence · Cross Entropy — 생성 모델과 LLM 학습의 수학적 배경	OK	criterion = nn.CrossEntropyLoss()          # 다중 분류 (이론편 6.5절)
+part3/15_cnn_practice.ipynb	26	c730ae47	markdown	본문	12.1절	완전연결 신경망의 이미지 처리 한계	OK	## 7. MLP와 비교 — 왜 CNN인가 (이론편 12.1절)
+part3/15_cnn_practice.ipynb	26	c730ae47	markdown	본문	12.1절	완전연결 신경망의 이미지 처리 한계	OK	"이론편 12.1절에서 ""완전연결 신경망은 이미지에 부적합하다""고 했다."
+part3/15_cnn_practice.ipynb	27	a6b4a07f	code	본문	12.1절	완전연결 신경망의 이미지 처리 한계	OK	"print(""이유는 이론편 12.1~12.2절에서 다룬 두 가지 성질이다:"")"
+part3/15_cnn_practice.ipynb	27	a6b4a07f	code	본문	12.2절	합성곱(Convolution) 연산의 원리와 의미	OK	"print(""이유는 이론편 12.1~12.2절에서 다룬 두 가지 성질이다:"")"
+part3/15_cnn_practice.ipynb	28	54c9f80f	markdown	본문	12.1절	완전연결 신경망의 이미지 처리 한계	OK	"이론편 12.1절에서 ""완전연결은 물체가 조금만 움직여도 다른 입력으로 본다""고 했다."
+part3/15_cnn_practice.ipynb	29	66298638	code	본문	12.1절	완전연결 신경망의 이미지 처리 한계	OK	"print(""이미지를 이동시켰을 때 정확도 변화 (이론편 12.1절)"")"
+part3/15_cnn_practice.ipynb	29	66298638	code	본문	12.3절	Pooling과 계층적 특징 추출	OK	"print(""CNN의 풀링이 위치 변화를 어느 정도 흡수하기 때문이다 (이론편 12.3절)."")"
+part3/15_cnn_practice.ipynb	30	742e0ff2	markdown	본문	12.3절	Pooling과 계층적 특징 추출	OK	"이론편 12.3절에서 ""CNN의 첫 층은 가장자리·색 변화 같은 저수준 특징을 학습한다""고 했다."
+part3/15_cnn_practice.ipynb	31	11705f0b	code	본문	10.4절	역전파(Backpropagation) 알고리즘의 원리	OK	"print(""역전파로 스스로 찾아낸 것이다 (이론편 10.4절, 12.3절)."")"
+part3/15_cnn_practice.ipynb	33	0a4361c0	markdown	본문	13.4절	LSTM/GRU — 게이트 메커니즘을 통한 해결	OK	이론편 13.4절에서 손으로 계산한 **LSTM 셀 상태 0.924**를 확인한다.
+part4/16_rnn_lstm_practice.ipynb	0	2e053f04	markdown	머리말	13장	RNN/LSTM — 순차 데이터 모델링	OK	> **제16장** · **이론편 대응: 13장 (RNN/LSTM)**
+part4/16_rnn_lstm_practice.ipynb	2	a2878718	markdown	본문	13.1절	순차 데이터와 시간적 의존성 문제	OK	## 1. 시퀀스 데이터 — 이론편 13.1절
+part4/16_rnn_lstm_practice.ipynb	2	a2878718	markdown	본문	13.1절	순차 데이터와 시간적 의존성 문제	OK	"이론편 13.1절에서 ""문장마다 길이가 다르다""는 문제를 다뤘다. 이미지와 무엇이 다른지 정리하면 이렇다."
+part4/16_rnn_lstm_practice.ipynb	5	f7f57dec	markdown	본문	13.2절	RNN의 구조와 순환 연산	OK	## 2. RNN 직접 구현 — 이론편 13.2절
+part4/16_rnn_lstm_practice.ipynb	6	80e9d7c2	code	본문	13.2절	RNN의 구조와 순환 연산	OK	# RNN 순전파를 직접 구현 (이론편 13.2절)
+part4/16_rnn_lstm_practice.ipynb	9	b553fdda	markdown	본문	13.3절	Vanishing Gradient와 장기 의존성의 어려움	OK	## 3. 그래디언트 감쇠 직접 측정 — 이론편 13.3절
+part4/16_rnn_lstm_practice.ipynb	9	b553fdda	markdown	본문	13.3절	Vanishing Gradient와 장기 의존성의 어려움	OK	"이론편 13.3절에서 ""전언 게임처럼 신호가 감쇠한다""고 했다. **실제로 측정해 보자.**"
+part4/16_rnn_lstm_practice.ipynb	10	23c23b71	code	본문	13.3절	Vanishing Gradient와 장기 의존성의 어려움	OK	"print(""이론편 13.3절에서 말한 감쇠가 실제로 일어난다."")"
+part4/16_rnn_lstm_practice.ipynb	12	fa74d298	markdown	본문	13.4절	LSTM/GRU — 게이트 메커니즘을 통한 해결	OK	## 4. LSTM 게이트 — 이론편 13.4절 값 검증 ★
+part4/16_rnn_lstm_practice.ipynb	12	fa74d298	markdown	본문	13.4절	LSTM/GRU — 게이트 메커니즘을 통한 해결	OK	이론편 13.4절에서 LSTM의 한 시점을 손으로 계산했다. 그 값을 확인한다.
+part4/16_rnn_lstm_practice.ipynb	13	267eea57	code	본문	13.4절	LSTM/GRU — 게이트 메커니즘을 통한 해결	OK	# LSTM 한 시점 계산 (이론편 13.4절)
+part4/16_rnn_lstm_practice.ipynb	13	267eea57	code	본문	13.4절	LSTM/GRU — 게이트 메커니즘을 통한 해결	OK	# 이론편 13.4절과 완전히 같은 값
+part4/16_rnn_lstm_practice.ipynb	13	267eea57	code	본문	13.4절	LSTM/GRU — 게이트 메커니즘을 통한 해결	OK	"print(""이론편 13.4절 값 검증"")"
+part4/16_rnn_lstm_practice.ipynb	13	267eea57	code	본문	13.4절	LSTM/GRU — 게이트 메커니즘을 통한 해결	OK	"print(""[OK] 이론편 13.4절 손계산과 일치"")"
+part4/16_rnn_lstm_practice.ipynb	14	c160dae7	code	본문	13.3절	Vanishing Gradient와 장기 의존성의 어려움	OK	"print(""망각 게이트 값에 따른 기억 유지 (이론편 13.3절)"")"
+part4/16_rnn_lstm_practice.ipynb	17	9556371f	code	본문	13.4절	LSTM/GRU — 게이트 메커니즘을 통한 해결	OK	"print(f""  c_n : {tuple(c_n.shape)}   ← 셀 상태 (이론편 13.4절의 c)"")"
+part4/16_rnn_lstm_practice.ipynb	20	db7b4847	code	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	"print(""잡음까지 맞히려는 것은 오히려 과대적합이다 (이론편 8.5절)."")"
+part4/16_rnn_lstm_practice.ipynb	21	0658440d	markdown	본문	13.6절	RNN 계열의 한계: 병렬화 불가능성과 Attention의 필요성	OK	## 7. RNN의 한계 — 이론편 13.6절
+part4/16_rnn_lstm_practice.ipynb	21	0658440d	markdown	본문	13.6절	RNN 계열의 한계: 병렬화 불가능성과 Attention의 필요성	OK	이론편 13.6절에서 RNN 계열의 두 가지 한계를 다뤘다.
+part4/16_rnn_lstm_practice.ipynb	22	bc3c72c1	code	본문	13.6절	RNN 계열의 한계: 병렬화 불가능성과 Attention의 필요성	OK	"print(""시퀀스 길이에 따른 계산 시간 (이론편 13.6절)"")"
+part4/16_rnn_lstm_practice.ipynb	22	bc3c72c1	code	본문	17장	Attention Mechanism	OK	"print(""이것이 이론편 17~18장에서 Transformer가 등장한 이유 중 하나다."")"
+part4/16_rnn_lstm_practice.ipynb	22	bc3c72c1	code	본문	18장	Transformer 아키텍처	OK	"print(""이것이 이론편 17~18장에서 Transformer가 등장한 이유 중 하나다."")"
+part4/16_rnn_lstm_practice.ipynb	23	c436b653	markdown	본문	13.6절	RNN 계열의 한계: 병렬화 불가능성과 Attention의 필요성	OK	이론편 13.6절에서 다룬 정보 병목도 같은 문제다. Seq2Seq에서 인코더가 문장 전체를
+part4/16_rnn_lstm_practice.ipynb	23	c436b653	markdown	본문	17장	Attention Mechanism	OK	**Attention(이론편 17장)은 이 압축을 하지 않는다.** 모든 시점의 정보를 남겨 두고,
+part4/16_rnn_lstm_practice.ipynb	24	31527e65	code	본문	17.1절	RNN 기반 Seq2Seq와 정보 병목 문제	OK	"print(""→ 이론편 17.1절에서 다룬 '고정 크기 벡터의 한계'"")"
+part4/16_rnn_lstm_practice.ipynb	25	b1caecb8	markdown	본문	14장	강화학습 (Reinforcement Learning)	OK	**17. 강화학습 실습 — Q-Learning부터 DQN까지** — 이론편 14장. 정답이 없고 **보상만 주어지는** 상황을 다룬다.
+part4/16_rnn_lstm_practice.ipynb	25	b1caecb8	markdown	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	이론편 14.3절에서 손으로 계산한 Q값 갱신(0 → 5.0 → 2.25)을 확인한다.
+part4/17_reinforcement_learning.ipynb	0	c995e3e8	markdown	머리말	14장	강화학습 (Reinforcement Learning)	OK	> **제17장** · **이론편 대응: 14장 (강화학습)**
+part4/17_reinforcement_learning.ipynb	4	6c519486	markdown	본문	14.1절	강화학습의 기본 틀: 에이전트·환경·보상	OK	## 2. 환경과 상호작용 — 이론편 14.1절
+part4/17_reinforcement_learning.ipynb	4	6c519486	markdown	본문	14.1절	강화학습의 기본 틀: 에이전트·환경·보상	OK	이론편 14.1절에서 다룬 강화학습의 구성 요소를 코드로 확인한다.
+part4/17_reinforcement_learning.ipynb	8	1a6dc9e8	markdown	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	## 3. Q-Learning 손계산 검증 — 이론편 14.3절 ★
+part4/17_reinforcement_learning.ipynb	8	1a6dc9e8	markdown	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	이론편 14.3절에서 두 상태(A, B)만 있는 예로 Q값 갱신을 손으로 계산했다.
+part4/17_reinforcement_learning.ipynb	9	39c319d6	code	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	# 이론편 14.3절과 완전히 같은 설정
+part4/17_reinforcement_learning.ipynb	9	39c319d6	code	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	"print(""이론편 14.3절 Q-Learning 손계산 검증"")"
+part4/17_reinforcement_learning.ipynb	9	39c319d6	code	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	"print(""[OK] 이론편 14.3절 손계산과 일치"")"
+part4/17_reinforcement_learning.ipynb	12	19be77cf	markdown	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	이론편 14.3절에서 다룬 표 기반 방식이다.
+part4/17_reinforcement_learning.ipynb	14	0449afc0	code	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	# 표 기반 Q-Learning (이론편 14.3절)
+part4/17_reinforcement_learning.ipynb	14	0449afc0	code	본문	14.3절	가치 기반 방법: Q-Learning과 Value Function	OK	# 이론편 14.3절의 갱신 규칙
+part4/17_reinforcement_learning.ipynb	16	a95bec7c	markdown	본문	14.1절	강화학습의 기본 틀: 에이전트·환경·보상	OK	## 5. 탐험과 활용 — 이론편 14.1절
+part4/17_reinforcement_learning.ipynb	16	a95bec7c	markdown	본문	14.1절	강화학습의 기본 틀: 에이전트·환경·보상	OK	위 코드에 `eps`라는 값이 있었다. 이론편 14.1절에서 다룬 **탐험(exploration)과 활용(exploitation)의 균형**이다.
+part4/17_reinforcement_learning.ipynb	18	6092e363	markdown	본문	14.6절	Deep RL에서 RLHF로 이어지는 흐름	OK	## 6. DQN — 표가 불가능할 때 (이론편 14.6절)
+part4/17_reinforcement_learning.ipynb	18	6092e363	markdown	본문	14.6절	Deep RL에서 RLHF로 이어지는 흐름	OK	이론편 14.6절에서 다룬 DQN의 해법은 단순하다 — **표 대신 신경망을 쓴다.**
+part4/17_reinforcement_learning.ipynb	19	0826ba9e	code	본문	14.6절	Deep RL에서 RLHF로 이어지는 흐름	OK	# 상태를 받아 각 행동의 Q값을 내놓는 신경망 (이론편 14.6절)
+part4/17_reinforcement_learning.ipynb	19	0826ba9e	code	본문	14.6절	Deep RL에서 RLHF로 이어지는 흐름	OK	# 경험 재생 버퍼 (이론편 14.6절)
+part4/17_reinforcement_learning.ipynb	19	0826ba9e	code	본문	14.6절	Deep RL에서 RLHF로 이어지는 흐름	OK	"print(""이것이 신경망을 쓰는 이유다 (이론편 14.6절)."")"
+part4/17_reinforcement_learning.ipynb	23	2f6835c2	code	본문	14.1절	강화학습의 기본 틀: 에이전트·환경·보상	OK	"print(""보상 신호만으로 학습이 이루어진 것이다 (이론편 14.1절)."")"
+part4/17_reinforcement_learning.ipynb	26	5df87dac	markdown	본문	15장	생성 모델 I — Autoencoder와 VAE	OK	**18. Autoencoder와 VAE — 생성 모델의 시작** — 이론편 15장. 정답 없이 데이터의 구조를 배우는 또 다른 방식,
+part4/17_reinforcement_learning.ipynb	26	5df87dac	markdown	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	**생성 모델**로 넘어간다. 이론편 15.4절의 재파라미터화를 직접 구현한다.
+part4/18_autoencoder_vae.ipynb	0	92fafd6c	markdown	머리말	15장	생성 모델 I — Autoencoder와 VAE	OK	> **제18장** · **이론편 대응: 15장 (생성 모델 I)**
+part4/18_autoencoder_vae.ipynb	2	d07cbd02	markdown	본문	15.2절	Autoencoder의 구조와 표현 학습	OK	## 1. Autoencoder — 압축과 복원 (이론편 15.2절)
+part4/18_autoencoder_vae.ipynb	3	54220fd1	code	본문	15.2절	Autoencoder의 구조와 표현 학습	OK	# 기본 Autoencoder (이론편 15.2절)
+part4/18_autoencoder_vae.ipynb	6	4cd8e3a3	markdown	본문	15.3절	잠재 공간(Latent Space)의 개념	OK	## 2. 잠재 공간 시각화 — 이론편 15.3절
+part4/18_autoencoder_vae.ipynb	7	1bb8fe9d	code	본문	15.3절	잠재 공간(Latent Space)의 개념	OK	"print(""→ 이론편 15.3절에서 다룬 '의미 있는 표현의 학습'"")"
+part4/18_autoencoder_vae.ipynb	8	d7ecf04a	markdown	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	## 3. AE의 한계 — 생성이 안 된다 (이론편 15.4절) ★
+part4/18_autoencoder_vae.ipynb	8	d7ecf04a	markdown	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	"이론편 15.4절에서 ""그렇지 않다""고 했다. 직접 확인해 보자."
+part4/18_autoencoder_vae.ipynb	10	daa74fc8	code	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	"print(""이것이 이론편 15.4절에서 말한 'AE만으로는 새 데이터를 생성하기 어렵다'는 뜻이다."")"
+part4/18_autoencoder_vae.ipynb	11	f3df3d15	markdown	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	## 4. 재파라미터화 — 이론편 15.4절 값 검증 ★
+part4/18_autoencoder_vae.ipynb	11	f3df3d15	markdown	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	이론편 15.4절에서 다룬 해법이 재파라미터화다.
+part4/18_autoencoder_vae.ipynb	12	4f22a7c1	code	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	"print(""이론편 15.4절 재파라미터화 검증"")"
+part4/18_autoencoder_vae.ipynb	12	4f22a7c1	code	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	"print(""[OK] 이론편 15.4절 값과 일치"")"
+part4/18_autoencoder_vae.ipynb	15	80e4150c	markdown	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	## 5. VAE 구현 — 이론편 15.4절
+part4/18_autoencoder_vae.ipynb	16	a0eefd0e	code	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	# Variational Autoencoder (이론편 15.4절)
+part4/18_autoencoder_vae.ipynb	16	a0eefd0e	code	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	# 이론편 15.4절: z = mu + sigma * eps
+part4/18_autoencoder_vae.ipynb	16	a0eefd0e	code	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	# VAE 손실 = 재구성 + KL (이론편 15.4절)
+part4/18_autoencoder_vae.ipynb	19	d4633ebd	markdown	본문	15.3절	잠재 공간(Latent Space)의 개념	OK	## 6. 생성과 보간 — 이론편 15.3절(잠재 공간)·15.4절(VAE)
+part4/18_autoencoder_vae.ipynb	20	9aa661b2	code	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	"print(""학습 데이터에 없던 것을 만들어 낸다 (이론편 15.4절)."")"
+part4/18_autoencoder_vae.ipynb	21	5988e2bc	code	본문	15.4절	VAE: 확률적 잠재변수와 변분추론	OK	"print(""잠재 공간이 '빈 곳 없이' 채워졌다는 증거다 (이론편 15.4절)."")"
+part4/18_autoencoder_vae.ipynb	22	eb9c1ad4	code	본문	15.3절	잠재 공간(Latent Space)의 개념	OK	# 두 이미지 사이를 보간 (이론편 15.3절)
+part4/18_autoencoder_vae.ipynb	22	eb9c1ad4	code	본문	15.3절	잠재 공간(Latent Space)의 개념	OK	"print(""두 점 사이를 지날 때도 의미 있는 지점들을 통과한다 (이론편 15.3절)."")"
+part4/18_autoencoder_vae.ipynb	23	29ec0ade	markdown	본문	15.6절	VAE의 한계와 GAN 등장 배경	OK	## 7. 흐릿함의 원인 — 이론편 15.6절
+part4/18_autoencoder_vae.ipynb	23	29ec0ade	markdown	본문	15.6절	VAE의 한계와 GAN 등장 배경	OK	VAE로 생성한 이미지를 보면 **원본보다 흐릿하다.** 이론편 15.6절에서 다룬 이 현상의 원인을 확인한다.
+part4/18_autoencoder_vae.ipynb	24	222b6634	code	본문	16.1절	GAN의 구조: 생성자 · 판별자의 적대적 학습	OK	"print(""픽셀 오차 대신 '진짜처럼 보이는가'를 판별기가 평가한다 (이론편 16.1절)."")"
+part4/18_autoencoder_vae.ipynb	25	5c596372	markdown	본문	16장	생성 모델 II — GAN과 Diffusion Model	OK	**19. GAN과 Diffusion — 흐릿함을 넘어서** — 이론편 16장. 흐릿함 문제를 다른 방식으로 푼 두 접근을 다룬다.
+part4/18_autoencoder_vae.ipynb	25	5c596372	markdown	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	이론편 16.3절의 노이즈 누적 표를 직접 계산해 확인한다.
+part4/19_gan_diffusion.ipynb	0	5c94af23	markdown	머리말	16장	생성 모델 II — GAN과 Diffusion Model	OK	> **제19장** · **이론편 대응: 16장 (생성 모델 II)**
+part4/19_gan_diffusion.ipynb	2	c6b5a85e	markdown	본문	16.1절	GAN의 구조: 생성자 · 판별자의 적대적 학습	OK	## 1. GAN의 발상 — 이론편 16.1절
+part4/19_gan_diffusion.ipynb	3	366bac4a	code	본문	16.1절	GAN의 구조: 생성자 · 판별자의 적대적 학습	OK	# 무작위 벡터를 이미지로 바꾸는 신경망 (이론편 16.1절)
+part4/19_gan_diffusion.ipynb	3	366bac4a	code	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	"print(""  LeakyReLU(0.2)는 음수에서도 0.2배 기울기를 남긴다 (이론편 10.3절)."")"
+part4/19_gan_diffusion.ipynb	4	8ec41b7a	markdown	본문	16.2절	GAN 학습의 불안정성과 개선 기법	OK	## 2. GAN 학습 — 이론편 16.2절
+part4/19_gan_diffusion.ipynb	7	4913ab44	markdown	본문	16.2절	GAN 학습의 불안정성과 개선 기법	OK	## 3. 학습 불안정성 — 이론편 16.2절 ★
+part4/19_gan_diffusion.ipynb	7	4913ab44	markdown	본문	16.2절	GAN 학습의 불안정성과 개선 기법	OK	"이론편 16.2절에서 ""GAN은 학습이 불안정하다""고 했다. **왜 그런지 손실 곡선으로 확인한다.**"
+part4/19_gan_diffusion.ipynb	9	c95e9760	markdown	본문	16.2절	GAN 학습의 불안정성과 개선 기법	OK	이론편 16.2절에서 다룬 또 다른 문제다. 생성자가 **판별자를 잘 속이는 한두 가지만 계속 만들어 내는** 상황이다.
+part4/19_gan_diffusion.ipynb	11	587ab7c3	markdown	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	## 4. 노이즈 누적 — 이론편 16.3절 값 검증 ★
+part4/19_gan_diffusion.ipynb	11	587ab7c3	markdown	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	**이론편 16.3절에서 계산한 표**
+part4/19_gan_diffusion.ipynb	12	6068901b	code	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	"print(""이론편 16.3절 노이즈 누적표 검증"")"
+part4/19_gan_diffusion.ipynb	12	6068901b	code	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	"print(""[OK] 이론편 16.3절 표와 일치"")"
+part4/19_gan_diffusion.ipynb	12	6068901b	code	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	"print(""이론편 4.3절 거듭제곱의 위력이 여기서도 작동한다 —"")"
+part4/19_gan_diffusion.ipynb	13	2f8affcd	code	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	"print(""조금씩 걷어내는 일을 정확히 하는 것뿐이다 (이론편 16.3절)."")"
+part4/19_gan_diffusion.ipynb	14	bab5d01e	markdown	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	## 5. Diffusion 직접 구현 — 이론편 16.3절
+part4/19_gan_diffusion.ipynb	14	bab5d01e	markdown	본문	8.2절	지도학습: 회귀와 분류	OK	복잡한 확률분포를 다루는 대신 평범한 회귀 문제(이론편 8.2절)가 된다.
+part4/19_gan_diffusion.ipynb	15	b29231d0	code	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	# 노이즈를 예측하는 신경망 (이론편 16.3절)
+part4/19_gan_diffusion.ipynb	18	96d9536b	code	본문	16.3절	Diffusion Model의 원리: Noising과 역과정	OK	# 순수 노이즈에서 시작해 한 단계씩 되돌린다 (이론편 16.3절 역과정)
+part4/19_gan_diffusion.ipynb	19	1995b043	markdown	본문	16.4절	GAN과 Diffusion 비교	OK	## 6. 세 모델 비교 — 이론편 16.4절
+part4/19_gan_diffusion.ipynb	20	374f5f38	code	본문	16.4절	GAN과 Diffusion 비교	OK	"print(""생성 모델 비교 (이론편 16.4절)"")"
+part4/19_gan_diffusion.ipynb	20	374f5f38	code	본문	16.4절	GAN과 Diffusion 비교	OK	"print(""품질을 얻는 대가로 속도를 내준 셈이다 (이론편 16.4절)."")"
+part4/19_gan_diffusion.ipynb	22	583eb025	markdown	본문	18.3절	Scaled Dot-Product Attention	OK	**이론편 18.3절에서 손으로 계산한 Attention 가중치 (0.401, 0.198, 0.401)를 검증**한다.
+part5/20_attention_from_scratch.ipynb	0	c0cc39f0	markdown	머리말	17장	Attention Mechanism	OK	> **제20장** · **이론편 대응: 17장(Attention), 18.3절(Scaled Dot-Product)**
+part5/20_attention_from_scratch.ipynb	0	c0cc39f0	markdown	머리말	18.3절	Scaled Dot-Product Attention	OK	> **제20장** · **이론편 대응: 17장(Attention), 18.3절(Scaled Dot-Product)**
+part5/20_attention_from_scratch.ipynb	0	c0cc39f0	markdown	본문	18.3절	Scaled Dot-Product Attention	OK	이론편 18.3절에서 **토큰 세 개짜리 Self-Attention을 손으로 끝까지 계산**했다.
+part5/20_attention_from_scratch.ipynb	0	c0cc39f0	markdown	본문	18.3절	Scaled Dot-Product Attention	OK	### 이론편 18.3절에서 손으로 구한 값
+part5/20_attention_from_scratch.ipynb	2	f534147b	markdown	본문	17.3절	Query, Key, Value 개념과 연산 과정	OK	## 1. Q, K, V가 무엇인가 — 이론편 17.3절
+part5/20_attention_from_scratch.ipynb	2	f534147b	markdown	본문	17.3절	Query, Key, Value 개념과 연산 과정	OK	Attention은 세 가지 역할의 벡터를 쓴다. 이론편 17.3절의 도서관 비유를 다시 보자.
+part5/20_attention_from_scratch.ipynb	2	f534147b	markdown	본문	18.3절	Scaled Dot-Product Attention	OK	이론편 18.3절과 완전히 같은 설정이다. 계산을 손으로 따라갈 수 있도록 아주 작게 잡았다.
+part5/20_attention_from_scratch.ipynb	3	d4885bb7	code	본문	18.3절	Scaled Dot-Product Attention	OK	# 이론편 18.3절과 완전히 같은 값
+part5/20_attention_from_scratch.ipynb	4	d7055af7	markdown	본문	4.5절	선형대수가 신경망 연산에 쓰이는 방식	OK	이론편 4.5절에서 다뤘듯, 내적이 클수록 두 벡터가 같은 방향을 향한다.
+part5/20_attention_from_scratch.ipynb	5	beee4202	code	본문	18.3절	Scaled Dot-Product Attention	OK	"print(""이론편 18.3절 값"")"
+part5/20_attention_from_scratch.ipynb	5	beee4202	code	본문	18.3절	Scaled Dot-Product Attention	OK	"print(""[OK] 1단계 — 이론편 18.3절과 일치"")"
+part5/20_attention_from_scratch.ipynb	6	49535e1b	markdown	본문	17.3절	Query, Key, Value 개념과 연산 과정	OK	일반적인 Attention(이론편 17.3절, 번역 등)에서는 대칭이 아니다.
+part5/20_attention_from_scratch.ipynb	8	effdb908	code	본문	18.3절	Scaled Dot-Product Attention	OK	"print(""이론편 18.3절: 첫 행이 (0.707, 0, 0.707)"")"
+part5/20_attention_from_scratch.ipynb	8	effdb908	code	본문	18.3절	Scaled Dot-Product Attention	OK	"print(""[OK] 2단계 — 이론편 18.3절과 일치"")"
+part5/20_attention_from_scratch.ipynb	9	fc258264	markdown	본문	18.3절	Scaled Dot-Product Attention	OK	**이론편 18.3절에서 첫 행을 손으로 계산했던 과정을 그대로 따라간다.**
+part5/20_attention_from_scratch.ipynb	10	39729aab	code	본문	18.3절	Scaled Dot-Product Attention	OK	"print(""[OK] 3단계 — 이론편 18.3절 값과 완전히 일치"")"
+part5/20_attention_from_scratch.ipynb	13	5401edc5	markdown	본문	18.3절	Scaled Dot-Product Attention	OK	이론편 18.3절에서 첫 토큰의 출력을 다음과 같이 계산했다.
+part5/20_attention_from_scratch.ipynb	14	eec4ef6f	code	본문	18.3절	Scaled Dot-Product Attention	OK	"print(""이론편 18.3절"")"
+part5/20_attention_from_scratch.ipynb	14	eec4ef6f	code	본문	18.3절	Scaled Dot-Product Attention	OK	"print(""[OK] 4단계 — 이론편 18.3절과 일치"")"
+part5/20_attention_from_scratch.ipynb	16	810f30df	markdown	본문	18.3절	Scaled Dot-Product Attention	OK	네 단계를 하나로 묶는다. 이것이 이론편 18.3절의 식 전체다.
+part5/20_attention_from_scratch.ipynb	17	3ce1a488	code	본문	18.3절	Scaled Dot-Product Attention	OK	"""""""Scaled Dot-Product Attention (이론편 18.3절)"
+part5/20_attention_from_scratch.ipynb	20	dec50f71	code	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	"print(""→ 이론편 10.3절 시그모이드 포화와 같은 상황"")"
+part5/20_attention_from_scratch.ipynb	28	753caa79	code	본문	20.3절	Embedding의 개념과 의미 공간	OK	# 단어를 벡터로 (실제로는 Embedding 층이 이 역할 — 이론편 20.3절)
+part5/20_attention_from_scratch.ipynb	29	023b56f0	markdown	본문	18.4절	Multi-Head Attention의 원리	OK	## 9. Multi-Head로의 확장 — 이론편 18.4절
+part5/20_attention_from_scratch.ipynb	29	023b56f0	markdown	본문	18.4절	Multi-Head Attention의 원리	OK	**왜 그럴까.** 이론편 18.4절에서 다룬 이유는 이렇다.
+part5/21_transformer_encoder.ipynb	0	b6e67bb8	markdown	머리말	18장	Transformer 아키텍처	OK	> **제21장** · **이론편 대응: 18장 (Transformer 아키텍처)**
+part5/21_transformer_encoder.ipynb	2	3e535b0f	markdown	본문	18.5절	마스킹과 Positional Encoding	OK	## 1. Positional Encoding — 이론편 18.5절
+part5/21_transformer_encoder.ipynb	4	46f61456	markdown	본문	18.5절	마스킹과 Positional Encoding	OK	이론편 18.5절의 해법은 **각 위치마다 고유한 벡터를 만들어 입력에 더하는 것**이다.
+part5/21_transformer_encoder.ipynb	5	46d43dc3	code	본문	18.5절	마스킹과 Positional Encoding	OK	"""""""사인·코사인 위치 인코딩 (이론편 18.5절)"
+part5/21_transformer_encoder.ipynb	6	4471a743	code	본문	18.5절	마스킹과 Positional Encoding	OK	"print(""→ 시계의 초침·분침·시침과 비슷한 원리 (이론편 18.5절)"")"
+part5/21_transformer_encoder.ipynb	8	54c3cf89	markdown	본문	18.5절	마스킹과 Positional Encoding	OK	위치 벡터를 학습시킬 수도 있다(실제로 그런 모델도 있다). 사인·코사인을 쓰는 이유는 이론편 18.5절에서 다뤘다.
+part5/21_transformer_encoder.ipynb	10	673a9365	markdown	본문	18.4절	Multi-Head Attention의 원리	OK	## 2. Multi-Head Attention — 이론편 18.4절
+part5/21_transformer_encoder.ipynb	11	c7978f55	code	본문	18.4절	Multi-Head Attention의 원리	OK	# Multi-Head Attention (이론편 18.4절)
+part5/21_transformer_encoder.ipynb	13	c0c6428e	markdown	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	## 3. Feed-Forward Network — 이론편 18.6절
+part5/21_transformer_encoder.ipynb	14	d41a2973	code	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	# 위치별 Feed-Forward (이론편 18.6절)
+part5/21_transformer_encoder.ipynb	15	45e5871a	markdown	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	## 4. Residual 연결 — 이론편 18.6절
+part5/21_transformer_encoder.ipynb	15	45e5871a	markdown	본문	11.2절	Vanishing/Exploding Gradient 문제	OK	**깊이 쌓으면 학습이 안 된다.** 이론편 11.2절에서 다룬 그래디언트 소실 때문이다.
+part5/21_transformer_encoder.ipynb	16	bdd80f30	code	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	"print(""이것이 이론편 18.6절에서 '깊이 쌓을 수 있게 된 이유'로 든 것이다."")"
+part5/21_transformer_encoder.ipynb	17	38134a46	markdown	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	## 5. Layer Normalization — 이론편 18.6절
+part5/21_transformer_encoder.ipynb	17	38134a46	markdown	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	마지막 부품이다. 이론편 11.3절에서 Batch Normalization을 다뤘는데,
+part5/21_transformer_encoder.ipynb	19	193d1b62	code	본문	11.3절	정규화 기법: Dropout, Batch Normalization, Weight Decay	OK	"print(""  정규화가 오히려 해로울 때 모델이 되돌릴 수 있게 하는 장치다 (이론편 11.3절)."")"
+part5/21_transformer_encoder.ipynb	20	3a2a78d3	markdown	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	## 6. 블록 조립 — 이론편 18.6절
+part5/21_transformer_encoder.ipynb	21	cd9fc816	code	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	# Transformer 인코더 블록 (이론편 18.6절)
+part5/21_transformer_encoder.ipynb	22	966723ac	code	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	# 여러 블록을 쌓은 인코더 (이론편 18.6절)
+part5/21_transformer_encoder.ipynb	22	966723ac	code	본문	20.3절	Embedding의 개념과 의미 공간	OK	# 토큰 → 벡터 (이론편 20.3절 Embedding)
+part5/21_transformer_encoder.ipynb	30	e2739d30	code	본문	11.5절	학습률 스케줄링 — 시간에 따라 달라지는 보폭	OK	"print(""워밍업(이론편 11.5절)을 충분히 주고 Post-LN을 쓰는 경우도 많다."")"
+part5/22_transformer_decoder.ipynb	0	44769b19	markdown	머리말	18장	Transformer 아키텍처	OK	> **제22장** · **이론편 대응: 18장 (Transformer 아키텍처)**
+part5/22_transformer_decoder.ipynb	0	44769b19	markdown	본문	19.2절	BERT와 GPT — Encoder 중심/Decoder 중심 접근의 분화	OK	| 8 | 세 가지 Transformer 유형 | | 이론편 19.2절 |
+part5/22_transformer_decoder.ipynb	2	ba125c5e	markdown	본문	18.5절	마스킹과 Positional Encoding	OK	## 1. Masked Self-Attention — 이론편 18.5절 ★
+part5/22_transformer_decoder.ipynb	3	eff906a8	code	본문	18.5절	마스킹과 Positional Encoding	OK	"""""""미래를 가리는 마스크 (이론편 18.5절)"
+part5/22_transformer_decoder.ipynb	5	86764640	code	본문	19.2절	BERT와 GPT — Encoder 중심/Decoder 중심 접근의 분화	OK	"print(""이것이 GPT 계열 모델의 작동 방식이다 (이론편 19.2절)."")"
+part5/22_transformer_decoder.ipynb	8	2a17fc42	markdown	본문	18.2절	Transformer 전체 구조 개관 (Encoder-Decoder)	OK	## 2. Encoder-Decoder Attention — 이론편 18.2절
+part5/22_transformer_decoder.ipynb	8	2a17fc42	markdown	본문	17장	Attention Mechanism	OK	두 번째가 이론편 17장에서 다룬 원래의 Attention이다. 번역으로 치면
+part5/22_transformer_decoder.ipynb	9	16ad4a52	code	본문	18.2절	Transformer 전체 구조 개관 (Encoder-Decoder)	OK	# Encoder-Decoder Attention (이론편 18.2절)
+part5/22_transformer_decoder.ipynb	10	868174fa	markdown	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	## 3. 디코더 블록 조립 — 이론편 18.6절
+part5/22_transformer_decoder.ipynb	11	860fc884	code	본문	18.6절	Feed-Forward, Residual Connection, Layer Normalization	OK	# Transformer 디코더 블록 (이론편 18.6절)
+part5/22_transformer_decoder.ipynb	12	ac62c0e9	markdown	본문	18.2절	Transformer 전체 구조 개관 (Encoder-Decoder)	OK	## 4. 전체 모델 완성 — 이론편 18.2절
+part5/22_transformer_decoder.ipynb	12	ac62c0e9	markdown	본문	18.2절	Transformer 전체 구조 개관 (Encoder-Decoder)	OK	인코더와 디코더를 합친다. 이론편 18.2절 그림의 전체 구조다.
+part5/22_transformer_decoder.ipynb	13	f1179ca3	code	본문	18.2절	Transformer 전체 구조 개관 (Encoder-Decoder)	OK	# 전체 Transformer (이론편 18.2절)
+part5/22_transformer_decoder.ipynb	13	f1179ca3	code	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	"print(""  소프트맥스를 거치면 확률이 된다 (이론편 20.5절)."")"
+part5/22_transformer_decoder.ipynb	19	218aabea	markdown	본문	18.2절	Transformer 전체 구조 개관 (Encoder-Decoder)	OK	## 6. 생성 과정 관찰 — 이론편 18.2절
+part5/22_transformer_decoder.ipynb	19	218aabea	markdown	본문	20.1절	GPT 계열 아키텍처의 세부 구조	OK	내놓는 이유다(이론편 20.1절).
+part5/22_transformer_decoder.ipynb	20	fafd7ad6	code	본문	18.2절	Transformer 전체 구조 개관 (Encoder-Decoder)	OK	"""""""자기회귀적 생성 (이론편 18.2절, 20.1절)"""""""
+part5/22_transformer_decoder.ipynb	21	5a5f5b09	code	본문	19.6절	Emergent Ability 논의와 그 한계	OK	"print(""(이론편 19.6절의 평가 지표 논의는 관련 배경으로 참고한다.)"")"
+part5/22_transformer_decoder.ipynb	26	17907034	markdown	본문	19.2절	BERT와 GPT — Encoder 중심/Decoder 중심 접근의 분화	OK	## 8. 세 가지 Transformer 유형 — 이론편 19.2절
+part5/22_transformer_decoder.ipynb	26	17907034	markdown	본문	19.2절	BERT와 GPT — Encoder 중심/Decoder 중심 접근의 분화	OK	**오늘날 LLM 대부분이 Decoder-only**다. 이론편 19.2절에서 다룬 이유는 이렇다.
+part5/22_transformer_decoder.ipynb	27	2b4c933f	code	본문	19.2절	BERT와 GPT — Encoder 중심/Decoder 중심 접근의 분화	OK	# 최소한의 GPT 구조 (이론편 19.2절)
+part5/22_transformer_decoder.ipynb	28	747e15d0	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	**23. Hugging Face 기초 — 사전학습 모델 다루기** — 사전학습된 모델을 내려받아 쓰고, **이론편 20.2절의 BPE 병합 빈도**를 실제 토크나이저로 확인한다.
+part5/23_huggingface_basics.ipynb	0	1bc8df18	markdown	머리말	19장	Foundation Model과 LLM의 등장	OK	> **제23장** · **이론편 대응: 19장(Foundation Model), 20.1~20.3절(LLM 아키텍처·토큰화)**
+part5/23_huggingface_basics.ipynb	0	1bc8df18	markdown	머리말	20.1절	GPT 계열 아키텍처의 세부 구조	OK	> **제23장** · **이론편 대응: 19장(Foundation Model), 20.1~20.3절(LLM 아키텍처·토큰화)**
+part5/23_huggingface_basics.ipynb	0	1bc8df18	markdown	머리말	20.3절	Embedding의 개념과 의미 공간	OK	> **제23장** · **이론편 대응: 19장(Foundation Model), 20.1~20.3절(LLM 아키텍처·토큰화)**
+part5/23_huggingface_basics.ipynb	4	2dfa478c	markdown	본문	19.1절	Pretraining-Finetuning 패러다임의 등장	OK	## 2. 모델 내려받기 — 이론편 19.1절
+part5/23_huggingface_basics.ipynb	4	2dfa478c	markdown	본문	19.1절	Pretraining-Finetuning 패러다임의 등장	OK	같은 모델이라도 용도에 따라 마지막 층이 달라진다. 이것이 이론편 19.1절에서 다룬
+part5/23_huggingface_basics.ipynb	6	8cbd926c	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 3. 토크나이저 — 이론편 20.2절 BPE 확인 ★
+part5/23_huggingface_basics.ipynb	6	8cbd926c	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	이론편 20.2절에서 BPE의 병합 과정을 손으로 계산했다. 말뭉치는 이랬다.
+part5/23_huggingface_basics.ipynb	7	90fe8397	code	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	"print(""이론편 20.2절 예제 단어를 실제 토크나이저로"")"
+part5/23_huggingface_basics.ipynb	7	90fe8397	code	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	"print(""이론편 20.2절에서 손으로 계산했던 그대로다 —"")"
+part5/23_huggingface_basics.ipynb	8	d1b2152b	code	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	"print(""→ 이론편 20.2절에서 다룬 '어휘 밖 단어(OOV) 문제'의 해결"")"
+part5/23_huggingface_basics.ipynb	11	c675ab2f	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 4. 언어별 토큰 효율 — 이론편 20.2절
+part5/23_huggingface_basics.ipynb	12	6d0d2ad1	code	본문	20.4절	Context Window와 긴 시퀀스 처리의 어려움	OK	"print(""  1) 같은 내용이라도 한국어는 문맥 창을 더 많이 차지한다 (이론편 20.4절)"")"
+part5/23_huggingface_basics.ipynb	18	6e9410f0	markdown	본문	20.1절	GPT 계열 아키텍처의 세부 구조	OK	## 6. 추론 실행 — 이론편 20.1절
+part5/23_huggingface_basics.ipynb	18	6e9410f0	markdown	본문	20.1절	GPT 계열 아키텍처의 세부 구조	OK	이제 실제로 문장을 생성해 본다. 이론편 20.1절에서 다룬 **자기회귀적 생성**이다.
+part5/23_huggingface_basics.ipynb	20	74ec2869	code	본문	20.1절	GPT 계열 아키텍처의 세부 구조	OK	"print(""이것이 이론편 20.1절에서 다룬 '다음 토큰 예측'의 실제 모습이다."")"
+part5/23_huggingface_basics.ipynb	21	59c518e8	markdown	본문	18.3절	Scaled Dot-Product Attention	OK	## 7. Attention 가중치 확인 — 이론편 18.3절
+part5/23_huggingface_basics.ipynb	24	d0504cfa	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 8. 모델 크기와 메모리 — 이론편 22.5절
+part5/23_huggingface_basics.ipynb	24	d0504cfa	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	이론편 22.5절에서 모델 메모리를 계산했다. 실제 모델로 확인한다.
+part5/23_huggingface_basics.ipynb	25	6b6fb755	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""메모리 계산 (이론편 22.5절)"")"
+part5/23_huggingface_basics.ipynb	25	6b6fb755	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""더 큰 모델이라면 (이론편 22.5절 표)"")"
+part5/23_huggingface_basics.ipynb	25	6b6fb755	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""7B 이상을 다루려면 양자화가 필요하다 (이론편 22.5절)."")"
+part5/23_huggingface_basics.ipynb	27	7313bb29	markdown	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	**24. 생성 파라미터와 대화 형식** — 이론편 20.5~20.6절.
+part5/23_huggingface_basics.ipynb	27	7313bb29	markdown	본문	20.6절	대화 형식과 역할 구분	OK	**24. 생성 파라미터와 대화 형식** — 이론편 20.5~20.6절.
+part5/24_generation_and_chatml.ipynb	0	2ff280ed	markdown	머리말	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	> **제24장** · **이론편 대응: 20.5절(디코딩 전략), 20.6절(대화 형식)**
+part5/24_generation_and_chatml.ipynb	0	2ff280ed	markdown	머리말	20.6절	대화 형식과 역할 구분	OK	> **제24장** · **이론편 대응: 20.5절(디코딩 전략), 20.6절(대화 형식)**
+part5/24_generation_and_chatml.ipynb	2	47120adb	markdown	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	## 1. 탐욕적 선택과 그 문제 — 이론편 20.5절
+part5/24_generation_and_chatml.ipynb	3	5ea8a9fc	code	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	"print(""  → 이론편 20.5절에서 다룬 탐욕적 선택의 한계"")"
+part5/24_generation_and_chatml.ipynb	5	8497c4a6	markdown	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	## 2. 온도 — 이론편 20.5절 값 검증 ★
+part5/24_generation_and_chatml.ipynb	5	8497c4a6	markdown	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	**이론편 20.5절에서 손으로 계산한 값**을 확인해 보자. 로짓이 $(3.0, 1.0, 0.5, 0.2)$일 때다.
+part5/24_generation_and_chatml.ipynb	6	0aa930a2	code	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	"print(""이론편 20.5절 — 온도별 확률분포"")"
+part5/24_generation_and_chatml.ipynb	6	0aa930a2	code	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	"print(""[OK] 이론편 20.5절 손계산과 일치"")"
+part5/24_generation_and_chatml.ipynb	8	13982cf8	code	본문	6.4절	엔트로피와 정보이론 기초	OK	"print(""엔트로피는 이론편 6.4절에서 다룬 '불확실성의 양'이다."")"
+part5/24_generation_and_chatml.ipynb	9	0809efe0	markdown	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	## 3. Top-k와 Top-p — 이론편 20.5절
+part5/24_generation_and_chatml.ipynb	12	eaa1741d	markdown	본문	20.5절	디코딩 전략 — 다음 토큰을 어떻게 고를 것인가	OK	## 4. 실제 생성 비교 — 이론편 20.5절
+part5/24_generation_and_chatml.ipynb	13	c8a97075	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	torch.manual_seed(42)         # 시드 고정 (이론편 11.6절)
+part5/24_generation_and_chatml.ipynb	14	6487d398	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"print(""샘플링은 매번 다르다 — 재현하려면 시드를 기록해야 한다 (이론편 11.6절)."")"
+part5/24_generation_and_chatml.ipynb	15	539b8a09	markdown	본문	20.6절	대화 형식과 역할 구분	OK	## 5. 대화 형식(ChatML) 직접 구성 — 이론편 20.6절 ★
+part5/24_generation_and_chatml.ipynb	15	539b8a09	markdown	본문	20.6절	대화 형식과 역할 구분	OK	이론편 20.6절에서 다뤘듯, 사전학습 모델은 **누가 한 말인지 구분하지 못한다.**
+part5/24_generation_and_chatml.ipynb	16	614c3fb8	code	본문	20.6절	대화 형식과 역할 구분	OK	"""""""ChatML 형식으로 대화를 문자열로 만든다 (이론편 20.6절)"
+part5/24_generation_and_chatml.ipynb	17	748c26ce	code	본문	20.6절	대화 형식과 역할 구분	OK	"print(""세 역할이 하는 일 (이론편 20.6절)"")"
+part5/24_generation_and_chatml.ipynb	17	748c26ce	code	본문	20.4절	Context Window와 긴 시퀀스 처리의 어려움	OK	"print(""사용자에게는 보이지 않지만 모델의 문맥 창(이론편 20.4절)에는 항상 들어간다."")"
+part5/24_generation_and_chatml.ipynb	19	261386c2	markdown	본문	20.6절	대화 형식과 역할 구분	OK	## 6. `apply_chat_template` 사용 — 이론편 20.6절
+part5/24_generation_and_chatml.ipynb	22	6b42cc84	markdown	본문	20.6절	대화 형식과 역할 구분	OK	## 7. 구조화된 출력 — 이론편 20.6절
+part5/25_llm_api.ipynb	0	03256e17	markdown	머리말	20.6절	대화 형식과 역할 구분	OK	> **제25장** · **이론편 대응: 20.6절(대화 형식), 22장 도입부(오픈 가중치 vs API)**
+part5/25_llm_api.ipynb	0	03256e17	markdown	머리말	22장	Fine-Tuning / Post-Training — SFT, LoRA, QLoRA	OK	> **제25장** · **이론편 대응: 20.6절(대화 형식), 22장 도입부(오픈 가중치 vs API)**
+part5/25_llm_api.ipynb	1	2d2496b0	markdown	본문	22장	Fine-Tuning / Post-Training — SFT, LoRA, QLoRA	OK	### 1-1. 왜 API를 쓰나 — 이론편 22장 도입부
+part5/25_llm_api.ipynb	1	2d2496b0	markdown	본문	22장	Fine-Tuning / Post-Training — SFT, LoRA, QLoRA	OK	이론편 22장 도입부에서 오픈 가중치 모델과 API 모델을 비교했다. 실무 관점에서 정리하면 이렇다.
+part5/25_llm_api.ipynb	6	a1a22806	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	API는 **토큰 단위로 과금**된다. 이론편 20.2절에서 다룬 토큰이 그대로 비용 단위가 되는 것이다.
+part5/25_llm_api.ipynb	13	12c45424	markdown	본문	20.6절	대화 형식과 역할 구분	OK	## 3. ChatML이 API에서는 어떻게 — 이론편 20.6절
+part5/25_llm_api.ipynb	23	7092710c	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 6. 토큰 사용량과 비용 — 이론편 20.2절
+part5/25_llm_api.ipynb	27	0dfce253	markdown	본문	20.6절	대화 형식과 역할 구분	OK	## 7. 구조화된 출력 — 이론편 20.6절
+part5/25_llm_api.ipynb	33	2ffdb5c9	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	**26. 토크나이저 직접 학습 — BPE 구현** — 이론편 20.2절.
+part5/25_llm_api.ipynb	33	2ffdb5c9	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	**이론편 20.2절에서 손으로 계산한 BPE 병합 과정**을 확인한다.
+part6/26_tokenizer_training.ipynb	0	5773bc31	markdown	머리말	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	> **제26장** · **이론편 대응: 20.2절 (토큰화)**
+part6/26_tokenizer_training.ipynb	2	e0230c45	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 1. 왜 하위단어인가 — 이론편 20.2절
+part6/26_tokenizer_training.ipynb	3	f1a01c3d	code	본문	20.4절	Context Window와 긴 시퀀스 처리의 어려움	OK	"print(""  문맥 창(이론편 20.4절)을 빠르게 소진하고, 학습도 어려워진다."")"
+part6/26_tokenizer_training.ipynb	4	c9db5fde	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 2. BPE 병합 과정 ★ — 이론편 20.2절 검증
+part6/26_tokenizer_training.ipynb	4	c9db5fde	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	이론편 20.2절에서 손으로 계산한 말뭉치를 그대로 쓴다.
+part6/26_tokenizer_training.ipynb	5	f418e542	code	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	# 이론편 20.2절과 완전히 같은 말뭉치
+part6/26_tokenizer_training.ipynb	5	f418e542	code	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	"print(""이론편 20.2절: (e, s)는 9번으로 공동 최다"")"
+part6/26_tokenizer_training.ipynb	6	8ac107e7	code	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	"print(""[OK] 이론편 20.2절과 일치"")"
+part6/26_tokenizer_training.ipynb	8	729f276e	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 3. BPE 학습 구현 — 이론편 20.2절
+part6/26_tokenizer_training.ipynb	9	59f6c480	code	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	# BPE 토크나이저 (이론편 20.2절)
+part6/26_tokenizer_training.ipynb	11	15eb1d89	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 4. 인코딩·디코딩 — 이론편 20.2절
+part6/26_tokenizer_training.ipynb	12	e467a22e	code	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	"print(""  → 이론편 20.2절에서 하위단어가 OOV 를 줄이는 원리가 이것이다."")"
+part6/26_tokenizer_training.ipynb	14	b7866c5b	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 5. 한국어 토크나이저 학습 ★ — 이론편 20.2절
+part6/26_tokenizer_training.ipynb	18	db616b7b	markdown	본문	20.2절	Tokenization — 텍스트를 다루는 단위의 문제	OK	## 6. 어휘 크기의 맞바꿈 — 이론편 20.2절
+part6/27_embedding_search.ipynb	0	c67eecf7	markdown	머리말	20.3절	Embedding의 개념과 의미 공간	OK	> **제27장** · **이론편 대응: 20.3절(Embedding), 21.2~21.3절(RAG의 검색)**
+part6/27_embedding_search.ipynb	0	c67eecf7	markdown	머리말	21.2절	RAG의 기본 구조: Retriever와 Generator	OK	> **제27장** · **이론편 대응: 20.3절(Embedding), 21.2~21.3절(RAG의 검색)**
+part6/27_embedding_search.ipynb	0	c67eecf7	markdown	머리말	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	> **제27장** · **이론편 대응: 20.3절(Embedding), 21.2~21.3절(RAG의 검색)**
+part6/27_embedding_search.ipynb	4	0cdcaf05	markdown	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	## 2. 코사인 유사도 — 이론편 21.3절 값 검증 ★
+part6/27_embedding_search.ipynb	4	0cdcaf05	markdown	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	"이론편 21.3절에서 질문 ""강아지 사료""와 세 문서의 유사도를 손으로 계산했다."
+part6/27_embedding_search.ipynb	5	0af23d69	code	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	"""""""코사인 유사도 (이론편 21.3절)"""""""
+part6/27_embedding_search.ipynb	5	0af23d69	code	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	# 이론편 21.3절과 완전히 같은 값
+part6/27_embedding_search.ipynb	5	0af23d69	code	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	"print(""이론편 21.3절 값 검증"")"
+part6/27_embedding_search.ipynb	5	0af23d69	code	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	"print(""[OK] 이론편 21.3절 손계산과 일치"")"
+part6/27_embedding_search.ipynb	6	55266cfb	code	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	"print(""두 번째 문서를 손으로 따라가기 (이론편 21.3절)"")"
+part6/27_embedding_search.ipynb	7	4bf4f065	markdown	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	이론편 21.3절에서 짚은 내용이다. **내적만 보면 벡터가 길기만 해도 값이 커진다.**
+part6/27_embedding_search.ipynb	8	9543195c	code	본문	4.5절	선형대수가 신경망 연산에 쓰이는 방식	OK	"print(""직각인 경우 (이론편 4.5절)"")"
+part6/27_embedding_search.ipynb	9	c369967b	markdown	본문	20.3절	Embedding의 개념과 의미 공간	OK	## 3. 실제 임베딩 모델 — 이론편 20.3절
+part6/27_embedding_search.ipynb	9	c369967b	markdown	본문	20.3절	Embedding의 개념과 의미 공간	OK	이론편 20.3절에서 다룬 Embedding이 바로 이것이다. 의미가 비슷한 텍스트가
+part6/27_embedding_search.ipynb	11	e422eefa	code	본문	20.3절	Embedding의 개념과 의미 공간	OK	"print(""→ 이론편 20.3절에서 말한 '의미를 담는 벡터'"")"
+part6/27_embedding_search.ipynb	14	5b067921	markdown	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	## 4. 키워드 검색과 무엇이 다른가 — 이론편 21.3절
+part6/27_embedding_search.ipynb	14	5b067921	markdown	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	"이론편 21.3절에서 ""키워드 검색은 표현이 다르면 못 찾는다""고 했다. 직접 비교해 보자."
+part6/27_embedding_search.ipynb	19	60ec844f	code	본문	20.3절	Embedding의 개념과 의미 공간	OK	"print(""  임베딩 층(이론편 20.3절)이 훨씬 커진다."")"
+part6/27_embedding_search.ipynb	22	df4fe7e6	markdown	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	## 6. 벡터 검색 구현 — 이론편 21.3절
+part6/27_embedding_search.ipynb	23	5b623eaa	code	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	# 벡터 저장소 (이론편 21.3절)
+part6/27_embedding_search.ipynb	25	3dc4c2e8	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	## 7. 문서 분할(Chunking) — 이론편 21.4절
+part6/27_embedding_search.ipynb	29	e2c0a299	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	## 8. 검색 품질 평가 — 이론편 21.5절
+part6/27_embedding_search.ipynb	29	e2c0a299	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	**검색이 잘 되는지 어떻게 알 수 있을까.** 이론편 21.5절에서 다룬 지표를 계산한다.
+part6/27_embedding_search.ipynb	30	7bf29d6a	code	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	"""""""Recall@k 와 MRR@5 계산 (이론편 21.5절)"
+part6/27_embedding_search.ipynb	30	7bf29d6a	code	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	"print(""검색 품질 평가 (이론편 21.5절)"")"
+part6/27_embedding_search.ipynb	31	9c59c645	code	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	"print(""검색 품질을 높이는 방법 (이론편 21.4절)"")"
+part6/27_embedding_search.ipynb	33	17c256d3	markdown	본문	21장	RAG — 검색 증강 생성 (Retrieval-Augmented Generation)	OK	이론편 21장의 전체 구조를 완성하고, **검색이 답변 품질에 어떤 영향을 주는지** 확인한다.
+part6/28_rag_pipeline.ipynb	0	233a8f08	markdown	머리말	21장	RAG — 검색 증강 생성 (Retrieval-Augmented Generation)	OK	> **제28장** · **이론편 대응: 21장 (RAG)**
+part6/28_rag_pipeline.ipynb	0	233a8f08	markdown	본문	21장	RAG — 검색 증강 생성 (Retrieval-Augmented Generation)	OK	27장에서 만든 검색기에 **LLM을 붙인다.** 이론편 21장의 전체 구조를 완성하는 것이다.
+part6/28_rag_pipeline.ipynb	4	dcd2eb6d	markdown	본문	21.1절	LLM의 한계 — Hallucination과 지식의 최신성 문제	OK	## 2. RAG가 필요한 이유 — 이론편 21.1절
+part6/28_rag_pipeline.ipynb	4	dcd2eb6d	markdown	본문	21.1절	LLM의 한계 — Hallucination과 지식의 최신성 문제	OK	이론편 21.1절에서 세 가지 문제를 들었다.
+part6/28_rag_pipeline.ipynb	5	bd671550	code	본문	21.1절	LLM의 한계 — Hallucination과 지식의 최신성 문제	OK	"print(""존재하지 않는 것을 물어보면 (이론편 21.1절)"")"
+part6/28_rag_pipeline.ipynb	5	bd671550	code	본문	21.1절	LLM의 한계 — Hallucination과 지식의 최신성 문제	OK	"print(""  → 이론편 21.1절에서 다룬 환각 문제"")"
+part6/28_rag_pipeline.ipynb	7	896d5d8b	markdown	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	## 3. 벡터 DB 사용 — 이론편 21.3절
+part6/28_rag_pipeline.ipynb	10	3e770edd	markdown	본문	21.2절	RAG의 기본 구조: Retriever와 Generator	OK	## 4. 전체 파이프라인 조립 — 이론편 21.2절
+part6/28_rag_pipeline.ipynb	11	f390f342	code	본문	21.2절	RAG의 기본 구조: Retriever와 Generator	OK	# RAG 파이프라인 (이론편 21.2절)
+part6/28_rag_pipeline.ipynb	14	b74e34bb	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	## 5. 검색 실패가 답변에 미치는 영향 ★ — 이론편 21.4절
+part6/28_rag_pipeline.ipynb	16	bbd7b7f9	code	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	"print(""이것이 뜻하는 것 (이론편 21.4절)"")"
+part6/28_rag_pipeline.ipynb	17	172400c6	code	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	"print(""top_k 에 따른 검색 성공률 (이론편 21.5절)"")"
+part6/28_rag_pipeline.ipynb	17	172400c6	code	본문	20.4절	Context Window와 긴 시퀀스 처리의 어려움	OK	"print(""  3) 문맥 창 한계에 걸린다 (이론편 20.4절)"")"
+part6/28_rag_pipeline.ipynb	18	d95e7620	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	## 6. 프롬프트 설계 — 이론편 21.4절
+part6/28_rag_pipeline.ipynb	20	4ed97762	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	## 7. 출처 표시 — 이론편 21.4절
+part6/28_rag_pipeline.ipynb	20	4ed97762	markdown	본문	21.1절	LLM의 한계 — Hallucination과 지식의 최신성 문제	OK	이론편 21.1절에서 다룬 '출처 불명' 문제의 해법이 여기서 나온다.
+part6/28_rag_pipeline.ipynb	21	c3aa02cf	code	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	# 출처를 함께 표시하는 RAG (이론편 21.4절)
+part6/28_rag_pipeline.ipynb	23	79af14f8	markdown	본문	21.6절	RAG의 한계와 발전 방향	OK	## 8. 한계와 개선 방향 — 이론편 21.6절
+part6/28_rag_pipeline.ipynb	24	2f56c8fe	code	본문	21.6절	RAG의 한계와 발전 방향	OK	"print(""RAG의 주요 실패 유형 (이론편 21.6절)"")"
+part6/28_rag_pipeline.ipynb	25	70c81c7b	code	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	"print(""개선 기법 개요 (이론편 21.4절)"")"
+part6/28_rag_pipeline.ipynb	26	dcc5eca2	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""RAG vs 파인튜닝 — 언제 무엇을 (이론편 22.5절 예고)"")"
+part6/28_rag_pipeline.ipynb	27	b35c0854	markdown	본문	21장	RAG — 검색 증강 생성 (Retrieval-Augmented Generation)	OK	### 이론편 21장을 마치며
+part6/28_rag_pipeline.ipynb	27	b35c0854	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	**29. Advanced RAG — 검색 품질 끌어올리기** — 이론편 21.4절.
+part6/29_advanced_rag.ipynb	0	b92d5685	markdown	머리말	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	> **제29장** · **이론편 대응: 21.4절(개선 기법), 21.5절(평가)**
+part6/29_advanced_rag.ipynb	0	b92d5685	markdown	머리말	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	> **제29장** · **이론편 대응: 21.4절(개선 기법), 21.5절(평가)**
+part6/29_advanced_rag.ipynb	2	83352fdc	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	## 1. 기준 성능 측정 — 이론편 21.5절
+part6/29_advanced_rag.ipynb	5	f1f5e5a9	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	## 2. 재순위화 ★ — 이론편 21.4절
+part6/29_advanced_rag.ipynb	10	cfd84ddc	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	## 3. 모델 선택의 함정 ★ — 이론편 21.4절
+part6/29_advanced_rag.ipynb	13	347a472e	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	## 4. 질의 재작성과 HyDE — 이론편 21.4절
+part6/29_advanced_rag.ipynb	19	8b3629e0	markdown	본문	21.4절	RAG 파이프라인 설계 이슈 (Chunking, Reranking)	OK	## 6. 다중 질의 (Multi-Query) — 이론편 21.4절
+part6/29_advanced_rag.ipynb	21	e97fc1ea	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	## 7. 기법 조합과 비용 — 이론편 21.5절
+part6/29_advanced_rag.ipynb	24	27b4d6a1	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	## 8. 무엇부터 시도할 것인가 — 이론편 21.5절
+part6/30_transfer_learning.ipynb	0	84d6c2e2	markdown	머리말	12.5절	전이학습 — 남의 모델을 내 것으로	OK	> **제30장** · **이론편 대응: 12.5절(전이학습), 19.1절(사전학습-미세조정)**
+part6/30_transfer_learning.ipynb	0	84d6c2e2	markdown	머리말	19.1절	Pretraining-Finetuning 패러다임의 등장	OK	> **제30장** · **이론편 대응: 12.5절(전이학습), 19.1절(사전학습-미세조정)**
+part6/30_transfer_learning.ipynb	2	46085ee5	markdown	본문	12.5절	전이학습 — 남의 모델을 내 것으로	OK	## 1. 왜 전이학습인가 — 이론편 12.5절
+part6/30_transfer_learning.ipynb	4	f41d7339	markdown	본문	12.5절	전이학습 — 남의 모델을 내 것으로	OK	## 2. 사전학습 모델 살펴보기 — 이론편 12.5절
+part6/30_transfer_learning.ipynb	7	05167e64	code	본문	12.5절	전이학습 — 남의 모델을 내 것으로	OK	"print(""  → 이것이 전이학습이 작동하는 이유다 (이론편 12.5절)"")"
+part6/30_transfer_learning.ipynb	8	f5c6d2fb	markdown	본문	12.5절	전이학습 — 남의 모델을 내 것으로	OK	## 3. 밑바닥부터 vs 전이학습 ★ — 이론편 12.5절
+part6/30_transfer_learning.ipynb	11	491c8a98	markdown	본문	12.5절	전이학습 — 남의 모델을 내 것으로	OK	## 4. 특성 추출 vs 미세조정 ★ — 이론편 12.5절
+part6/30_transfer_learning.ipynb	14	3a7461f7	markdown	본문	12.5절	전이학습 — 남의 모델을 내 것으로	OK	## 5. 층을 골라 동결하기 — 이론편 12.5절
+part6/30_transfer_learning.ipynb	17	3ef99589	markdown	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	## 6. 학습률 선택 — 이론편 11.1절
+part6/30_transfer_learning.ipynb	20	8531cd34	markdown	본문	12.5절	전이학습 — 남의 모델을 내 것으로	OK	## 7. 데이터가 적을 때 — 이론편 12.5절
+part6/30_transfer_learning.ipynb	23	a0e1be6b	markdown	본문	19.1절	Pretraining-Finetuning 패러다임의 등장	OK	## 8. LLM 시대의 전이학습 — 이론편 19.1절
+part6/30_transfer_learning.ipynb	24	21cda81e	code	본문	19.1절	Pretraining-Finetuning 패러다임의 등장	OK	"(""2018~"", ""BERT/GPT 사전학습 + 미세조정"", ""이론편 19.1절""),"
+part6/30_transfer_learning.ipynb	24	21cda81e	code	본문	19.1절	Pretraining-Finetuning 패러다임의 등장	OK	"print(""  LLM 이 그것을 언어로 확장한 것이다 (이론편 19.1절)."")"
+part6/30_transfer_learning.ipynb	25	01345f0e	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	"print(f""{'LoRA r=8 (32장)':<24}{'(이론편 22.4절)':<20}{lora_ratio:>6.2f}%"")"
+part6/31_sft_practice.ipynb	0	ccc12bc2	markdown	머리말	22장	Fine-Tuning / Post-Training — SFT, LoRA, QLoRA	OK	> **제31장** · **이론편 대응: 22장 (Fine-Tuning)**
+part6/31_sft_practice.ipynb	0	ccc12bc2	markdown	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	"**3절이 핵심이다.** 이론편 22.2절에서 ""지시 부분은 손실에서 제외한다""고 했는데,"
+part6/31_sft_practice.ipynb	2	535c8a1d	markdown	본문	22.1절	Pretraining만으로 부족한 이유 — Instruction Following의 필요성	OK	## 1. 사전학습 모델의 문제 — 이론편 22.1절
+part6/31_sft_practice.ipynb	2	535c8a1d	markdown	본문	22.1절	Pretraining만으로 부족한 이유 — Instruction Following의 필요성	OK	"이론편 22.1절에서 다룬 대로, 사전학습 모델은 ""다음 단어 예측""만 배웠기 때문이다."
+part6/31_sft_practice.ipynb	3	e20ffdde	code	본문	22.1절	Pretraining만으로 부족한 이유 — Instruction Following의 필요성	OK	"print(""사전학습 모델에게 질문하면 (이론편 22.1절)"")"
+part6/31_sft_practice.ipynb	4	e80dad1c	markdown	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	이론편 22.2절의 SFT(Supervised Fine-Tuning)가 이 문제를 푼다.
+part6/31_sft_practice.ipynb	5	a906468e	markdown	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	## 2. SFT 데이터 형식 — 이론편 22.2절
+part6/31_sft_practice.ipynb	6	902e4935	code	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	"print(""SFT 데이터 형식 (이론편 22.2절)"")"
+part6/31_sft_practice.ipynb	7	6df0d5cb	markdown	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	## 3. 손실 마스킹 직접 구현 ★ — 이론편 22.2절
+part6/31_sft_practice.ipynb	7	6df0d5cb	markdown	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	이론편 22.2절에서 이렇게 설명했다.
+part6/31_sft_practice.ipynb	8	1b3464e9	code	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	"""""""SFT 학습용 데이터 하나를 만든다 (이론편 22.2절)"
+part6/31_sft_practice.ipynb	10	a45b2830	code	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	"print(""이론편 22.2절의 비유: 시험공부에서 외워야 할 것은 답안이지 문제가 아니다."")"
+part6/31_sft_practice.ipynb	11	2e423301	markdown	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	## 4. 학습 실행 — 이론편 22.2절
+part6/31_sft_practice.ipynb	15	23c824d5	markdown	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	## 5. 학습 전후 비교 — 이론편 22.2절
+part6/31_sft_practice.ipynb	17	4ae18e83	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 6. 메모리 사용량 — 이론편 22.5절
+part6/31_sft_practice.ipynb	17	4ae18e83	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	이론편 22.5절에서 파인튜닝에 필요한 메모리를 계산했다.
+part6/31_sft_practice.ipynb	18	5c814231	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""메모리 사용량 (이론편 22.5절)"")"
+part6/31_sft_practice.ipynb	18	5c814231	code	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	adam_mb = weights_mb * 2                   # Adam은 상태 두 개 (이론편 11.1절)
+part6/31_sft_practice.ipynb	19	4ce49680	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""더 큰 모델이라면 (이론편 22.5절 표)"")"
+part6/31_sft_practice.ipynb	19	4ce49680	code	본문	22.3절	전체 파인튜닝의 비용 문제와 PEFT의 등장	OK	"print(""→ 이것이 이론편 22.3~22.5절에서 LoRA·QLoRA가 나온 이유다."")"
+part6/31_sft_practice.ipynb	19	4ce49680	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""→ 이것이 이론편 22.3~22.5절에서 LoRA·QLoRA가 나온 이유다."")"
+part6/31_sft_practice.ipynb	20	372162f9	markdown	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	## 7. 과대적합 확인 — 이론편 8.5절
+part6/31_sft_practice.ipynb	20	372162f9	markdown	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	데이터가 8개뿐이므로 **외워버렸을 가능성**이 크다. 이론편 8.5절에서 다룬 과대적합이다.
+part6/31_sft_practice.ipynb	21	d3522991	code	본문	22.2절	SFT(Supervised Fine-Tuning)의 원리	OK	"print(""  품질이 양보다 중요하다는 연구 결과도 많다 (이론편 22.2절)"")"
+part6/31_sft_practice.ipynb	22	83dd7cbc	code	본문	8.5절	Overfitting/Underfitting과 정규화의 필요성	OK	"ax.set_title(""과대적합 진행 (이론편 8.5절, 11.6절)"")"
+part6/31_sft_practice.ipynb	22	83dd7cbc	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"print(""  이 지점에서 멈추는 것이 조기 종료(early stopping)다 (이론편 11.6절)."")"
+part6/31_sft_practice.ipynb	23	9fedb555	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 8. SFT의 한계 — 이론편 22.5절
+part6/31_sft_practice.ipynb	24	45e1791b	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""SFT로 되는 것과 안 되는 것 (이론편 22.5절)"")"
+part6/31_sft_practice.ipynb	25	08ed948d	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""RAG와 SFT를 함께 쓰기 (이론편 22.5절)"")"
+part6/31_sft_practice.ipynb	26	84cdf332	markdown	본문	22.3절	전체 파인튜닝의 비용 문제와 PEFT의 등장	OK	**32. LoRA와 QLoRA — 적은 자원으로 파인튜닝** — 이론편 22.3~22.5절.
+part6/31_sft_practice.ipynb	26	84cdf332	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	**32. LoRA와 QLoRA — 적은 자원으로 파인튜닝** — 이론편 22.3~22.5절.
+part6/31_sft_practice.ipynb	26	84cdf332	markdown	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	**이론편 22.4절에서 계산한 파라미터 비율 0.39%**를 직접 확인한다.
+part6/32_lora_qlora.ipynb	0	f817b4de	markdown	머리말	22.3절	전체 파인튜닝의 비용 문제와 PEFT의 등장	OK	> **제32장** · **이론편 대응: 22.3~22.5절 (PEFT, LoRA, QLoRA)**
+part6/32_lora_qlora.ipynb	0	f817b4de	markdown	머리말	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	> **제32장** · **이론편 대응: 22.3~22.5절 (PEFT, LoRA, QLoRA)**
+part6/32_lora_qlora.ipynb	1	992c7216	markdown	본문	22.3절	전체 파인튜닝의 비용 문제와 PEFT의 등장	OK	이론편 22.3절에서 다룬 개념이며, Hugging Face가 같은 이름의 라이브러리를 제공한다.
+part6/32_lora_qlora.ipynb	4	dfc43a0e	markdown	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	## 2. LoRA의 아이디어 — 이론편 22.4절
+part6/32_lora_qlora.ipynb	4	dfc43a0e	markdown	본문	4.4절	SVD와 차원 축소의 수학적 배경	OK	이론편 4.4절에서 다룬 **저차원 근사**가 여기서 쓰인다. 큰 행렬을 작은 것들의 곱으로 표현하는 것이다.
+part6/32_lora_qlora.ipynb	6	edae2abc	markdown	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	## 3. 파라미터 비율 검증 — 이론편 22.4절 값 ★
+part6/32_lora_qlora.ipynb	6	edae2abc	markdown	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	이론편 22.4절에서 계산한 표를 확인한다.
+part6/32_lora_qlora.ipynb	7	71cb9ebd	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	"print(""이론편 22.4절 값 검증"")"
+part6/32_lora_qlora.ipynb	7	71cb9ebd	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	"print(""[OK] 이론편 22.4절 표와 완전히 일치"")"
+part6/32_lora_qlora.ipynb	8	127d31b1	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	"print(""모델 전체로 확장하면 (이론편 22.4절)"")"
+part6/32_lora_qlora.ipynb	8	127d31b1	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	"print(""이론편 22.4절: 약 839만 개, 0.12%"")"
+part6/32_lora_qlora.ipynb	9	3ebd2741	markdown	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	## 4. LoRA 직접 구현 — 이론편 22.4절
+part6/32_lora_qlora.ipynb	10	f910665c	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	# 기존 Linear 층에 LoRA를 곁들인다 (이론편 22.4절)
+part6/32_lora_qlora.ipynb	13	0bc02bb4	markdown	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	## 5. peft로 적용하고 학습 — 이론편 22.4절
+part6/32_lora_qlora.ipynb	17	e8a475dc	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 6. 전체 파인튜닝과 비교 — 이론편 22.5절
+part6/32_lora_qlora.ipynb	19	c68ab1a2	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""LoRA vs 전체 파인튜닝 (이론편 22.5절)"")"
+part6/32_lora_qlora.ipynb	19	c68ab1a2	code	본문	11.1절	경사하강법의 변형: SGD, Momentum, Adam	OK	"print(""  Adam은 파라미터마다 상태 두 개를 들고 있는데 (이론편 11.1절),"")"
+part6/32_lora_qlora.ipynb	20	23ba5d8f	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	"print(""이것이 이론편 22.4절에서 LoRA가 널리 쓰이는 이유로 든 것이다."")"
+part6/32_lora_qlora.ipynb	21	96348c39	markdown	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	## 7. 어댑터 저장과 교체 — 이론편 22.4절
+part6/32_lora_qlora.ipynb	25	34acd8c5	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 8. 양자화와 QLoRA — 이론편 22.5절
+part6/32_lora_qlora.ipynb	25	34acd8c5	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	**양자화**가 이 문제를 푼다. 이론편 22.5절에서 다룬 대로,
+part6/32_lora_qlora.ipynb	26	e397ef6e	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""양자화의 원리 (이론편 22.5절)"")"
+part6/32_lora_qlora.ipynb	26	e397ef6e	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""이론편 22.5절의 요지"")"
+part6/32_lora_qlora.ipynb	27	6ae99c23	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""QLoRA — 양자화 + LoRA (이론편 22.5절)"")"
+part6/32_lora_qlora.ipynb	27	6ae99c23	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""7B 모델 기준 메모리 (이론편 22.5절)"")"
+part6/32_lora_qlora.ipynb	29	95a971a6	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 9. 8GB GPU에서 무엇이 가능한가 — 이론편 22.5절
+part6/32_lora_qlora.ipynb	30	33c8e2c7	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""8GB GPU 기준 가능 범위 (이론편 22.5절)"")"
+part6/32_lora_qlora.ipynb	31	e60ef498	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"(""배치 크기 줄이기"",        ""활성값 감소"",      ""학습 불안정 (이론편 11.6절)""),"
+part6/32_lora_qlora.ipynb	32	bded556f	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	**33. 양자화 — 모델을 작게 만들기** — 이론편 22.5절.
+part6/32_lora_qlora.ipynb	34	2b0fe67f	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	# --- 왼쪽: 랭크에 따른 파라미터 비율 (이론편 22.4절) ---
+part6/32_lora_qlora.ipynb	34	2b0fe67f	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	"ax.text(4.2, 0.6, ""r=8 → 0.39%\n(이론편 22.4절)"", fontsize=8, color=""#DC2626"")"
+part6/33_quantization.ipynb	0	265478e3	markdown	머리말	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	> **제33장** · **이론편 대응: 22.5절 (양자화와 QLoRA)**
+part6/33_quantization.ipynb	2	a0b8ff91	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 1. 왜 양자화인가 — 이론편 22.5절
+part6/33_quantization.ipynb	3	b940668d	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""정밀도별 모델 크기 (이론편 22.5절)"")"
+part6/33_quantization.ipynb	4	19ac45a9	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 2. 대칭 양자화 ★ — 이론편 22.5절 검증
+part6/33_quantization.ipynb	4	19ac45a9	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	**이론편 22.5절의 예제로 확인하자.**
+part6/33_quantization.ipynb	5	76afe6a7	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"""""""대칭 양자화 (이론편 22.5절)"
+part6/33_quantization.ipynb	5	76afe6a7	code	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	"print(""[OK] 이론편 22.5절 값과 일치"")"
+part6/33_quantization.ipynb	7	ce30f170	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 3. 비대칭 양자화와 그룹 단위 — 이론편 22.5절
+part6/33_quantization.ipynb	10	8d538d38	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 4. 비트 수와 품질 ★ — 이론편 22.5절
+part6/33_quantization.ipynb	15	4a0863df	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 5. 실제 모델 양자화 — 이론편 22.5절
+part6/33_quantization.ipynb	19	8edfebea	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 6. 어떤 층을 양자화할까 — 이론편 22.5절
+part6/33_quantization.ipynb	22	0ba83ad2	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 7. 실무 도구 — 이론편 22.5절
+part6/33_quantization.ipynb	25	ddfada0f	markdown	본문	22.5절	QLoRA — 양자화와 결합한 메모리 효율화	OK	## 8. 무엇을 얻고 무엇을 잃나 — 이론편 22.5절
+part6/33_quantization.ipynb	28	9531cc0c	markdown	본문	23.2절	RLHF — 인간 피드백 기반 강화학습의 구조	OK	**34. DPO — 선호로 학습하기** — 이론편 23.2~23.3절.
+part6/33_quantization.ipynb	28	9531cc0c	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	**34. DPO — 선호로 학습하기** — 이론편 23.2~23.3절.
+part6/33_quantization.ipynb	28	9531cc0c	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	"SFT가 ""이렇게 답하라""를 가르쳤다면, 정렬은 ""이 답이 저 답보다 낫다""를 가르친다. 이론편 23.3절에서 계산한 DPO 손실 0.644를 직접 확인한다."
+part7/34_dpo_alignment.ipynb	0	315e9f4f	markdown	머리말	23장	정렬과 추론 — RLHF, DPO, GRPO, Reasoning	OK	> **제34장** · **이론편 대응: 23장 (정렬과 추론)**
+part7/34_dpo_alignment.ipynb	0	315e9f4f	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	**3절이 핵심이다.** 이론편 23.3절에서 손으로 계산한 세 값을 확인하고,
+part7/34_dpo_alignment.ipynb	2	1d45e748	markdown	본문	23.1절	정렬(Alignment)의 필요성 — 유용성과 안전성	OK	## 1. SFT만으로 부족한 이유 — 이론편 23.1절
+part7/34_dpo_alignment.ipynb	2	1d45e748	markdown	본문	23.1절	정렬(Alignment)의 필요성 — 유용성과 안전성	OK	이론편 23.1절에서 다룬 정렬(alignment)이 이 문제를 다룬다.
+part7/34_dpo_alignment.ipynb	3	7f4d92db	code	본문	23.1절	정렬(Alignment)의 필요성 — 유용성과 안전성	OK	"print(""SFT와 정렬의 차이 (이론편 23.1절)"")"
+part7/34_dpo_alignment.ipynb	3	7f4d92db	code	본문	23.2절	RLHF — 인간 피드백 기반 강화학습의 구조	OK	"print(""  → 사람이 데이터를 만들기 쉬워진다 (이론편 23.2절)"")"
+part7/34_dpo_alignment.ipynb	4	2c7ddc37	markdown	본문	23.2절	RLHF — 인간 피드백 기반 강화학습의 구조	OK	## 2. RLHF와 DPO — 이론편 23.2~23.3절
+part7/34_dpo_alignment.ipynb	4	2c7ddc37	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	## 2. RLHF와 DPO — 이론편 23.2~23.3절
+part7/34_dpo_alignment.ipynb	4	2c7ddc37	markdown	본문	23.2절	RLHF — 인간 피드백 기반 강화학습의 구조	OK	### RLHF (이론편 23.2절)
+part7/34_dpo_alignment.ipynb	4	2c7ddc37	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	### DPO (이론편 23.3절)
+part7/34_dpo_alignment.ipynb	5	0fe6cdff	code	본문	23.2절	RLHF — 인간 피드백 기반 강화학습의 구조	OK	"print(""RLHF vs DPO (이론편 23.2~23.3절)"")"
+part7/34_dpo_alignment.ipynb	5	0fe6cdff	code	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	"print(""RLHF vs DPO (이론편 23.2~23.3절)"")"
+part7/34_dpo_alignment.ipynb	6	1cab5f82	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	## 3. DPO 손실 검증 — 이론편 23.3절 값 ★
+part7/34_dpo_alignment.ipynb	6	1cab5f82	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	**이론편 23.3절에서 계산한 세 상황** ($\beta = 0.1$)
+part7/34_dpo_alignment.ipynb	7	77b3463e	code	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	"print(""이론편 23.3절 값 검증"")"
+part7/34_dpo_alignment.ipynb	7	77b3463e	code	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	"print(""[OK] 이론편 23.3절 손계산과 일치"")"
+part7/34_dpo_alignment.ipynb	9	5f8a1092	code	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	"""""""DPO 손실 (이론편 23.3절)"
+part7/34_dpo_alignment.ipynb	11	e033f4fe	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	## 4. 선호 데이터 만들기 — 이론편 23.3절
+part7/34_dpo_alignment.ipynb	13	795424ea	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	## 5. 로그 확률 계산 — 이론편 23.3절
+part7/34_dpo_alignment.ipynb	14	8285dc03	code	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	"""""""응답 부분의 로그 확률 합을 구한다 (이론편 23.3절)"
+part7/34_dpo_alignment.ipynb	15	5cba8cfc	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	## 6. DPO 학습 실행 — 이론편 23.3절
+part7/34_dpo_alignment.ipynb	20	2a5f439c	markdown	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	## 7. 학습 전후 비교 — 이론편 23.3절
+part7/34_dpo_alignment.ipynb	23	196c3fa8	markdown	본문	23.5절	정렬의 안전성 측면 — 무해성을 어떻게 가르칠 것인가	OK	## 8. 정렬의 위험 — 이론편 23.5절
+part7/34_dpo_alignment.ipynb	23	196c3fa8	markdown	본문	23.5절	정렬의 안전성 측면 — 무해성을 어떻게 가르칠 것인가	OK	이론편 23.5절에서 정렬 학습의 부작용을 다뤘다. 실무에서 실제로 관찰되는 것들이다.
+part7/34_dpo_alignment.ipynb	24	32b60951	code	본문	23.5절	정렬의 안전성 측면 — 무해성을 어떻게 가르칠 것인가	OK	"print(""정렬 학습의 부작용 (이론편 23.5절)"")"
+part7/34_dpo_alignment.ipynb	24	32b60951	code	본문	23.5절	정렬의 안전성 측면 — 무해성을 어떻게 가르칠 것인가	OK	"print(""  이론편 23.5절에서 다룬 논쟁이 여기에 있다."")"
+part7/34_dpo_alignment.ipynb	26	b0ee3d0e	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	**35. Reasoning — 단계적 사고** — 이론편 23.6절.
+part7/35_reasoning_cot.ipynb	0	71b74ed9	markdown	머리말	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	> **제35장** · **이론편 대응: 23.6절 (Reasoning)**
+part7/35_reasoning_cot.ipynb	2	c6bdeb34	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	## 1. 왜 계산을 틀리는가 — 이론편 23.6절
+part7/35_reasoning_cot.ipynb	5	d2267655	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	## 2. Chain-of-Thought — 이론편 23.6절
+part7/35_reasoning_cot.ipynb	5	d2267655	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	이론편 23.6절에서 다룬 해법은 놀랍도록 단순하다.
+part7/35_reasoning_cot.ipynb	8	2bd68ed5	code	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	"print(""단계 수와 정답률 (이론편 23.6절)"")"
+part7/35_reasoning_cot.ipynb	11	ebba53ec	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	## 4. Zero-shot vs Few-shot CoT — 이론편 23.6절
+part7/35_reasoning_cot.ipynb	14	4d79f84e	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	## 5. Self-Consistency ★ — 이론편 23.6절
+part7/35_reasoning_cot.ipynb	15	7bd2f7f1	code	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	이항분포로 계산한다 (이론편 23.6절).
+part7/35_reasoning_cot.ipynb	15	7bd2f7f1	code	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	"print(""Self-Consistency 효과 (이론편 23.6절)"")"
+part7/35_reasoning_cot.ipynb	17	7d7e2029	code	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	"""""""여러 번 풀어 다수결로 답을 정한다 (이론편 23.6절)"""""""
+part7/35_reasoning_cot.ipynb	19	b0c98331	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	## 6. 추론 특화 모델 — 이론편 23.6절
+part7/35_reasoning_cot.ipynb	21	e1e44606	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	## 7. 한계와 주의점 — 이론편 23.6절
+part7/35_reasoning_cot.ipynb	21	e1e44606	markdown	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	CoT가 만능은 아니다. 이론편 23.6절에서 짚은 한계들을 정리한다.
+part7/35_reasoning_cot.ipynb	22	a0c1fcf0	code	본문	23.6절	Reasoning 모델 — Chain-of-Thought와 추론 능력 강화	OK	"print(""CoT의 한계 (이론편 23.6절)"")"
+part7/35_reasoning_cot.ipynb	24	2fafe141	markdown	본문	24장	Multimodal AI	OK	**36. Multimodal AI — 이미지와 텍스트를 함께** — 이론편 24장.
+part7/36_multimodal_clip.ipynb	0	8322e4d8	markdown	머리말	24장	Multimodal AI	OK	> **제36장** · **이론편 대응: 24장 (Multimodal AI)**
+part7/36_multimodal_clip.ipynb	0	8322e4d8	markdown	본문	24.4절	오디오 · 비디오로의 확장	OK	| 6 | 영상의 계산량 — 이론편 24.4절 검증 | 24.4절 |
+part7/36_multimodal_clip.ipynb	1	6f5f562a	markdown	본문	24.2절	Vision-Language 모델의 구조 (ViT, CLIP)	OK	학습된 모델이다. 이론편 24.2절에서 다룬 구조다.
+part7/36_multimodal_clip.ipynb	4	2720f2fa	markdown	본문	24.1절	Multimodal의 개념과 왜 필요한가	OK	## 2. 서로 다른 자료를 어떻게 잇는가 — 이론편 24.1절
+part7/36_multimodal_clip.ipynb	4	2720f2fa	markdown	본문	24.1절	Multimodal의 개념과 왜 필요한가	OK	이론편 24.1절에서 다룬 해법은 이렇다.
+part7/36_multimodal_clip.ipynb	7	f442aa10	markdown	본문	24.2절	Vision-Language 모델의 구조 (ViT, CLIP)	OK	## 3. 이미지-텍스트 매칭 ★ — 이론편 24.2절
+part7/36_multimodal_clip.ipynb	13	b2c764ad	markdown	본문	24.2절	Vision-Language 모델의 구조 (ViT, CLIP)	OK	## 4. 이미지 검색 — 이론편 24.2절
+part7/36_multimodal_clip.ipynb	15	cbdebfea	code	본문	24.2절	Vision-Language 모델의 구조 (ViT, CLIP)	OK	"print(""  이미지의 내용을 이해해 매칭하는 것이다 (이론편 24.2절)."")"
+part7/36_multimodal_clip.ipynb	16	1a11aab7	markdown	본문	24.2절	Vision-Language 모델의 구조 (ViT, CLIP)	OK	## 5. 제로샷 분류 — 이론편 24.2절
+part7/36_multimodal_clip.ipynb	17	722cea1f	code	본문	24.2절	Vision-Language 모델의 구조 (ViT, CLIP)	OK	"""""""학습 없이 분류 (이론편 24.2절)"
+part7/36_multimodal_clip.ipynb	18	54b0ef55	code	본문	19.3절	Foundation Model 개념과 등장 배경	OK	"print(""이것이 이론편 19.3절에서 다룬 Foundation Model 의 성질이다."")"
+part7/36_multimodal_clip.ipynb	20	8f6ad124	markdown	본문	24.4절	오디오 · 비디오로의 확장	OK	## 6. 영상의 계산량 — 이론편 24.4절 검증 ★
+part7/36_multimodal_clip.ipynb	20	8f6ad124	markdown	본문	24.4절	오디오 · 비디오로의 확장	OK	이론편 24.4절에서 **영상 1분이 만드는 토큰 수**를 계산했다. 그 값을 확인한다.
+part7/36_multimodal_clip.ipynb	21	f83f675d	code	본문	24.4절	오디오 · 비디오로의 확장	OK	"print(""이론편 24.4절 값 검증"")"
+part7/36_multimodal_clip.ipynb	21	f83f675d	code	본문	24.4절	오디오 · 비디오로의 확장	OK	"print(""[OK] 이론편 24.4절 표와 일치"")"
+part7/36_multimodal_clip.ipynb	21	f83f675d	code	본문	18.1절	RNN을 배제한 아키텍처의 필요성 — 병렬화 문제	OK	"print(""이론편 18.1절에서 봤듯 Self-Attention 계산량은 토큰 수의 **제곱**에 비례한다."")"
+part7/36_multimodal_clip.ipynb	22	f6ee89fb	code	본문	24.4절	오디오 · 비디오로의 확장	OK	"print(""실무에서 쓰는 타협 (이론편 24.4절)"")"
+part7/36_multimodal_clip.ipynb	22	f6ee89fb	code	본문	18.7절	Transformer 이후의 효율화 시도	OK	"print(""  3) 희소 Attention 을 쓴다 (이론편 18.7절)"")"
+part7/36_multimodal_clip.ipynb	23	75d49cff	markdown	본문	24.2절	Vision-Language 모델의 구조 (ViT, CLIP)	OK	## 7. Vision-Language 모델 — 이론편 24.2절
+part7/36_multimodal_clip.ipynb	24	bc026bf1	code	본문	24.2절	Vision-Language 모델의 구조 (ViT, CLIP)	OK	"print(""CLIP vs VLM (이론편 24.2~24.3절)"")"
+part7/36_multimodal_clip.ipynb	24	bc026bf1	code	본문	24.3절	이미지-텍스트 정렬(Alignment)의 원리	OK	"print(""CLIP vs VLM (이론편 24.2~24.3절)"")"
+part7/36_multimodal_clip.ipynb	26	6612dc03	markdown	본문	24.5절	Multimodal LLM의 현재와 과제	OK	## 8. 한계와 주의점 — 이론편 24.5절
+part7/36_multimodal_clip.ipynb	27	fb29d1fc	code	본문	24.5절	Multimodal LLM의 현재와 과제	OK	"print(""  '무엇이 있는가'는 잘 알지만 '몇 개인가'는 약하다 (이론편 24.5절)."")"
+part7/36_multimodal_clip.ipynb	28	16574c21	code	본문	24.5절	Multimodal LLM의 현재와 과제	OK	"print(""멀티모달 모델의 알려진 한계 (이론편 24.5절)"")"
+part7/36_multimodal_clip.ipynb	28	16574c21	code	본문	24.5절	Multimodal LLM의 현재와 과제	OK	"print(""  사람과 관련된 판단에 쓸 때는 특히 신중해야 한다 (이론편 24.5절)."")"
+part7/36_multimodal_clip.ipynb	29	3bcb8167	markdown	본문	25.1절	AI Agent란 무엇인가 — LLM에서 Agent로	OK	**37. AI Agent — 스스로 판단하고 행동하기** — 이론편 25.1~25.2절.
+part7/36_multimodal_clip.ipynb	29	3bcb8167	markdown	본문	25.2절	Tool Use와 함수 호출의 원리	OK	**37. AI Agent — 스스로 판단하고 행동하기** — 이론편 25.1~25.2절.
+part7/37_ai_agent.ipynb	0	4244a652	markdown	머리말	25.1절	AI Agent란 무엇인가 — LLM에서 Agent로	OK	> **제37장** · **이론편 대응: 25.1~25.2절 (AI Agent)**
+part7/37_ai_agent.ipynb	0	4244a652	markdown	머리말	25.2절	Tool Use와 함수 호출의 원리	OK	> **제37장** · **이론편 대응: 25.1~25.2절 (AI Agent)**
+part7/37_ai_agent.ipynb	2	f9cece8e	markdown	본문	25.1절	AI Agent란 무엇인가 — LLM에서 Agent로	OK	## 1. Agent란 무엇인가 — 이론편 25.1절
+part7/37_ai_agent.ipynb	2	f9cece8e	markdown	본문	25.1절	AI Agent란 무엇인가 — LLM에서 Agent로	OK	이론편 25.1절에서 든 세 가지 요소는 이렇다.
+part7/37_ai_agent.ipynb	3	a5b8aa92	code	본문	25.1절	AI Agent란 무엇인가 — LLM에서 Agent로	OK	"print(""일반 LLM vs Agent (이론편 25.1절)"")"
+part7/37_ai_agent.ipynb	4	bf887389	markdown	본문	25.2절	Tool Use와 함수 호출의 원리	OK	## 2. 도구 만들기와 스키마 — 이론편 25.2절
+part7/37_ai_agent.ipynb	6	b9f88094	code	본문	25.2절	Tool Use와 함수 호출의 원리	OK	"""""""함수에서 도구 스키마를 자동 생성한다 (이론편 25.2절)"
+part7/37_ai_agent.ipynb	8	b0032b16	markdown	본문	25.2절	Tool Use와 함수 호출의 원리	OK	## 3. 도구 호출 흐름 ★ — 이론편 25.2절
+part7/37_ai_agent.ipynb	12	4ffc2978	markdown	본문	25.2절	Tool Use와 함수 호출의 원리	OK	## 4. 여러 도구 다루기 — 이론편 25.2절
+part7/37_ai_agent.ipynb	14	3632f93b	markdown	본문	25.2절	Tool Use와 함수 호출의 원리	OK	## 5. ReAct 루프 구현 ★ — 이론편 25.2절
+part7/37_ai_agent.ipynb	14	3632f93b	markdown	본문	25.2절	Tool Use와 함수 호출의 원리	OK	이론편 25.2절의 **ReAct**(Reasoning + Acting)는 이렇게 돈다.
+part7/37_ai_agent.ipynb	15	f6e11494	code	본문	25.2절	Tool Use와 함수 호출의 원리	OK	# ReAct 방식 Agent (이론편 25.2절)
+part7/37_ai_agent.ipynb	17	ce687d4b	markdown	본문	25.2절	Tool Use와 함수 호출의 원리	OK	## 6. 메모리 관리 — 이론편 25.2절
+part7/37_ai_agent.ipynb	20	26c354d7	markdown	본문	25.5절	AI Agent의 평가와 한계	OK	## 7. 안전장치 — 이론편 25.5절
+part7/37_ai_agent.ipynb	20	26c354d7	markdown	본문	25.5절	AI Agent의 평가와 한계	OK	이론편 25.5절에서 다룬 위험들과 대응을 코드로 확인한다.
+part7/37_ai_agent.ipynb	23	06121bc9	code	본문	25.5절	AI Agent의 평가와 한계	OK	"print(""위험 3~5: 그 밖의 것들 (이론편 25.5절)"")"
+part7/37_ai_agent.ipynb	25	d1c5e2a4	markdown	본문	25.5절	AI Agent의 평가와 한계	OK	## 8. 실패 사례와 대응 — 이론편 25.5절
+part7/37_ai_agent.ipynb	28	64e53155	markdown	본문	25.3절	MCP — 표준화된 도구 연결	OK	**38. MCP와 Multi-Agent** — 이론편 25.3~25.4절.
+part7/37_ai_agent.ipynb	28	64e53155	markdown	본문	25.4절	Multi-Agent 시스템의 구조와 협업	OK	**38. MCP와 Multi-Agent** — 이론편 25.3~25.4절.
+part7/38_mcp_multiagent.ipynb	0	29805f3f	markdown	머리말	25.3절	MCP — 표준화된 도구 연결	OK	> **제38장** · **이론편 대응: 25.3~25.4절 (MCP, Multi-Agent)**
+part7/38_mcp_multiagent.ipynb	0	29805f3f	markdown	머리말	25.4절	Multi-Agent 시스템의 구조와 협업	OK	> **제38장** · **이론편 대응: 25.3~25.4절 (MCP, Multi-Agent)**
+part7/38_mcp_multiagent.ipynb	2	285ff20f	markdown	본문	25.3절	MCP — 표준화된 도구 연결	OK	## 1. M×N 문제 — 이론편 25.3절
+part7/38_mcp_multiagent.ipynb	3	3c5efe9d	code	본문	25.3절	MCP — 표준화된 도구 연결	OK	"print(""M x N 문제 (이론편 25.3절)"")"
+part7/38_mcp_multiagent.ipynb	4	54880f28	markdown	본문	25.3절	MCP — 표준화된 도구 연결	OK	## 2. MCP의 구조 — 이론편 25.3절
+part7/38_mcp_multiagent.ipynb	11	a3a15008	markdown	본문	25.3절	MCP — 표준화된 도구 연결	OK	## 5. 간이 MCP 서버 구현 — 이론편 25.3절
+part7/38_mcp_multiagent.ipynb	12	ab5b5d4c	code	본문	25.3절	MCP — 표준화된 도구 연결	OK	# 간이 MCP 서버 (이론편 25.3절의 구조를 따른다)
+part7/38_mcp_multiagent.ipynb	18	a863f1c9	markdown	본문	25.4절	Multi-Agent 시스템의 구조와 협업	OK	## 6. Multi-Agent — 왜 나누는가 — 이론편 25.4절
+part7/38_mcp_multiagent.ipynb	19	8d207ebb	code	본문	25.4절	Multi-Agent 시스템의 구조와 협업	OK	"print(""단일 Agent vs Multi-Agent (이론편 25.4절)"")"
+part7/38_mcp_multiagent.ipynb	20	964b0fce	markdown	본문	25.4절	Multi-Agent 시스템의 구조와 협업	OK	## 7. 협업 패턴 세 가지 — 이론편 25.4절
+part7/38_mcp_multiagent.ipynb	24	369d7f51	markdown	본문	25.4절	Multi-Agent 시스템의 구조와 협업	OK	## 8. 비용과 한계 — 이론편 25.4절
+part7/38_mcp_multiagent.ipynb	26	39904787	code	본문	25.4절	Multi-Agent 시스템의 구조와 협업	OK	"print(""Multi-Agent 에서 자주 겪는 문제 (이론편 25.4절)"")"
+part7/38_mcp_multiagent.ipynb	28	eb35b684	markdown	본문	25.5절	AI Agent의 평가와 한계	OK	**39. 평가 자동화 — 무엇을 어떻게 측정할까** — 이론편 25.5절.
+part7/39_evaluation.ipynb	0	7816c893	markdown	머리말	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	> **제39장** · **이론편 대응: 21.5절(RAG 평가), 25.5절(Agent의 평가와 한계)**
+part7/39_evaluation.ipynb	0	7816c893	markdown	머리말	25.5절	AI Agent의 평가와 한계	OK	> **제39장** · **이론편 대응: 21.5절(RAG 평가), 25.5절(Agent의 평가와 한계)**
+part7/39_evaluation.ipynb	2	ec678d68	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	## 1. 문자열 지표의 한계 ★ — 이론편 21.5절
+part7/39_evaluation.ipynb	3	7474ed9d	code	본문	9.3절	모델 평가 지표: Accuracy, Precision/Recall, F1, ROC-AUC	OK	"""""""토큰 단위 F1 (이론편 9.3절의 F1 과 같은 개념)"""""""
+part7/39_evaluation.ipynb	6	a32f6e53	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	## 2. 의미 기반 평가 — 이론편 21.5절
+part7/39_evaluation.ipynb	9	d36270af	markdown	본문	25.5절	AI Agent의 평가와 한계	OK	## 3. LLM-as-Judge ★ — 이론편 25.5절
+part7/39_evaluation.ipynb	17	7ba2ada1	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	## 5. RAG 전용 지표 — 이론편 21.5절
+part7/39_evaluation.ipynb	20	09e8b12c	markdown	본문	21.5절	RAG의 평가 — 무엇이 잘못됐는지 어떻게 아는가	OK	## 6. 평가 데이터 만들기 — 이론편 21.5절
+part7/40_deployment.ipynb	0	97bbe9e2	markdown	머리말	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	> **제40장** · **이론편 대응: 25.6절 (LLM Serving, LLMOps)**
+part7/40_deployment.ipynb	4	f7383063	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 2. 첫 번째 API ★ — 이론편 25.6절
+part7/40_deployment.ipynb	9	85c3a0e5	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 3. 입력 검증과 오류 처리 — 이론편 25.6절
+part7/40_deployment.ipynb	12	eebfa4ea	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 4. 스트리밍 응답 — 이론편 25.6절
+part7/40_deployment.ipynb	14	6b85d302	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 5. 동시 요청과 비동기 ★ — 이론편 25.6절
+part7/40_deployment.ipynb	18	ccfa2f0e	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 6. 지표 수집 — 이론편 25.6절
+part7/40_deployment.ipynb	22	5732556d	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 7. Docker로 묶기 — 이론편 25.6절
+part7/40_deployment.ipynb	25	c0445123	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 8. 운영 준비 점검 — 이론편 25.6절
+part7/40_deployment.ipynb	28	564c2004	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	**41. LLM Serving과 LLMOps** — 이론편 25.6절. 만든 것을 실제로 운영하는 문제를 다룬다.
+part7/41_llm_serving.ipynb	0	d598ae9d	markdown	머리말	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	> **제41장** · **이론편 대응: 25.6절 (LLM Serving, LLMOps)**
+part7/41_llm_serving.ipynb	2	35ba90fe	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 1. 실험과 운영의 차이 — 이론편 25.6절
+part7/41_llm_serving.ipynb	3	380c9bd5	code	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	"print(""서빙의 핵심 지표 (이론편 25.6절)"")"
+part7/41_llm_serving.ipynb	4	5dd071af	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 2. KV Cache — 효과 측정 ★ — 이론편 25.6절
+part7/41_llm_serving.ipynb	7	268ff584	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 3. 배치 처리 — 처리량 vs 지연 ★ — 이론편 25.6절
+part7/41_llm_serving.ipynb	12	efcdc34d	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 4. 메모리 계산 — 이론편 25.6절
+part7/41_llm_serving.ipynb	13	7f278bd0	code	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	"print(""KV Cache 메모리 (이론편 25.6절)"")"
+part7/41_llm_serving.ipynb	14	aee39d9d	code	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	"print(""메모리를 아끼는 방법 (이론편 25.6절)"")"
+part7/41_llm_serving.ipynb	15	8deba04d	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 5. 서빙 프레임워크 — 이론편 25.6절
+part7/41_llm_serving.ipynb	18	4d417916	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 6. 무엇을 측정할 것인가 — 이론편 25.6절
+part7/41_llm_serving.ipynb	19	5774ea41	code	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	# 서빙 지표 수집기 (이론편 25.6절)
+part7/41_llm_serving.ipynb	22	48fd2f7e	code	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	"print(""측정해야 할 것 (이론편 25.6절)"")"
+part7/41_llm_serving.ipynb	23	d39ef3b3	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 7. 비용 최적화 — 이론편 25.6절
+part7/41_llm_serving.ipynb	26	d334cddf	markdown	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	## 8. 운영 체크리스트 — 이론편 25.6절
+part7/41_llm_serving.ipynb	28	be053726	code	본문	25.6절	LLM Serving과 운영 — 만든 것을 서비스로	OK	"print(""모델 버전 관리 (이론편 25.6절)"")"
+part8/42_review.ipynb	3	8f444d3a	code	본문	4장	AI를 위한 수학 I — 선형대수	OK	"(""02"", ""NumPy"", ""이론편 4장 값 검증""),"
+part8/42_review.ipynb	7	08c16629	code	본문	4.2절	행렬 연산의 기하학적 의미	OK	# 이론편 4.2절
+part8/42_review.ipynb	7	08c16629	code	본문	4.3절	고유값ㆍ고유 벡터와 ‘방향’의 의미	OK	# 이론편 4.3절
+part8/42_review.ipynb	7	08c16629	code	본문	10.3절	활성화 함수: Sigmoid에서 ReLU까지	OK	# 이론편 10.3절
+part8/42_review.ipynb	7	08c16629	code	본문	18.3절	Scaled Dot-Product Attention	OK	# 이론편 18.3절 (20장의 핵심)
+part8/42_review.ipynb	7	08c16629	code	본문	22.4절	LoRA — 저차원 행렬을 통한 효율적 학습	OK	# 이론편 22.4절 (32장)
+part8/42_review.ipynb	7	08c16629	code	본문	23.3절	DPO — RL 없이 선호도를 학습하는 접근	OK	# 이론편 23.3절 (34장)
+part8/42_review.ipynb	10	a842aef9	code	본문	11.6절	학습을 실제로 돌리는 단위 — 에폭·배치·데이터 분할	OK	"""""""모든 난수 생성기의 시드를 고정한다 (이론편 11.6절)"""""""
+part8/42_review.ipynb	11	e1188ed5	code	본문	18.3절	Scaled Dot-Product Attention	OK	"""이론편 18.3절 Attention 가중치"")"
+part8/42_review.ipynb	11	e1188ed5	code	본문	21.3절	벡터 검색과 유사도 기반 검색의 원리	OK	"print(f""  이론편 21.3절 값: {cosine_similarity(a, b):.4f}  (기대 0.995)"")"
+part8/43_project_doc_qa.ipynb	0	0f82dad0	markdown	머리말	20장	LLM 아키텍처, 스케일링, Embedding	OK	> **제43장** · **이론편 대응: 20~23장 종합**
+part8/43_project_doc_qa.ipynb	0	0f82dad0	markdown	머리말	23장	정렬과 추론 — RLHF, DPO, GRPO, Reasoning	OK	> **제43장** · **이론편 대응: 20~23장 종합**
+part8/44_project_analysis_agent.ipynb	0	11a44b02	markdown	머리말	25장	AI Agent, MCP, Multi-Agent — 그리고 미래 AI	OK	> **제44장** · **이론편 대응: 25장 종합**

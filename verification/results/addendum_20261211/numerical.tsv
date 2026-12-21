@@ -1,0 +1,242 @@
+ID	이론편 절	실습 번호	검산 대상	기대값	유형	기대 숫자	실행 출력에서 찾은 숫자	assert 셀	실행 assert(실행/통과)	노트북 실행 상태	판정	비고
+NV-001	4.1	02	784차원	784 | ✓	수치 검산	784	784	c5(5740c906)	10/10	COMPLETED	PASS	
+NV-002	4.2	02	`[4, 9]`	`[4. 9.]` | ✓	개념 확인			c16(cd04284e), c20(5da559cc), c22(0b7a8870), c5(5740c906)	10/10	COMPLETED	CHECKED	
+NV-003	4.3	02	λ = 3, 2	3.0, 2.0 | ✓	개념 확인			c16(cd04284e), c20(5da559cc), c22(0b7a8870), c5(5740c906)	10/10	COMPLETED	CHECKED	
+NV-004	4.3	02	3¹⁰ = 59,049	59,049 | ✓	수치 검산	59049	59049		10/10	COMPLETED	PASS	
+NV-005	4.4	02	보존율 99.69%	99.69% | ✓	수치 검산	99.69	99.69	c22(0b7a8870)	10/10	COMPLETED	PASS	
+NV-006	4.4	03	PCA 설명 분산비 약 97%	97.67% ✓	개념 확인			c15(57a4105e), c17(73d5a87a)	2/2	COMPLETED	CHECKED	
+NV-007	4.4	03	고유분해 = SVD	일치 확인 ✓	개념 확인			c15(57a4105e), c17(73d5a87a)	2/2	COMPLETED	CHECKED	
+NV-008	5.4	03	경사하강 6스텝 궤적	완전 일치 ✓	개념 확인			c15(57a4105e), c17(73d5a87a)	2/2	COMPLETED	CHECKED	
+NV-009	11.6	03	손실 곡선 세 패턴	그림으로 확인 ✓	개념 확인			c15(57a4105e), c17(73d5a87a)	2/2	COMPLETED	CHECKED	
+NV-010	8.2	04	MSE = 0.18 (아파트 3채)	✓	수치 검산	0.18	0.18	c4(5ff003c4)	5/5	COMPLETED	PASS	
+NV-011	5.2	04	그래디언트 유도식	수치 미분과 일치 ✓	개념 확인			c18(a66023a3), c4(5ff003c4), c6(9e023e3a)	5/5	COMPLETED	CHECKED	
+NV-012	5.4	04	경사하강 수렴	정규방정식과 일치 ✓	개념 확인			c18(a66023a3), c4(5ff003c4), c6(9e023e3a)	5/5	COMPLETED	CHECKED	
+NV-013	11.6	04	배치 방식 3종	곡선으로 확인 ✓	개념 확인			c18(a66023a3), c4(5ff003c4), c6(9e023e3a)	5/5	COMPLETED	CHECKED	
+NV-014	8.2	07	선형회귀 해	4장·정규방정식과 일치 ✓	개념 확인			c13(bb346160), c16(2b5448fa), c3(6ec25e14)	7/7	COMPLETED	CHECKED	
+NV-015	9.3	07	정확도 0.970 / 정밀도 0.800	일치 ✓	수치 검산	0.970 0.800	0.970 0.800		7/7	COMPLETED	PASS	
+NV-016	9.3	07	재현율 0.889 / F1 0.842	일치 ✓	수치 검산	0.889 0.842	0.889 0.842		7/7	COMPLETED	PASS	
+NV-017	9.3	07	무의미 분류기 정확도 0.910	일치 ✓	수치 검산	0.910	0.910	c16(2b5448fa)	7/7	COMPLETED	PASS	
+NV-018	9.1	09	지니 [10,0]=0, [5,5]=0.5, [8,2]=0.32	일치 ✓	수치 검산	0.5 0.32	0.5 0.32	c5(efcfc39d), c8(d22cc696)	7/7	COMPLETED	PASS	
+NV-019	9.1	09	정보 이득 0.5 / 0.18 / 0.0	일치 ✓	수치 검산	0.5 0.18 0.0	0.5 0.18 0.0	c5(efcfc39d), c8(d22cc696)	7/7	COMPLETED	PASS	
+NV-020	9.1	09	분할점 탐색	직접 구현 ✓	개념 확인			c5(efcfc39d), c8(d22cc696)	7/7	COMPLETED	CHECKED	
+NV-021	8.5	09	트리의 과대적합	깊이별 측정 ✓	학습·실측			c5(efcfc39d), c8(d22cc696)	7/7	COMPLETED	CHECKED	
+NV-022	9.1	09	앙상블의 다수결 효과	이항분포 계산 ✓	개념 확인			c5(efcfc39d), c8(d22cc696)	7/7	COMPLETED	CHECKED	
+NV-023	9.1	09	부트스트랩에서 37% 제외	검증 ✓	개념 확인			c5(efcfc39d), c8(d22cc696)	7/7	COMPLETED	CHECKED	
+NV-024	2.3	10	퍼셉트론 학습 규칙	AND·OR 수렴 ✓	개념 확인			c10(82f324c6), c13(2fb52181), c5(7115a057)	8/8	COMPLETED	CHECKED	
+NV-025	2.4	10	XOR 학습 불가	정확도 0.5에서 정체 ✓	개념 확인			c10(82f324c6), c13(2fb52181), c5(7115a057)	8/8	COMPLETED	CHECKED	
+NV-026	10.3	10	시그모이드 도함수 최댓값 0.25	일치 ✓	수치 검산	0.25	0.25		8/8	COMPLETED	PASS	
+NV-027	10.3	10	x=2,4,6에서 0.105/0.018/0.002	일치 ✓	수치 검산	0.105 0.018 0.002	0.105 0.018 0.002		8/8	COMPLETED	PASS	
+NV-028	10.2	10	MLP로 XOR 해결	손실 0.0014 ✓	학습·실측			c10(82f324c6), c13(2fb52181), c5(7115a057)	8/8	COMPLETED	CHECKED	
+NV-029	11.1	13	Adam 편향 보정 후 t=1 갱신 = 학습률	검증 ✓	개념 확인			c15(c9902cfe)	1/1	COMPLETED	CHECKED	
+NV-030	11.1	13	모멘텀 최대 가속 = 1/(1−β) = 10배	계산 ✓	개념 확인			c15(c9902cfe)	1/1	COMPLETED	CHECKED	
+NV-031	11.1	13	AdaGrad는 학습률이 0으로 수렴	그래프 확인 ✓	개념 확인			c15(c9902cfe)	1/1	COMPLETED	CHECKED	
+NV-032	11.1	13	Adam이 학습률에 덜 민감	실험 확인 ✓	학습·실측			c15(c9902cfe)	1/1	COMPLETED	CHECKED	
+NV-033	11.5	13	워밍업의 필요성	스케줄 비교 ✓	학습·실측			c15(c9902cfe)	1/1	COMPLETED	CHECKED	
+NV-034	11.3	14	BatchNorm [1,2,3,4] → ±1.3416, ±0.4472	일치 ✓	수치 검산	1.3416 0.4472	1.3416 0.4472		1/1	COMPLETED	PASS	
+NV-035	11.3	14	Dropout 역스케일링으로 기댓값 보존	검증 ✓	개념 확인			c13(b409b7cc)	1/1	COMPLETED	CHECKED	
+NV-036	11.3	14	L2가 가중치 노름을 줄임	측정 ✓	학습·실측			c13(b409b7cc)	1/1	COMPLETED	CHECKED	
+NV-037	11.6	14	조기 종료 지점	시뮬레이션 ✓	학습·실측			c13(b409b7cc)	1/1	COMPLETED	CHECKED	
+NV-038	12.2	15	합성곱 출력 (0, −210)	직접 구현 ✓	수치 검산	-210	-210		2/2	COMPLETED	PASS	
+NV-039	12.2	15	PyTorch conv2d와 동일	일치 ✓	개념 확인			c14(8c2bb95a), c9(1d4a1cb5)	2/2	COMPLETED	CHECKED	
+NV-040	12.2	15	파라미터 225개 vs 9개	확인 ✓	수치 검산	225	225		2/2	COMPLETED	PASS	
+NV-041	12.1	15	CNN이 MLP보다 이미지에 유리	실험 확인 ✓	학습·실측			c14(8c2bb95a), c9(1d4a1cb5)	2/2	COMPLETED	CHECKED	
+NV-042	12.3	15	첫 층이 경계를 학습	시각화 확인 ✓	개념 확인			c14(8c2bb95a), c9(1d4a1cb5)	2/2	COMPLETED	CHECKED	
+NV-043	13.2	16	RNN 순전파	PyTorch와 일치 ✓	개념 확인			c13(267eea57), c16(a5cf70af), c8(1f36eee4)	8/8	COMPLETED	CHECKED	
+NV-044	13.3	16	그래디언트 감쇠	직접 측정 ✓	학습·실측			c13(267eea57), c16(a5cf70af), c8(1f36eee4)	8/8	COMPLETED	CHECKED	
+NV-045	13.4	16	LSTM 게이트 4개 + c=0.924, h=0.462	일치 ✓	수치 검산	0.924 0.462	0.924 0.462	c13(267eea57)	8/8	COMPLETED	PASS	
+NV-046	13.3	16	망각 게이트에 따른 기억 유지	표로 확인 ✓	개념 확인			c13(267eea57), c16(a5cf70af), c8(1f36eee4)	8/8	COMPLETED	CHECKED	
+NV-047	13.6	16	순차 처리로 인한 속도	측정 ✓	학습·실측			c13(267eea57), c16(a5cf70af), c8(1f36eee4)	8/8	COMPLETED	CHECKED	
+NV-048	13.6	16	정보 병목	확인 ✓	개념 확인			c13(267eea57), c16(a5cf70af), c8(1f36eee4)	8/8	COMPLETED	CHECKED	
+NV-049	14.3	17	Q(A) 0 → 2.25, Q(B) 0 → 5.0	일치 ✓	수치 검산	2.25 5.0	2.25 5.0	c9(39c319d6)	2/2	COMPLETED	PASS	
+NV-050	14.3	17	가치가 뒤에서 앞으로 전파	8칸 통로로 확인 ✓	개념 확인			c9(39c319d6)	2/2	COMPLETED	CHECKED	
+NV-051	14.1	17	탐험/활용 균형	세 전략 비교 ✓	학습·실측			c9(39c319d6)	2/2	COMPLETED	CHECKED	
+NV-052	14.6	17	연속 상태와 이산 행동	DQN으로 처리 ✓	개념 확인			c9(39c319d6)	2/2	COMPLETED	CHECKED	
+NV-053	—	17	시드에 민감	직접 확인 ✓	개념 확인			c9(39c319d6)	2/2	COMPLETED	CHECKED	
+NV-054	15.4	18	재파라미터화 z = 1.50, 2.00, 2.25, 2.75	일치 ✓	수치 검산	1.50 2.00 2.25 2.75	1.50 2.00 2.25 2.75		3/3	COMPLETED	PASS	
+NV-055	15.4	18	미분 가능성 (dz/dmu = 1)	확인 ✓	개념 확인			c12(4f22a7c1)	3/3	COMPLETED	CHECKED	
+NV-056	15.4	18	AE만으로는 생성이 어려움	빈 잠재 공간 확인 ✓	개념 확인			c12(4f22a7c1)	3/3	COMPLETED	CHECKED	
+NV-057	15.3	18	잠재 공간 보간	픽셀 섞기와 대비 ✓	개념 확인			c12(4f22a7c1)	3/3	COMPLETED	CHECKED	
+NV-058	15.6	18	생성물이 흐릿함	선명도 수치로 확인 ✓	학습·실측			c12(4f22a7c1)	3/3	COMPLETED	CHECKED	
+NV-059	16.3	19	노이즈 누적표 5개 시점	일치 ✓	개념 확인			c12(6068901b)	10/10	COMPLETED	CHECKED	
+NV-060	16.2	19	GAN 학습 불안정	손실 곡선으로 확인 ✓	개념 확인			c12(6068901b)	10/10	COMPLETED	CHECKED	
+NV-061	16.2	19	모드 붕괴	다양성 측정 ✓	학습·실측			c12(6068901b)	10/10	COMPLETED	CHECKED	
+NV-062	16.3	19	각 단계는 쉬운 문제	시각화 확인 ✓	개념 확인			c12(6068901b)	10/10	COMPLETED	CHECKED	
+NV-063	16.4	19	Diffusion이 느림	속도 측정 ✓	학습·실측			c12(6068901b)	10/10	COMPLETED	CHECKED	
+NV-064	20.2	23	BPE — `newest` → `new`+`est`	실제 토크나이저에서 확인 ✓	개념 확인			c22(73d49bd5)	2/2	COMPLETED	CHECKED	
+NV-065	20.2	23	하위단어로 OOV 해결	긴 단어 분해 확인 ✓	개념 확인			c22(73d49bd5)	2/2	COMPLETED	CHECKED	
+NV-066	18.3	23	Attention 가중치 합 = 1	검증 ✓	개념 확인			c22(73d49bd5)	2/2	COMPLETED	CHECKED	
+NV-067	18.5	23	마스킹 — 미래 위치 0	검증 ✓	개념 확인			c22(73d49bd5)	2/2	COMPLETED	CHECKED	
+NV-068	22.5	23	메모리 계산	실측과 일치 ✓	학습·실측			c22(73d49bd5)	2/2	COMPLETED	CHECKED	
+NV-069	20.5	24	T=0.5 → (0.972, 0.018, ...)	일치 ✓	수치 검산	0.5 0.972 0.018	0.5 0.972 0.018	c6(0aa930a2)	3/3	COMPLETED	PASS	
+NV-070	20.5	24	T=1.0 → (0.782, 0.106, ...)	일치 ✓	수치 검산	1.0 0.782 0.106	1.0 0.782 0.106	c6(0aa930a2)	3/3	COMPLETED	PASS	
+NV-071	20.5	24	T=2.0 → (0.526, 0.194, ...)	일치 ✓	수치 검산	2.0 0.526 0.194	2.0 0.526 0.194	c6(0aa930a2)	3/3	COMPLETED	PASS	
+NV-072	20.5	24	탐욕적 선택의 반복 문제	실제 확인 ✓	개념 확인			c6(0aa930a2)	3/3	COMPLETED	CHECKED	
+NV-073	20.6	24	ChatML 역할 구분	직접 구성 ✓	개념 확인			c6(0aa930a2)	3/3	COMPLETED	CHECKED	
+NV-074	20.2	26	(e, s) 빈도 9로 공동 최다	일치 ✓	개념 확인			c27(0c1f1e0f), c5(f418e542), c6(8ac107e7)	4/4	COMPLETED	CHECKED	
+NV-075	20.2	26	2단계에서 `est` 형성	일치 ✓	개념 확인			c27(0c1f1e0f), c5(f418e542), c6(8ac107e7)	4/4	COMPLETED	CHECKED	
+NV-076	20.2	26	하위단어로 OOV 완화 (학습한 문자 안에서)	확인 ✓ — 미등록 문자는 <UNK>	개념 확인			c27(0c1f1e0f), c5(f418e542), c6(8ac107e7)	4/4	COMPLETED	CHECKED	
+NV-077	20.2	26	어휘 크기의 맞바꿈	측정 ✓	학습·실측			c27(0c1f1e0f), c5(f418e542), c6(8ac107e7)	4/4	COMPLETED	CHECKED	
+NV-078	21.3	27	코사인 1.000 / 0.995 / 0.070	일치 ✓	수치 검산	1.000 0.995 0.070	1.000 0.995 0.070	c6(55266cfb)	4/4	COMPLETED	PASS	
+NV-079	21.3	27	길이로 나누는 이유	실험 확인 ✓	학습·실측			c5(0af23d69), c6(55266cfb)	4/4	COMPLETED	CHECKED	
+NV-080	21.3	27	키워드 검색의 한계	비교 확인 ✓	학습·실측			c5(0af23d69), c6(55266cfb)	4/4	COMPLETED	CHECKED	
+NV-081	21.5	27	Recall@k, MRR@5	계산 ✓	개념 확인			c5(0af23d69), c6(55266cfb)	4/4	COMPLETED	CHECKED	
+NV-082	22.4	32	r=8일 때 해당 행렬 학습 파라미터 0.39% (1/256)	일치 ✓	수치 검산	0.39 256	0.39 256		14/14	COMPLETED	PASS	
+NV-083	22.4	32	r=4/16/64 비율	전부 일치 ✓	개념 확인			c11(18dc92d9), c7(71cb9ebd), c8(127d31b1)	14/14	COMPLETED	CHECKED	
+NV-084	22.4	32	7B 전체 적용 시 839만 개 (0.12%)	일치 ✓	수치 검산	839 0.12	839 0.12		14/14	COMPLETED	PASS	
+NV-085	22.5	32	QLoRA 메모리 절감	계산 확인 ✓	개념 확인			c11(18dc92d9), c7(71cb9ebd), c8(127d31b1)	14/14	COMPLETED	CHECKED	
+NV-086	22.5	32	8GB에서 QLoRA로 7B 가능	계산 확인 ✓	개념 확인			c11(18dc92d9), c7(71cb9ebd), c8(127d31b1)	14/14	COMPLETED	CHECKED	
+NV-087	22.5	33	8비트 [-127, -48, 0, 40, 111]	일치 ✓	수치 검산	-127 -48 111	-127 -48 111	c5(76afe6a7)	2/2	COMPLETED	PASS	
+NV-088	22.5	33	4비트 [-7, -3, 0, 2, 6]	일치 ✓	수치 검산	-7 -3	-7 -3	c5(76afe6a7)	2/2	COMPLETED	PASS	
+NV-089	22.5	33	비트 수와 모델 크기	계산 ✓	개념 확인			c5(76afe6a7)	2/2	COMPLETED	CHECKED	
+NV-090	22.5	33	품질 저하의 절벽	측정 ✓	학습·실측			c5(76afe6a7)	2/2	COMPLETED	CHECKED	
+NV-091	22.5	33	그룹 단위의 효과	측정 ✓	학습·실측			c5(76afe6a7)	2/2	COMPLETED	CHECKED	
+NV-092	23.3	34	DPO 손실 0.644 / 0.693 / 0.744	일치 ✓	수치 검산	0.644 0.693 0.744	0.644 0.693 0.744		6/6	COMPLETED	PASS	
+NV-093	23.3	34	초기 손실 = ln2	검증 ✓	개념 확인			c7(77b3463e), c9(5f8a1092)	6/6	COMPLETED	CHECKED	
+NV-094	23.3	34	선호↑ 비선호↓ 방향	그래프 확인 ✓	개념 확인			c7(77b3463e), c9(5f8a1092)	6/6	COMPLETED	CHECKED	
+NV-095	23.2	34	RLHF vs DPO	비교 정리 ✓	학습·실측			c7(77b3463e), c9(5f8a1092)	6/6	COMPLETED	CHECKED	
+NV-096	23.5	34	정렬의 부작용	정리 ✓	개념 확인			c7(77b3463e), c9(5f8a1092)	6/6	COMPLETED	CHECKED	
+NV-097	24.2	36	이미지-텍스트 같은 공간	코사인 유사도 계산 ✓	개념 확인			c21(f83f675d)	4/4	COMPLETED	CHECKED	
+NV-098	24.2	36	제로샷 분류	학습 없이 분류 ✓	개념 확인			c21(f83f675d)	4/4	COMPLETED	CHECKED	
+NV-099	24.4	36	영상 토큰 1,960 / 11,760 / 94,080	일치 ✓	수치 검산	1960 11760 94080	1960 11760 94080		4/4	COMPLETED	PASS	
+NV-100	24.4	36	계산량은 토큰 수의 제곱	2,300배 확인 ✓	개념 확인			c21(f83f675d)	4/4	COMPLETED	CHECKED	
+NV-101	24.5	36	개수 세기의 어려움	실험 확인 ✓	학습·실측			c21(f83f675d)	4/4	COMPLETED	CHECKED	
+NV-102	4.2	01	행렬곱 A·x	[4.0, 9.0]	수치 검산	[4.0, 9.0]	[4.0, 9.0]		1/1	COMPLETED	PASS	
+NV-103	10.4	11	2-2-1 역전파 손계산 대조 (17개 항목)	17개 항목 전부 일치	수치 검산	17개 항목 전부 일치	17개 항목 전부 일치		9/9	COMPLETED	PASS	
+NV-104	5.1	11	수치 미분 3중 검증	최대 차이	수치 검산	최대 차이	최대 차이		9/9	COMPLETED	PASS	
+NV-105	10.4	12	autograd = 손계산	일치	수치 검산	일치	일치		7/7	COMPLETED	PASS	
+NV-106	18.3	20	Attention 가중치 α	0.401 0.198 0.401	수치 검산	0.401 0.198 0.401			14/14	COMPLETED	CHECKED	
+NV-107	18.4	21	Multi-Head 분할·결합 형태 검사	d_model	개념 확인	d_model	d_model		75/75	COMPLETED	PASS	
+NV-108	18.5	22	Masked Self-Attention 미래 위치 0	0.0	수치 검산	0.0	0.0		8/8	COMPLETED	PASS	
+NV-109	19.6	22	Teacher Forcing·생성 토큰 정확도·완전 일치율 (실측)	토큰 단위 정확도	학습·실측	토큰 단위 정확도	토큰 단위 정확도		8/8	COMPLETED	CHECKED	
+NV-110	21.4	29	재순위화 전후 MRR@5 (이 장의 평가 데이터)	+0.2250	학습·실측	+0.2250	+0.2250		0/0	COMPLETED	CHECKED	
+NV-111	12.5	30	특성 추출 학습 파라미터 비율	0.05%	수치 검산	0.05%	0.05%		0/0	COMPLETED	PASS	
+NV-112	22.2	31	SFT 손실 마스킹	-100	개념 확인	-100	-100		0/0	COMPLETED	PASS	
+NV-113	23.6	35	Self-Consistency 다수결 확률	0.	수치 검산	0.	0.		0/0	COMPLETED	PASS	
+NV-114	25.5	39	카파 계수	카파	수치 검산	카파	카파		0/0	COMPLETED	PASS	
+NV-115	25.6	41	KV Cache·배치 처리량 실측	KV	학습·실측	KV	KV		0/0	COMPLETED	CHECKED	
+NV-116	—	42	8부·44개 실습 목록, 32번 1/256	총 44개 노트북	수치 검산	총 44개 노트북	총 44개 노트북		7/7	COMPLETED	PASS	
+NV-117		26	26 merge_pair — 경계: 'a b' + (a,b)	{'ab': 1}	독립 시험		{'ab': 1}	BPE-merge		independent_tests	PASS	
+NV-118		26	26 merge_pair — 경계: 'xa b' 는 그대로	{'xa b': 1}	독립 시험		{'xa b': 1}	BPE-merge		independent_tests	PASS	
+NV-119		26	26 merge_pair — 빈도 합산	{'ab c': 3}	독립 시험		{'ab c': 3}	BPE-merge		independent_tests	PASS	
+NV-120		26	26 merge_pair — 반복 쌍	{'ab ab': 2}	독립 시험		{'ab ab': 2}	BPE-merge		independent_tests	PASS	
+NV-121		26	26 merge_pair — 겹치는 쌍은 왼쪽부터	{'aa a': 1}	독립 시험		{'aa a': 1}	BPE-merge		independent_tests	PASS	
+NV-122		26	26 merge_pair — 부분 문자열 아님: 'ab c' + (b,c)	{'ab c': 1}	독립 시험		{'ab c': 1}	BPE-merge		independent_tests	PASS	
+NV-123		26	26 공동 최빈 쌍(빈도 9)	[['e', 's'], ['s', 't'], ['t', '</w>']]	독립 시험		[['e', 's'], ['s', 't'], ['t', '</w>']]	BPE-tie		independent_tests	PASS	
+NV-124		26	26 첫 병합 (select_pair)	[['e', 's'], 9]	독립 시험		[['e', 's'], 9]	BPE-first		independent_tests	PASS	
+NV-125		26	26 1~6단계 병합 (독립 재계산값)	[[['e', 's'], 9], [['es', 't'], 9], [['est', '</w>'], 9], [['l', 'o'], 7], [['lo', 'w'], 7], [['n', 'e'], 6]]	독립 시험		[[['e', 's'], 9], [['es', 't'], 9], [['est', '</w>'], 9], [['l', 'o'], 7], [['lo', 'w'], 7], [['n', 'e'], 6]]	BPE-history		independent_tests	PASS	
+NV-126		26	26 most_common(1) 과 select_pair 동률 선택 일치	[['e', 's'], 9]	독립 시험		[['e', 's'], 9]	BPE-tie-rule		independent_tests	PASS	
+NV-127		26	26 목표/실제 어휘·병합 수 (검증표)	[[100, 134, 0], [200, 200, 66], [400, 339, 205], [800, 339, 205], [1500, 339, 205]]	독립 시험		[[100, 134, 0], [200, 200, 66], [400, 339, 205], [800, 339, 205], [1500, 339, 205]]	BPE-vocab		independent_tests	PASS	
+NV-128		26	26 기본 어휘(134) > 목표(100) → 병합 0	0	독립 시험		0	BPE-vocab-base>target		independent_tests	PASS	
+NV-129		26	26 최소 빈도(count<2)로 조기 종료 → 목표 400 미달	<400	독립 시험		339	BPE-vocab-earlystop		independent_tests	PASS	
+NV-130		26	26 병합 후보 없음(한 글자 단어) → 병합 0	0	독립 시험		0	BPE-vocab-nopair		independent_tests	PASS	
+NV-131		26	26 목표 200 도달	200	독립 시험		200	BPE-vocab-reached		independent_tests	PASS	
+NV-132		26	26 한국어 3문장 토큰 수·OOV·정확 복원	[[5, 0, True], [9, 1, False], [6, 0, True]]	독립 시험		[[5, 0, True], [9, 1, False], [6, 0, True]]	BPE-OOV		independent_tests	PASS	
+NV-133		26	26 저장 후 재로딩: 토큰·ID·복원 동일	True	독립 시험		[True, True, True]	BPE-save-load		independent_tests	PASS	
+NV-134		26	26 GPT-2 토크나이저 한국어 토큰 수 (바이트 수준 → 정확 복원)	복원 True×3	독립 시험		[[34, 29, 30], [True, True, True]]	GPT2-tok		independent_tests	PASS	
+NV-135		26	26 GPT-2 pad_token 없음	None	독립 시험		None	GPT2-pad		independent_tests	PASS	
+NV-136		26	26 tokenizers 학습·저장·복원 ID 동일, 특수 토큰 ID 0~3	[True, [0, 1, 2, 3]]	독립 시험		[True, [0, 1, 2, 3]]	HF-tok-save		independent_tests	PASS	
+NV-137			정답 순위 1,3,7 — MRR@5 = 4/9, 전체 MRR = 31/63 (독립 계산)	['4/9', '31/63']	독립 시험		['4/9', '31/63']	MRR-theory		independent_tests	PASS	
+NV-138		27	27 evaluate(): Recall@1/3/5, MRR@5	['1/3, 2/3, 2/3', '0.444444']	독립 시험		[{'1': 0.3333333333333333, '3': 0.6666666666666666, '5': 0.6666666666666666}, 0.444444]	MRR-27		independent_tests	PASS	
+NV-139		29	29 evaluate(): 반환 키 mrr 유지, 값=MRR@5	0.444444	독립 시험		0.444444	MRR-29		independent_tests	PASS	
+NV-140		43	43 evaluate_search(): Recall@k, MRR@5	0.444444	독립 시험		0.444444	MRR-43		independent_tests	PASS	
+NV-141		27	27 정상 입력 결과가 수정 전과 동일	True	독립 시험		True	CHUNK-normal		independent_tests	PASS	
+NV-142		27	27 잘못된 입력 5종 ValueError (chunk_size<=0, overlap<0, overlap>=chunk_size)	5	독립 시험		5	CHUNK-guard		independent_tests	PASS	
+NV-143		27	27 종료·조각 수 (chunk=100, overlap=20)	유한, 첫 조각=text[:c].strip()	독립 시험		[8, True]	CHUNK-cover		independent_tests	PASS	
+NV-144		27	27 종료·조각 수 (chunk=37, overlap=5)	유한, 첫 조각=text[:c].strip()	독립 시험		[19, True]	CHUNK-cover		independent_tests	PASS	
+NV-145		27	27 종료·조각 수 (chunk=10, overlap=9)	유한, 첫 조각=text[:c].strip()	독립 시험		[590, True]	CHUNK-cover		independent_tests	PASS	
+NV-146		27	27 빈 문자열 → 빈 목록	[]	독립 시험		[]	CHUNK-empty		independent_tests	PASS	
+NV-147		32	32 4096×4096 원행렬 파라미터	16777216	독립 시험		16777216	LORA-1		independent_tests	PASS	
+NV-148		32	32 r=8 LoRA 파라미터 (2·4096·8)	65536	독립 시험		65536	LORA-2		independent_tests	PASS	
+NV-149		32	32 비율 0.390625% = 1/256	['0.390625%', '1/256']	독립 시험		['0.390625%', '1/256']	LORA-3		independent_tests	PASS	
+NV-150		32	32 셀 8 출력: 8,388,608개 = 약 839만 개	약 839만 개	독립 시험		['약 839만 개', '이론편 22.4절: 약 839만 개, 0.12%']	LORA-4		independent_tests	PASS	
+NV-151		32	32 셀 8 출력: 0.12% 유지	0.12%	독립 시험		True	LORA-5		independent_tests	PASS	
+NV-152		33	33 8비트 대칭 양자화	[-127, -48, 0, 40, 111]	독립 시험		[-127, -48, 0, 40, 111]	Q-8bit		independent_tests	PASS	
+NV-153		33	33 4비트 대칭 양자화	[-7, -3, 0, 2, 6]	독립 시험		[-7, -3, 0, 2, 6]	Q-4bit		independent_tests	PASS	
+NV-154		33	33 역양자화 최대 오차 ≤ scale/2 (8·4비트)	[0.003149606299212599, 0.05714285714285715]	독립 시험		[0.0023622047244095112, 0.04285714285714287]	Q-err		independent_tests	PASS	
+NV-155		33	33 경계: 전부 0인 입력 (scale=0)	q 가 표현 범위(-128~127) 안의 0	독립 시험		[1.0, [0, 0, 0, 0], []]	Q-zero		independent_tests	PASS	AD-03 (33번 경계 입력) — 커밋 b7d4fa1 에서 수정, 수정 후 시험 (수정 전 결함은 Q-zero-baseline 으로 재현)
+NV-156		33	33 경계: 상수 입력 비대칭 양자화 (scale=0)	오류 없이 처리	독립 시험		(array([255, 255, 255, 255]), np.float64(0.00196078431372549), 0)	Q-const-asym		independent_tests	PASS	AD-03 (33번 경계 입력) — 커밋 b7d4fa1 에서 수정, 수정 후 시험 (수정 전 결함은 Q-const-asym-baseline 으로 재현)
+NV-157		33	33 그룹 양자화 반환 형태 확인	튜플/배열	독립 시험		tuple	Q-group		independent_tests	PASS	
+NV-158		33	33 대칭 8비트 · zero	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0, 0, 0, 0, 0, 0], 1.0, [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]	QB-sym-zero-8		independent_tests	PASS	
+NV-159		33	33 대칭 8비트 · pos	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[127, 127, 127, 127, 127, 127], 0.0029133858267716534, [0.37, 0.37, 0.37, 0.37, 0.37, 0.37]]	QB-sym-pos-8		independent_tests	PASS	
+NV-160		33	33 대칭 8비트 · neg	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[-127, -127, -127, -127, -127, -127], 0.0029133858267716534, [-0.37, -0.37, -0.37, -0.37, -0.37, -0.37]]	QB-sym-neg-8		independent_tests	PASS	
+NV-161		33	33 대칭 8비트 · one_pos	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[127], 0.003937007874015748, [0.5]]	QB-sym-one_pos-8		independent_tests	PASS	
+NV-162		33	33 대칭 8비트 · one_neg	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[-127], 0.003937007874015748, [-0.5]]	QB-sym-one_neg-8		independent_tests	PASS	
+NV-163		33	33 대칭 8비트 · one_zero	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0], 1.0, [0.0]]	QB-sym-one_zero-8		independent_tests	PASS	
+NV-164		33	33 대칭 4비트 · zero	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0, 0, 0, 0, 0, 0], 1.0, [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]	QB-sym-zero-4		independent_tests	PASS	
+NV-165		33	33 대칭 4비트 · pos	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[7, 7, 7, 7, 7, 7], 0.05285714285714286, [0.37, 0.37, 0.37, 0.37, 0.37, 0.37]]	QB-sym-pos-4		independent_tests	PASS	
+NV-166		33	33 대칭 4비트 · neg	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[-7, -7, -7, -7, -7, -7], 0.05285714285714286, [-0.37, -0.37, -0.37, -0.37, -0.37, -0.37]]	QB-sym-neg-4		independent_tests	PASS	
+NV-167		33	33 대칭 4비트 · one_pos	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[7], 0.07142857142857142, [0.5]]	QB-sym-one_pos-4		independent_tests	PASS	
+NV-168		33	33 대칭 4비트 · one_neg	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[-7], 0.07142857142857142, [-0.5]]	QB-sym-one_neg-4		independent_tests	PASS	
+NV-169		33	33 대칭 4비트 · one_zero	q 표현 범위 안 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0], 1.0, [0.0]]	QB-sym-one_zero-4		independent_tests	PASS	
+NV-170		33	33 비대칭 8비트 · zero	오류 없음 · q 0~255 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0, 0, 0, 0, 0, 0], 1.0, 0, [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]	QB-asym-zero-8		independent_tests	PASS	
+NV-171		33	33 비대칭 8비트 · pos	오류 없음 · q 0~255 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[255, 255, 255, 255, 255, 255], 0.0014509803921568627, 0, [0.37, 0.37, 0.37, 0.37, 0.37, 0.37]]	QB-asym-pos-8		independent_tests	PASS	
+NV-172		33	33 비대칭 8비트 · neg	오류 없음 · q 0~255 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0, 0, 0, 0, 0, 0], 0.0014509803921568627, 255, [-0.37, -0.37, -0.37, -0.37, -0.37, -0.37]]	QB-asym-neg-8		independent_tests	PASS	
+NV-173		33	33 비대칭 8비트 · one_pos	오류 없음 · q 0~255 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[255], 0.00196078431372549, 0, [0.5]]	QB-asym-one_pos-8		independent_tests	PASS	
+NV-174		33	33 비대칭 8비트 · one_neg	오류 없음 · q 0~255 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0], 0.00196078431372549, 255, [-0.5]]	QB-asym-one_neg-8		independent_tests	PASS	
+NV-175		33	33 비대칭 8비트 · one_zero	오류 없음 · q 0~255 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0], 1.0, 0, [0.0]]	QB-asym-one_zero-8		independent_tests	PASS	
+NV-176		33	33 비대칭 4비트 · zero	오류 없음 · q 0~15 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0, 0, 0, 0, 0, 0], 1.0, 0, [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]	QB-asym-zero-4		independent_tests	PASS	
+NV-177		33	33 비대칭 4비트 · pos	오류 없음 · q 0~15 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[15, 15, 15, 15, 15, 15], 0.024666666666666667, 0, [0.37, 0.37, 0.37, 0.37, 0.37, 0.37]]	QB-asym-pos-4		independent_tests	PASS	
+NV-178		33	33 비대칭 4비트 · neg	오류 없음 · q 0~15 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0, 0, 0, 0, 0, 0], 0.024666666666666667, 15, [-0.37, -0.37, -0.37, -0.37, -0.37, -0.37]]	QB-asym-neg-4		independent_tests	PASS	
+NV-179		33	33 비대칭 4비트 · one_pos	오류 없음 · q 0~15 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[15], 0.03333333333333333, 0, [0.5]]	QB-asym-one_pos-4		independent_tests	PASS	
+NV-180		33	33 비대칭 4비트 · one_neg	오류 없음 · q 0~15 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0], 0.03333333333333333, 15, [-0.5]]	QB-asym-one_neg-4		independent_tests	PASS	
+NV-181		33	33 비대칭 4비트 · one_zero	오류 없음 · q 0~15 · 복원 = 입력 · NaN/Inf/경고 없음	독립 시험		[[0], 1.0, 0, [0.0]]	QB-asym-one_zero-4		independent_tests	PASS	
+NV-182		33	33 일반 입력 book · 8비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-book-8		independent_tests	PASS	
+NV-183		33	33 일반 입력 book · 4비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-book-4		independent_tests	PASS	
+NV-184		33	33 일반 입력 skewed · 8비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-skewed-8		independent_tests	PASS	
+NV-185		33	33 일반 입력 skewed · 4비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-skewed-4		independent_tests	PASS	
+NV-186		33	33 일반 입력 neg_only · 8비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-neg_only-8		independent_tests	PASS	
+NV-187		33	33 일반 입력 neg_only · 4비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-neg_only-4		independent_tests	PASS	
+NV-188		33	33 일반 입력 outlier64 · 8비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-outlier64-8		independent_tests	PASS	
+NV-189		33	33 일반 입력 outlier64 · 4비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-outlier64-4		independent_tests	PASS	
+NV-190		33	33 일반 입력 mixed100 · 8비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-mixed100-8		independent_tests	PASS	
+NV-191		33	33 일반 입력 mixed100 · 4비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-mixed100-4		independent_tests	PASS	
+NV-192		33	33 일반 입력 mixed7 · 8비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-mixed7-8		independent_tests	PASS	
+NV-193		33	33 일반 입력 mixed7 · 4비트 (대칭·비대칭)	오차 ≤ 대칭 scale/2·비대칭 scale · 수정 전과 q·scale·영점 동일	독립 시험		[True, True]	QB-normal-mixed7-4		independent_tests	PASS	
+NV-194		33	33 그룹: 0 으로만 된 그룹 하나 (나머지는 일반)	0 그룹은 정확히 0 · 다른 그룹은 수정 전과 동일	독립 시험		[[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.014766797601052697, 1.0, 0.03040810059745921]]	QB-group-zero-group		independent_tests	PASS	
+NV-195		33	33 그룹: 전부 0 (20개, 마지막 그룹 4개)	전부 0 복원 · 그룹 3개 · 유효한 scale	독립 시험		[[0.0, 0.0, 0.0, 0.0], [1.0, 1.0, 1.0]]	QB-group-all-zero		independent_tests	PASS	
+NV-196		33	33 그룹: 같은 양수·같은 음수·0 그룹	복원 = 입력	독립 시험		[[0.3, -0.2, 0.0], [0.04285714285714286, 0.028571428571428574, 1.0]]	QB-group-const		independent_tests	PASS	
+NV-197		33	33 그룹: 마지막 그룹이 덜 찬 경우 (21개, 8씩)	형태 유지 · 수정 전과 동일	독립 시험		[[21], 3]	QB-group-partial		independent_tests	PASS	
+NV-198		33	33 비대칭: 전부 0 인 입력에서 scale 이 0 이 아님 (범위에 0 을 넣어도 폭 0 → scale 1)	scale = 1.0 (≠ 0) · 영점 0 · q 전부 0 · 복원 전부 0	독립 시험		[1.0, 0, [0, 0, 0, 0, 0, 0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]	QB-asym-zero-scale		independent_tests	PASS	
+NV-199		33	33 그룹: group_size 가 원소 수보다 큼	텐서 전체 하나의 scale 과 같은 결과	독립 시험		[1]	QB-group-bigger		independent_tests	PASS	
+NV-200		33	33 그룹: 2차원 입력	형태 유지	독립 시험		[4, 6]	QB-group-2d		independent_tests	PASS	
+NV-201		33	33 torch 판 cuda-tensor		독립 시험			QB-torch-cuda-tensor		independent_tests	SKIP	
+NV-202		33	33 torch 판 cuda-group8		독립 시험			QB-torch-cuda-group8		independent_tests	SKIP	
+NV-203		33	33 torch 판 cuda-pad		독립 시험			QB-torch-cuda-pad		independent_tests	SKIP	
+NV-204		33	33 torch 판 cpu-tensor: 0·같은 양수·같은 음수	복원 = 입력 · NaN/Inf 없음	독립 시험		[[0.0, 0.0], [0.3700000047683716, 0.3700000047683716], [-0.3700000047683716, -0.3700000047683716]]	QB-torch-cpu-tensor		independent_tests	PASS	
+NV-205		33	33 torch 판 cpu-group8: 0·같은 양수·같은 음수	복원 = 입력 · NaN/Inf 없음	독립 시험		[[0.0, 0.0], [0.3700000047683716, 0.3700000047683716], [-0.3700000047683716, -0.3700000047683716]]	QB-torch-cpu-group8		independent_tests	PASS	
+NV-206		33	33 torch 판 cpu: 그룹 크기로 나누어떨어지지 않는 길이(21, 8씩 — 0 채움)	오류 없음 · 형태 유지 · 같은 장치	독립 시험		[[21], 'cpu']	QB-torch-cpu-pad		independent_tests	PASS	
+NV-207		33	33 torch 판 일반 입력: 수정 전후 결과 동일 (8·4비트, 그룹 없음·32·64)	완전히 같음	독립 시험		True	QB-torch-regress		independent_tests	PASS	
+NV-208		33	33 torch 판 cpu·float32: 정수배가 아닌 길이(21/8, 7/8, 100/32, 5×7/8) 양자화·역양자화	오류 없음 · 형태·dtype·장치 유지 · 채움 텐서 = 입력 장치·dtype · 참조 구현과 일치 · 오차 ≤ scale/2	독립 시험		['(21,)/8/8b:ok', '(21,)/8/4b:ok', '(7,)/8/8b:ok', '(7,)/8/4b:ok', '(100,)/32/8b:ok', '(100,)/32/4b:ok', '(5, 7)/8/8b:ok	QB-torch-pad-cpu-float32		independent_tests	PASS	
+NV-209		33	33 torch 판 cpu·float64: 정수배가 아닌 길이(21/8, 7/8, 100/32, 5×7/8) 양자화·역양자화	오류 없음 · 형태·dtype·장치 유지 · 채움 텐서 = 입력 장치·dtype · 참조 구현과 일치 · 오차 ≤ scale/2	독립 시험		['(21,)/8/8b:ok', '(21,)/8/4b:ok', '(7,)/8/8b:ok', '(7,)/8/4b:ok', '(100,)/32/8b:ok', '(100,)/32/4b:ok', '(5, 7)/8/8b:ok	QB-torch-pad-cpu-float64		independent_tests	PASS	
+NV-210		33	33 torch 판 cpu·float16: 정수배가 아닌 길이(21/8, 7/8, 100/32, 5×7/8) 양자화·역양자화	오류 없음 · 형태·dtype·장치 유지 · 채움 텐서 = 입력 장치·dtype · 참조 구현과 일치 · 오차 ≤ scale/2	독립 시험		['(21,)/8/8b:ok', '(21,)/8/4b:ok', '(7,)/8/8b:ok', '(7,)/8/4b:ok', '(100,)/32/8b:ok', '(100,)/32/4b:ok', '(5, 7)/8/8b:ok	QB-torch-pad-cpu-float16		independent_tests	PASS	
+NV-211		33	33 torch 판 cpu·bfloat16: 정수배가 아닌 길이(21/8, 7/8, 100/32, 5×7/8) 양자화·역양자화	오류 없음 · 형태·dtype·장치 유지 · 채움 텐서 = 입력 장치·dtype · 참조 구현과 일치 · 오차 ≤ scale/2	독립 시험		['(21,)/8/8b:ok', '(21,)/8/4b:ok', '(7,)/8/8b:ok', '(7,)/8/4b:ok', '(100,)/32/8b:ok', '(100,)/32/4b:ok', '(5, 7)/8/8b:ok	QB-torch-pad-cpu-bfloat16		independent_tests	PASS	
+NV-212		33	33 torch 판 cuda·float32: 정수배가 아닌 길이(21/8, 7/8, 100/32, 5×7/8) 양자화·역양자화		독립 시험			QB-torch-pad-cuda-float32		independent_tests	SKIP	
+NV-213		33	33 torch 판 cuda·float64: 정수배가 아닌 길이(21/8, 7/8, 100/32, 5×7/8) 양자화·역양자화		독립 시험			QB-torch-pad-cuda-float64		independent_tests	SKIP	
+NV-214		33	33 torch 판 cuda·float16: 정수배가 아닌 길이(21/8, 7/8, 100/32, 5×7/8) 양자화·역양자화		독립 시험			QB-torch-pad-cuda-float16		independent_tests	SKIP	
+NV-215		33	33 torch 판 cuda·bfloat16: 정수배가 아닌 길이(21/8, 7/8, 100/32, 5×7/8) 양자화·역양자화		독립 시험			QB-torch-pad-cuda-bfloat16		independent_tests	SKIP	
+NV-216		34	34 손실 0.644/0.693/0.744 (β=0.1)	[0.6444, 0.6931, 0.7444]	독립 시험		[0.6444, 0.6931, 0.7444]	DPO-1		independent_tests	PASS	
+NV-217		34	34 logsigmoid 안정성: 큰 격차에서도 inf/nan 없음	[0.0, 1000.0]	독립 시험		[-0.0, 1000.0]	DPO-stable		independent_tests	PASS	
+NV-218		42	42 8개 부 크기	[6, 5, 4, 4, 6, 8, 8, 3]	독립 시험		[6, 5, 4, 4, 6, 8, 8, 3]	P42-sizes		independent_tests	PASS	
+NV-219		42	42 실습 번호 01~44 연속·중복 없음	[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 	독립 시험		True	P42-ids		independent_tests	PASS	
+NV-220		42	42 부 범위	['01~06', '07~11', '12~15', '16~19', '20~25', '26~33', '34~41', '42~44']	독립 시험		['01~06', '07~11', '12~15', '16~19', '20~25', '26~33', '34~41', '42~44']	P42-ranges		independent_tests	PASS	
+NV-221		42	42 목록 번호의 노트북 파일 실제 존재	44	독립 시험		44	P42-files		independent_tests	PASS	
+NV-222		42	42 32번 설명: 1/256, 555 없음	해당 행렬 학습 파라미터 0.39%(1/256)	독립 시험		해당 행렬 학습 파라미터 0.39%(1/256)	P42-lora		independent_tests	PASS	
+NV-224		01	01 새 저장소: utils/__init__.py 빈 파일 생성		독립 시험			U01-fresh		independent_tests	PASS	
+NV-225		01	01 두 번 실행해도 기존 __init__.py 보존	"""""""사용자 내용""""""
+X = 1
+"	독립 시험		"""""""사용자 내용""""""
+X = 1
+"	U01-twice		independent_tests	PASS	
+NV-226		42	42 실행 후 01 재실행: __init__.py(42장 내용) 보존	42장 내용 그대로	독립 시험		True	U01-after42		independent_tests	PASS	
+NV-227		01	01 이 생성한 utils/seed.py = 저장소 utils/seed.py	True	독립 시험		True	U01-seed.py		independent_tests	PASS	
+NV-228		01	01 이 생성한 utils/gpu.py = 저장소 utils/gpu.py	True	독립 시험		True	U01-gpu.py		independent_tests	PASS	
+NV-229		01	01 PYTHONHASHSEED: 현재 프로세스 해시 불변 + 이후 새 프로세스끼리는 동일	True True	독립 시험		True True	U01-hashseed		independent_tests	PASS	
+NV-230		06	06 누락 패키지 안내: sklearn → scikit-learn	설치 필요: pip install pandas scikit-learn	독립 시험		['설치 필요: pip install pandas scikit-learn']	P06-names		independent_tests	PASS	
+NV-231		06	06 모두 설치된 경우 준비 완료 출력	[준비 완료]	독립 시험		True	P06-ok		independent_tests	PASS	
+NV-232		38	38 initialize 응답 구조	['2.0', 1, 'protocolVersion']	독립 시험		['2.0', 1, True]	MCP-init		independent_tests	PASS	
+NV-233		38	38 tools/list 스키마 (required=[a])	['a']	독립 시험		['a']	MCP-list		independent_tests	PASS	
+NV-234		38	38 tools/call 실행 결과	5	독립 시험		5	MCP-call		independent_tests	PASS	
+NV-235		38	38 없는 메서드 → -32601	-32601	독립 시험		-32601	MCP-nomethod		independent_tests	PASS	
+NV-236		38	38 없는 도구 → -32602	-32602	독립 시험		-32602	MCP-notool		independent_tests	PASS	
+NV-237		38	38 잘못된 인자 → 오류 응답(교육용: -32603 으로 처리)	오류 응답	독립 시험		-32603	MCP-badargs		independent_tests	PASS	
+NV-238		38	38 알림(id 없음)은 응답 없음	None	독립 시험		None	MCP-notify		independent_tests	PASS	

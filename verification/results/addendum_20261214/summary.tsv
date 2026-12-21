@@ -1,0 +1,78 @@
+env	no	notebook	status	cells	asserts_exec	asserts_pass	static_asserts	figures	seconds	gpu_peak_gb	cuda	torch	python	warnings	error
+gpu-seq	00	setup_check.ipynb	COMPLETED	9/9	0	0	0	3	35.6	0.023	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	01	part1/01_setup_environment.ipynb	COMPLETED	8/8	1	1	1	1	8.5	0.082	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	02	part1/02_numpy_basics.ipynb	COMPLETED	12/12	10	10	9	1	4.0				3.13.17	0	
+gpu-seq	03	part1/03_matplotlib_visualization.ipynb	COMPLETED	10/10	2	2	2	5	4.8				3.13.17	0	
+gpu-seq	04	part1/04_linear_regression_numpy.ipynb	COMPLETED	12/12	5	5	5	4	3.9				3.13.17	0	
+gpu-seq	05	part1/05_claude_code_vibe_coding.ipynb	COMPLETED	5/5	0	0	0	0	2.5				3.13.17	0	
+gpu-seq	06	part1/06_data_preprocessing.ipynb	COMPLETED	25/25	0	0	0	6	7.8				3.13.17	0	
+gpu-seq	07	part2/07_sklearn_supervised.ipynb	COMPLETED	10/10	7	7	4	2	7.0				3.13.17	0	
+gpu-seq	08	part2/08_sklearn_unsupervised_eval.ipynb	COMPLETED	12/12	2	2	2	3	8.9				3.13.17	0	
+gpu-seq	09	part2/09_tree_ensemble.ipynb	COMPLETED	20/20	7	7	7	9	21.9				3.13.17	0	
+gpu-seq	10	part2/10_perceptron_mlp_numpy.ipynb	COMPLETED	10/10	8	8	5	3	8.2				3.13.17	0	
+gpu-seq	11	part2/11_backprop_numpy.ipynb	COMPLETED	11/11	9	9	9	2	4.6				3.13.17	0	
+gpu-seq	12	part3/12_pytorch_basics.ipynb	COMPLETED	12/12	7	7	7	2	15.1	0.16	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	13	part3/13_optimizers.ipynb	COMPLETED	18/18	1	1	1	9	10.0				3.13.17	0	
+gpu-seq	14	part3/14_regularization.ipynb	COMPLETED	19/19	1	1	1	5	68.1	0.047	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	15	part3/15_cnn_practice.ipynb	COMPLETED	19/19	2	2	2	5	35.9	0.074	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	16	part4/16_rnn_lstm_practice.ipynb	COMPLETED	14/14	8	8	6	3	11.1	0.184	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	17	part4/17_reinforcement_learning.ipynb	COMPLETED	15/15	2	2	2	4	212.0	0.0	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	18	part4/18_autoencoder_vae.ipynb	COMPLETED	16/16	3	3	3	9	42.0	0.031	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	19	part4/19_gan_diffusion.ipynb	COMPLETED	13/13	10	10	2	7	62.0	0.041	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	20	part5/20_attention_from_scratch.ipynb	COMPLETED	16/16	14	14	14	4	7.8	0.0	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	21	part5/21_transformer_encoder.ipynb	COMPLETED	18/18	75	75	6	4	31.2	0.051	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	22	part5/22_transformer_decoder.ipynb	COMPLETED	16/16	8	8	3	3	44.3	0.062	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	23	part5/23_huggingface_basics.ipynb	COMPLETED	18/18	2	2	2	2	22.2	0.0	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	24	part5/24_generation_and_chatml.ipynb	COMPLETED	15/15	3	3	3	1	27.3	0.0	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	25	part5/25_llm_api.ipynb	COMPLETED	19/19	0	0	0	1	4.0				3.13.17	0	
+gpu-seq	26	part6/26_tokenizer_training.ipynb	COMPLETED	19/19	4	4	4	3	20.2	0.0	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	27	part6/27_embedding_search.ipynb	COMPLETED	23/23	4	4	2	2	28.2	0.578	True	2.14.1+cu130	3.13.17	3	
+gpu-seq	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	32.2	0.473	True	2.14.1+cu130	3.13.17	2	
+gpu-seq	29	part6/29_advanced_rag.ipynb	COMPLETED	17/17	0	0	0	3	44.3	2.715	True	2.14.1+cu130	3.13.17	1	
+gpu-seq	30	part6/30_transfer_learning.ipynb	COMPLETED	17/17	0	0	0	5	35.3	0.854	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	31	part6/31_sft_practice.ipynb	COMPLETED	16/16	0	0	0	2	25.1	2.963	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	32	part6/32_lora_qlora.ipynb	COMPLETED	23/23	14	14	5	2	30.2	2.121	True	2.14.1+cu130	3.13.17	2	
+gpu-seq	33	part6/33_quantization.ipynb	COMPLETED	19/19	2	2	2	4	32.3	0.0	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	34	part7/34_dpo_alignment.ipynb	COMPLETED	15/15	6	6	2	3	30.2	2.455	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	35	part7/35_reasoning_cot.ipynb	COMPLETED	15/15	0	0	0	2	3.7				3.13.17	0	
+gpu-seq	36	part7/36_multimodal_clip.ipynb	COMPLETED	19/19	4	4	2	5	22.8	0.648	True	2.14.1+cu130	3.13.17	2	
+gpu-seq	37	part7/37_ai_agent.ipynb	COMPLETED	18/18	0	0	0	1	2.8				3.13.17	0	
+gpu-seq	38	part7/38_mcp_multiagent.ipynb	COMPLETED	17/17	0	0	0	2	2.7				3.13.17	0	
+gpu-seq	39	part7/39_evaluation.ipynb	COMPLETED	18/18	0	0	0	4	23.2	0.471	True	2.14.1+cu130	3.13.17	1	
+gpu-seq	40	part7/40_deployment.ipynb	COMPLETED	19/19	0	0	0	2	12.2				3.13.17	0	
+gpu-seq	41	part7/41_llm_serving.ipynb	COMPLETED	18/18	0	0	0	4	23.2	0.352	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	42	part8/42_review.ipynb	COMPLETED	13/13	7	7	7	1	20.2	0.0	True	2.14.1+cu130	3.13.17	0	
+gpu-seq	43	part8/43_project_doc_qa.ipynb	COMPLETED	18/18	0	0	0	3	28.2	0.49	True	2.14.1+cu130	3.13.17	2	
+gpu-seq	44	part8/44_project_analysis_agent.ipynb	COMPLETED	18/18	0	0	0	2	7.0	0.0	True	2.14.1+cu130	3.13.17	0	
+cpu-ind	01	part1/01_setup_environment.ipynb	COMPLETED	8/8	1	1	1	1	15.5		False	2.14.1+cu130	3.13.17	0	
+cpu-ind	05	part1/05_claude_code_vibe_coding.ipynb	COMPLETED	5/5	0	0	0	0	3.5				3.13.17	0	
+cpu-ind	25	part5/25_llm_api.ipynb	COMPLETED	19/19	0	0	0	1	4.5				3.13.17	0	
+cpu-ind	26	part6/26_tokenizer_training.ipynb	COMPLETED	19/19	4	4	4	3	20.0		False	2.14.1+cu130	3.13.17	0	
+cpu-ind	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	31.3		False	2.14.1+cu130	3.13.17	2	
+py314	01	part1/01_setup_environment.ipynb	COMPLETED	8/8	1	1	1	1	20.8	0.082	True	2.14.1+cu130	3.14.0	0	
+py314	05	part1/05_claude_code_vibe_coding.ipynb	COMPLETED	5/5	0	0	0	0	2.7				3.14.0	0	
+py314	25	part5/25_llm_api.ipynb	COMPLETED	19/19	0	0	0	1	5.2				3.14.0	0	
+py314	26	part6/26_tokenizer_training.ipynb	COMPLETED	19/19	4	4	4	3	24.2	0.0	True	2.14.1+cu130	3.14.0	0	
+py314	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	34.2	0.473	True	2.14.1+cu130	3.14.0	2	
+reader-setup	01	part1/01_setup_environment.ipynb	COMPLETED	8/8	1	1	1	1	21.5	0.082	True	2.11.0+cu128	3.13.17	0	
+reader-setup	05	part1/05_claude_code_vibe_coding.ipynb	COMPLETED	5/5	0	0	0	0	2.6				3.13.17	0	
+reader-setup	25	part5/25_llm_api.ipynb	COMPLETED	19/19	0	0	0	1	5.2				3.13.17	0	
+reader-setup	26	part6/26_tokenizer_training.ipynb	COMPLETED	19/19	4	4	4	3	14.9	0.0	True	2.11.0+cu128	3.13.17	0	
+reader-setup	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	28.2	0.475	True	2.11.0+cu128	3.13.17	1	
+reader-cpu	01	part1/01_setup_environment.ipynb	COMPLETED	8/8	1	1	1	1	16.2		False	2.15.0+cpu	3.13.17	0	
+reader-cpu	05	part1/05_claude_code_vibe_coding.ipynb	COMPLETED	5/5	0	0	0	0	2.8				3.13.17	0	
+reader-cpu	25	part5/25_llm_api.ipynb	COMPLETED	19/19	0	0	0	1	8.2				3.13.17	0	
+reader-cpu	26	part6/26_tokenizer_training.ipynb	COMPLETED	19/19	4	4	4	3	14.2		False	2.15.0+cpu	3.13.17	0	
+reader-cpu	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	29.3		False	2.15.0+cpu	3.13.17	1	
+gpu-rerun01	01	part1/01_setup_environment.ipynb	COMPLETED	8/8	1	1	1	1	9.6	0.082	True	2.14.1+cu130	3.13.17	0	
+mock-api	25	part5/25_llm_api.ipynb	COMPLETED	19/19	0	0	0	1	4.8				3.13.17	0	
+mock-api	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	29.4	0.473	True	2.14.1+cu130	3.13.17	2	
+mock-api	29	part6/29_advanced_rag.ipynb	COMPLETED	17/17	0	0	0	3	51.6	2.715	True	2.14.1+cu130	3.13.17	1	
+mock-api	35	part7/35_reasoning_cot.ipynb	COMPLETED	15/15	0	0	0	2	5.6				3.13.17	0	
+mock-api	37	part7/37_ai_agent.ipynb	COMPLETED	18/18	0	0	0	1	4.9				3.13.17	0	
+mock-api	39	part7/39_evaluation.ipynb	COMPLETED	18/18	0	0	0	4	30.5	0.471	True	2.14.1+cu130	3.13.17	2	
+mock-api	43	part8/43_project_doc_qa.ipynb	COMPLETED	18/18	0	0	0	3	31.4	0.49	True	2.14.1+cu130	3.13.17	2	
+mock-api	44	part8/44_project_analysis_agent.ipynb	COMPLETED	18/18	0	0	0	2	9.2	0.0	True	2.14.1+cu130	3.13.17	0	
+mock-api-404	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	32.4	0.473	True	2.14.1+cu130	3.13.17	2	
+mock-api-401	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	32.4	0.473	True	2.14.1+cu130	3.13.17	2	
+mock-api-429	28	part6/28_rag_pipeline.ipynb	COMPLETED	18/18	1	1	1	2	33.5	0.473	True	2.14.1+cu130	3.13.17	2	

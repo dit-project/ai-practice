@@ -1,0 +1,20 @@
+{
+  "label": "linux-cpu-seq",
+  "mode": "cpu",
+  "source_commit": "8f988b7ff8e55f298f772d3c9cf75dca22c354ae",
+  "repo": "/home/claude/w/d1211/runH",
+  "start": "2026-12-11T10:24:43+09:00",
+  "kernel": "python3",
+  "cell_timeout": 7200,
+  "env": {
+    "CUDA_VISIBLE_DEVICES": null,
+    "HF_HOME": null,
+    "TORCH_HOME": null,
+    "VIRTUAL_ENV": null,
+    "PYTHONUTF8": null,
+    "PYTHONHASHSEED": null
+  },
+  "independent": false,
+  "reverse": false,
+  "end": "2026-12-11T10:39:06+09:00"
+}

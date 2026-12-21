@@ -1,0 +1,736 @@
+[
+ {
+  "kind": "목차",
+  "notebook": "01",
+  "claim": "설치·검증, 사양별 가능 범위",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "02",
+  "claim": "이론편 손계산 5개 검증",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "03",
+  "claim": "PCA 97.67%, 경사하강 6스텝",
+  "numbers": [
+   "97.67%"
+  ],
+  "found": [
+   "97.67%"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "04",
+  "claim": "**일부러 발산시켜 표준화 체득**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "05",
+  "claim": "AI 코드 검증 도구",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "06",
+  "claim": "**데이터 누수 6유형**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "07",
+  "claim": "정확도 0.970 / 무의미 분류기 0.910",
+  "numbers": [
+   "0.970",
+   "0.910"
+  ],
+  "found": [
+   "0.970",
+   "0.910"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "08",
+  "claim": "K-Means 직접구현 = sklearn",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "09",
+  "claim": "**지니 0.32, 앙상블의 조건**",
+  "numbers": [
+   "0.32"
+  ],
+  "found": [
+   "0.32"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "10",
+  "claim": "**XOR 실패 재현 → 해결**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "11",
+  "claim": "**17개 항목 3중 검증**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "12",
+  "claim": "autograd = 손계산 일치",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "13",
+  "claim": "**Adam 편향보정 손계산**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "14",
+  "claim": "**BatchNorm ±1.3416**",
+  "numbers": [
+   "1.3416"
+  ],
+  "found": [
+   "1.3416"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "15",
+  "claim": "합성곱 (0, −210)",
+  "numbers": [
+   "-210"
+  ],
+  "found": [
+   "-210"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "16",
+  "claim": "LSTM c=0.924, h=0.462",
+  "numbers": [
+   "0.924",
+   "0.462"
+  ],
+  "found": [
+   "0.924",
+   "0.462"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "17",
+  "claim": "Q값 0→5.0→2.25",
+  "numbers": [
+   "5.0",
+   "2.25"
+  ],
+  "found": [
+   "5.0",
+   "2.25"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "18",
+  "claim": "재파라미터화 4개 값",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "19",
+  "claim": "노이즈 누적표 검증",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "20",
+  "claim": "**α=(0.401, 0.198, 0.401)**",
+  "numbers": [
+   "0.401",
+   "0.198",
+   "0.401"
+  ],
+  "found": [
+   "0.401",
+   "0.198",
+   "0.401"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "21",
+  "claim": "PE·Residual·LayerNorm 실험",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "22",
+  "claim": "마스킹, 전체 모델 학습",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "23",
+  "claim": "GPT-2 내부 = 우리 구현",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "24",
+  "claim": "온도 0.972/0.782/0.526",
+  "numbers": [
+   "0.972",
+   "0.782",
+   "0.526"
+  ],
+  "found": [
+   "0.972",
+   "0.782",
+   "0.526"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "25",
+  "claim": "API 키 발급, 비용 계산",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "26",
+  "claim": "**BPE 직접 구현 — 공동 최빈 쌍·OOV·복원 검산**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "27",
+  "claim": "코사인 0.995/0.070",
+  "numbers": [
+   "0.995",
+   "0.070"
+  ],
+  "found": [
+   "0.995",
+   "0.070"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "28",
+  "claim": "검색 실패의 영향 실험",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "29",
+  "claim": "**재순위화 MRR@5 +0.225** (이 장의 평가 데이터)",
+  "numbers": [
+   "+0.225"
+  ],
+  "found": [
+   "+0.225"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "30",
+  "claim": "**0.05% 파라미터로 학습**",
+  "numbers": [
+   "0.05%"
+  ],
+  "found": [
+   "0.05%"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "31",
+  "claim": "손실 마스킹 구현",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "32",
+  "claim": "**해당 행렬 학습 파라미터 0.39%(1/256)**",
+  "numbers": [
+   "0.39%",
+   "256"
+  ],
+  "found": [
+   "0.39%",
+   "256"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "33",
+  "claim": "**8비트 +2.4% / 6비트 +1295%** (그룹 단위 없는 이 예제의 실측)",
+  "numbers": [
+   "+2.4%",
+   "+1295%"
+  ],
+  "found": [
+   "+2.4%",
+   "+1295%"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "34",
+  "claim": "**DPO 손실 0.644**",
+  "numbers": [
+   "0.644"
+  ],
+  "found": [
+   "0.644"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "35",
+  "claim": "CoT 원리, Self-Consistency",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "36",
+  "claim": "CLIP, 영상 토큰 94,080",
+  "numbers": [
+   "94080"
+  ],
+  "found": [
+   "94080"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "37",
+  "claim": "도구 호출·ReAct·안전장치",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "38",
+  "claim": "JSON-RPC 직접 구현",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "39",
+  "claim": "**LLM-as-Judge, 카파**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "40",
+  "claim": "**FastAPI 서버 실제 구동** · Docker 파일 작성",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "41",
+  "claim": "KV Cache·배치 실측",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "42",
+  "claim": "복습 + `utils` 모듈 생성",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "43",
+  "claim": "**프로젝트 A — 문서 QA**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "목차",
+  "notebook": "44",
+  "claim": "**프로젝트 B — 분석 Agent**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "03",
+  "claim": "행렬곱·고유값·SVD·PCA",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "04",
+  "claim": "MSE = 0.18",
+  "numbers": [
+   "0.18"
+  ],
+  "found": [
+   "0.18"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "07",
+  "claim": "정확도 0.970 / 무의미 0.910",
+  "numbers": [
+   "0.970",
+   "0.910"
+  ],
+  "found": [
+   "0.970",
+   "0.910"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "09",
+  "claim": "**지니 0 / 0.32 / 0.5**",
+  "numbers": [
+   "0.32",
+   "0.5"
+  ],
+  "found": [
+   "0.32",
+   "0.5"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "10",
+  "claim": "시그모이드 도함수 0.25",
+  "numbers": [
+   "0.25"
+  ],
+  "found": [
+   "0.25"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "11",
+  "claim": "**2-2-1 역전파 17개 항목**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "13",
+  "claim": "**Adam 편향보정**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "14",
+  "claim": "**BatchNorm ±1.3416**",
+  "numbers": [
+   "1.3416"
+  ],
+  "found": [
+   "1.3416"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "15",
+  "claim": "합성곱 (0, −210)",
+  "numbers": [
+   "-210"
+  ],
+  "found": [
+   "-210"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "16",
+  "claim": "LSTM c=0.924",
+  "numbers": [
+   "0.924"
+  ],
+  "found": [
+   "0.924"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "17",
+  "claim": "Q값 0→5.0→2.25",
+  "numbers": [
+   "5.0",
+   "2.25"
+  ],
+  "found": [
+   "5.0",
+   "2.25"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "18",
+  "claim": "재파라미터화 4개 값",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "20",
+  "claim": "**Attention α=(0.401, 0.198, 0.401)**",
+  "numbers": [
+   "0.401",
+   "0.198",
+   "0.401"
+  ],
+  "found": [
+   "0.401",
+   "0.198",
+   "0.401"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "26",
+  "claim": "**BPE ((e, s) 빈도 9 공동 최다 → est)**",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "24",
+  "claim": "온도별 확률 3개",
+  "numbers": [],
+  "found": [],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "27",
+  "claim": "코사인 1.000/0.995/0.070",
+  "numbers": [
+   "1.000",
+   "0.995",
+   "0.070"
+  ],
+  "found": [
+   "1.000",
+   "0.995",
+   "0.070"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "32",
+  "claim": "**LoRA — 해당 행렬 학습 파라미터 0.39% (1/256)**",
+  "numbers": [
+   "0.39%",
+   "256"
+  ],
+  "found": [
+   "0.39%",
+   "256"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "33",
+  "claim": "**양자화 [-127, -48, 0, 40, 111]**",
+  "numbers": [
+   "-127",
+   "111"
+  ],
+  "found": [
+   "-127",
+   "111"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "34",
+  "claim": "**DPO 손실 0.644**",
+  "numbers": [
+   "0.644"
+  ],
+  "found": [
+   "0.644"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ },
+ {
+  "kind": "검산값",
+  "notebook": "36",
+  "claim": "영상 토큰 94,080",
+  "numbers": [
+   "94080"
+  ],
+  "found": [
+   "94080"
+  ],
+  "missing": [],
+  "verdict": "OK"
+ }
+]

@@ -1,0 +1,6 @@
+{"steps": [
+ {"run": "through", "cell_id": "48e5484e"},
+ {"run": "cell", "cell_id": "a946db4e", "replace": ["if sys.platform == \"win32\":", "if False:   # 시험: Linux·macOS 용 경로(server.run)를 Windows 에서 실행"], "note": "Linux·macOS 용 분기(server.run(sockets=[sock]))를 Windows 에서 실행 — Linux 시험이 아니다"},
+ {"name": "after", "code": "import json as _j, socket as _s\nwith _s.socket(_s.AF_INET, _s.SOCK_STREAM) as _p:\n    _p.settimeout(1); _open = _p.connect_ex(('127.0.0.1', port)) == 0\nprint('__PROBE__' + _j.dumps({'n_sent': n_sent, 'n_failed': n_failed, 'comparison_n': [c['n'] for c in comparison], 'server_thread_alive': server_thread.is_alive(), 'port_open': _open, 'listening_socket_fileno': server_sock.fileno()}))"},
+ {"run": "cell", "cell_id": "41177a08", "note": "comparison 으로 그래프"}
+]}

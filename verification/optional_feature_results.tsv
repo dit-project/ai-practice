@@ -1,0 +1,22 @@
+feature	scope	verdict	evidence
+기본 경로 — GPU (CUDA)	44개 + setup_check	PASS	final-gpu-seq: 45/45 완료, assert 229/229 · final-314-seq: 45/45 완료, assert 229/229
+기본 경로 — CPU 전용 (GPU 숨김)	44개 + setup_check, 노트북마다 새 사본	PASS	final-cpu-ind: 45/45 완료, assert 229/229
+Python 3.14	44개 + setup_check	PASS	final-314-seq: 45/45 완료, assert 229/229
+setup.sh 설치 경로 — NVIDIA GPU 있는 PC (Windows Git Bash)	새 clone → setup.sh 3회(설치·재실행) → import 검사 → 44개 + setup_check	PASS	setup.sh pass1 종료 코드 0, pass2 종료 코드 0, pass3 (rerun) 종료 코드 0 · import 24/24 · PyTorch 2.11.0+cu128 · reader-setup: 45/45 완료, assert 229/229
+setup.sh 설치 경로 — GPU 없는 PC (CPU 분기)	새 clone → setup.sh 3회 → import 검사 → 44개 + setup_check	PASS	setup.sh pass1 종료 코드 0, pass2 종료 코드 0, pass3 (rerun) 종료 코드 0 · import 24/24 · PyTorch 2.15.0+cpu · reader-cpu: 45/45 완료, assert 229/229
+키 없는 경로 (외부 API 미사용)	25·28·29·35·37·39·43·44번	PASS	키 없이 모든 실행 조합에서 끝까지 완료 — 호출 부분은 안내를 출력하고 건너뜀
+로컬 OpenAI 호환 서버 경로 (LLM_BASE_URL)	같은 8개	PASS(모의)	모의 서버로 8/8 완료 · 호출 144회 (도구 호출 20, 스트리밍 1) · 응답 내용은 모의 — 실제 모델 결과 아님
+API 오류 경로 404·401·429	28번	PASS(모의)	404·401: 원인 안내 후 키 없는 경로로 끝까지 완료 / 429 1회: SDK 자동 재시도 후 정상 응답
+외부 LLM API 실제 호출 — OpenAI, 기본 모델 gpt-6-luna	8개 API 노트북 (최종 소스, 새 커널)	PASS	8/8 완료 · 판정 PASS 8 · 호출 161회 (HTTP 200 161) · 도구 호출 70회 · 입력 45,494 / 출력 6,898 토큰 · usage 기준 $0.0076 — 응답·대화·스트리밍·JSON 파싱·도구 호출·RAG·평가를 출력까지 확인 (모의 서버 결과와 별개)
+외부 LLM API 실제 호출 — OpenAI, LLM_MODEL=gpt-4o-mini (.env 지정)	같은 8개	PASS	8/8 완료 · 판정 PASS 8 · 호출 155회 (HTTP 200 155) · 도구 호출 66회 · 입력 33,607 / 출력 8,360 토큰 · usage 기준 $0.0100 — 종료일(2027-01-14) 전까지 이전 모델을 쓰는 경로
+모델 이름만 바꾼 경우 (이전 소스 b7d4fa1 + LLM_MODEL=gpt-6-luna)	같은 8개 (비교 실행)	EXPECTED_FAILURE	호출 121회 중 120회 400 unsupported_parameter (max_tokens) — 호출 함수 호환 처리가 필요했던 근거
+실제 제공처 오류 응답 (401 잘못된 키 · 404 없는 모델 · 400 매개변수)	호환성 확인·비교 실행	PASS	401 (잘못된 키, 실제 OpenAI 응답): 확인 (401 invalid_api_key) · 404 (없는·종료 모델, 실제 OpenAI 응답): 확인 (404 model_not_found ×2) · 400 (지원하지 않는 매개변수, 실제 응답): 확인 (120회 — 이전 소스에 gpt-6-luna 지정) — 노트북의 401 안내는 이전 키 만료 시험에서 8/8 확인
+실제 제공처 429·5xx	—	NOT_TESTED	실제로는 발생하지 않았다 (한도에 닿지 않음) — 모의 서버 429 시험만 PASS(모의)
+Groq·Google 실제 호출	같은 8개	BLOCKED	키 없음 — 기본 모델(openai/gpt-oss-120b · gemini-3.8-flash)의 상태·도구 호출·JSON 지원은 공식 문서로만 확인 (api_model_survey.md)
+33번 양자화 경계 조건 (수정 후)	대칭·비대칭·그룹·torch 판, 전부 0·같은 양수·같은 음수·원소 1개·일반 입력	PASS	독립 시험 60/60 PASS (수정 전 결함은 결함 재현 시험 2건으로 보존)
+32번 8절 실제 4비트 QLoRA 학습	bitsandbytes NF4, CUDA	PASS	별도 시험(test_qlora_gpu.py): HuggingFaceTB/SmolLM2-135M 4비트 층 210개, 학습 파라미터 460,800개, 손실 [1.9519, 1.3645], GPU 최대 1.535GB, 어댑터 저장·재적재 출력 차이 0.0 — 노트북 자체는 코드 형태와 메모리 계산만 보여 준다
+40번 FastAPI 서버 실제 구동	uvicorn 실서버	PASS	노트북 실행(서버 기동·요청·종료) + 별도 시험(test_40_server.py) 17/17: health, 정상·빈·최대 길이·초과·범위 밖·누락·형식 오류·잘못된 JSON, OpenAPI·docs, 동시 200건, 종료·재기동
+40번 Docker 파일 생성	7절 — Dockerfile·docker-compose.yml·.dockerignore·main.py·requirements.txt	PASS	노트북 실행으로 파일 생성 확인 + 정적 검사 21/21 (명령 구성·포트·HEALTHCHECK 대상·.env 제외·YAML 해석)
+40번 Docker 이미지 빌드·컨테이너 실행	7절의 docker build·run·compose	NOT_TESTED	이 PC 에 Docker 가 없어 하지 않았다 — 위의 파일 생성 시험과 구분한다
+05번 외부 개발 도구 확인	node·npm·claude 탐지	PASS	설치 여부를 탐지해 안내하는 분기 — 설치돼 있지 않아도 안내 후 끝까지 실행
+Hugging Face 게이트 모델 (HF_TOKEN)	—	SKIP_OPTIONAL	게이트 모델을 쓰는 실습 없음 — 토큰 없이 모든 모델을 받음 (안내 경고만 출력)

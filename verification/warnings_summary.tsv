@@ -1,0 +1,13 @@
+number	class	first_line(sanitized)
+27	HF_TOKEN 없이 내려받기 안내	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+27	sentence-transformers 메서드 이름 변경 예고 (FutureWarning)	<user-home>\AppData\Local\Temp\ipykernel_148584\540162318.py:32: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+28	HF_TOKEN 없이 내려받기 안내	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+28	sentence-transformers 메서드 이름 변경 예고 (FutureWarning)	<user-home>\AppData\Local\Temp\ipykernel_184408\1938992714.py:12: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+29	HF_TOKEN 없이 내려받기 안내	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+32	peft: GPT-2 Conv1D 에 fan_in_fan_out 자동 설정 (UserWarning)	<work>\Lib\site-packages\peft\tuners\lora\layer.py:2760: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.
+32	HF_TOKEN 없이 내려받기 안내	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+36	HF_TOKEN 없이 내려받기 안내	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+36	huggingface_hub: Windows 심볼릭 링크 미지원 안내	<work>\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not supp
+39	HF_TOKEN 없이 내려받기 안내	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+43	HF_TOKEN 없이 내려받기 안내	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+43	sentence-transformers 메서드 이름 변경 예고 (FutureWarning)	<user-home>\AppData\Local\Temp\ipykernel_73896\2868070153.py:10: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
